@@ -1,19 +1,19 @@
 {
-  "updated": "2026-11-27",
-  "internships": 2071,
-  "new_grad": 106,
-  "early": 6,
-  "new_week": 123,
-  "total": 2183,
+  "updated": "2026-11-28",
+  "internships": 2118,
+  "new_grad": 107,
+  "early": 7,
+  "new_week": 181,
+  "total": 2232,
   "boards": 1083,
   "tracks": {
-    "software": 846,
-    "embedded": 82,
-    "hardware": 142,
-    "security": 197,
+    "software": 870,
+    "embedded": 83,
+    "hardware": 144,
+    "security": 203,
     "it": 295,
-    "data": 621,
-    "gov": 280
+    "data": 637,
+    "gov": 287
   },
   "terms": {
     "co_op": 123,
@@ -21,5 +21,5 @@
     "spring": 90,
     "part_time": 1
   },
-  "unverified": 1408
+  "unverified": 482
 }
