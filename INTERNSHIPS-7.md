@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 2118 open · page 7 of 18 · updated 2026-11-28
+[⬅ Back to the main page](./) · 2067 open · page 7 of 18 · updated 2026-11-29
 
 [⬅ INTERNSHIPS page 6](INTERNSHIPS-6.md) · page 7 of 18 · [INTERNSHIPS page 8 ➡](INTERNSHIPS-8.md)
 
@@ -34,36 +34,9 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Tinder | [Data Scientist Intern](https://jobs.lever.co/matchgroup/573621f6-9931-4e39-840a-1d04171be2ff) | San Francisco, CA |  | Nov 6 |
-| Tinder | [iOS Engineer Intern](https://jobs.lever.co/matchgroup/cda906dd-c02a-4bbc-b533-1636d58958ef) | Los Angeles, CA |  | Nov 6 |
-| Tinder | [Machine Learning Engineer Intern](https://jobs.lever.co/matchgroup/860a839a-5be3-44dc-916f-eb2e71d67d72) | Palo Alto, CA |  | Nov 6 |
-| Toyota Research Institute | [Robotics Intern, World Action Models for Robot Policy](https://jobs.lever.co/tri/e1ed2b1f-d345-4e7c-b963-76195369538d) | Cambridge, MA |  | Nov 6 |
-| Trimble Inc | [AI Automation Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/AI-Automation-Intern_R58148) | US - OH, Dayton |  | Nov 6 |
-| Trimble Inc | [IS Help Desk Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/IS-Help-Desk-Intern_R58179) | US - CO, Westminster |  | Nov 6 |
-| Varda Space Industries | [Site Reliability Internship - Summer 2027](https://job-boards.greenhouse.io/vardaspace/jobs/8198267003)<br><sub>“ITAR Requirements”</sub> | El Segundo, CA | 📜 ITAR | Nov 6 |
-| Zoox | [Data Science Intern \[Summer 2027\]](https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97) | Foster City, CA |  | Nov 6 |
-| Airbus | [Internship in Satellite On-Board Data Handling: Integration of Data Handling Unit \(d/f/m\)](https://ag.wd3.myworkdayjobs.com/Airbus/job/Immenstaad-am-Bodensee/Internship-in-Satellite-On-Board-Data-Handling--Integration-of-Data-Handling-Unit--d-f-m-_JR10454434) | Immenstaad am Bodensee | ⚠ unverified | Nov 5 |
-| Baird | [Internship - Business Automation &amp; AI Solutions \(Milwaukee, WI\)](https://wd1.myworkdaysite.com/recruiting/baird/Careers/job/WI-Milwaukee/Internship---Automation---AI-Solutions--Milwaukee--WI-_R20261262-1) | WI-Milwaukee |  | Nov 5 |
-| Booz Allen | [Design and Verification Engineer Intern](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Beavercreek-OH/Design-and-Verification-Engineer-Intern_R0252482)<br><sub>“Ability to obtain a Secret clearance”</sub> | Beavercreek, OH | 🔒 secret<br>⚠ unverified | Nov 5 |
-| Booz Allen | [University - 2027 Summer Games Software Developer Intern - Dayton, OH](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Dayton-OH/University---2027-Summer-Games-Software-Developer-Intern---Dayton--OH_R0252345)<br><sub>“Ability to obtain a Secret clearance”</sub> | Dayton, OH | 🔒 secret<br>⚠ unverified | Nov 5 |
-| CAA Club Group | [CAA ICON Sports Data Analytics Intern – Summer 2027 \(Denver, CO\)](https://caa.wd1.myworkdayjobs.com/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391)<br><sub>“Individuals who now or in the future require visa sponsorship are not eligible for our internship or full-time opportunities.”</sub> | Denver, CO | 🛂❌ no sponsor<br>🎓 3.0+ GPA | Nov 5 |
-| Cadence Design Systems | [IT Internship \(Techstop Support\)](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/IT-Internship--Techstop-Support-_R57021-3) | SAN JOSE |  | Nov 5 |
-| Carlisle | [IT Vendor Management Intern - CCM](https://jobs.smartrecruiters.com/Carlisle/3743990016653106-it-vendor-management-intern-ccm) | Scottsdale, AZ |  | Nov 5 |
-| Constellation Brands | [Intern, AI Innovation](https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers/job/Rochester-New-York/Intern--AI-Innovation_R-41656) | Rochester, NY |  | Nov 5 |
-| Hearst | [Software Engineering Intern](https://job-boards.greenhouse.io/hearst/jobs/4466334009) | Carmel, IN | 🎓 3.4+ GPA | Nov 5 |
-| Legrand Slovenija | [Firmware Engineering Intern](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1809) | Reno, NV |  | Nov 5 |
-| Light &amp; Wonder | [Intern Software Engineering](https://lnw.wd5.myworkdayjobs.com/LightWonderExternalCareers/job/Reno-NV/Intern-Software-Engineering_R322885) | Reno, NV | ⚠ unverified | Nov 5 |
-| Lumbermen's | [Software Developer Internship](https://job-boards.greenhouse.io/lumbermens/jobs/5474346008) | Grand Rapids, MI |  | Nov 5 |
-| NBCUniversal | [NBC Sports Bay Area &amp; California - Programming Intern - Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000159947792-nbc-sports-bay-area-california-programming-intern-summer-2027)<br><sub>“Must be presently authorized to work for any employer in the United States and must not require work visa sponsorship from NBCUniversal now…”</sub> | San Francisco, CA | 🛂❌ no sponsor<br>🎓 3.0+ GPA | Nov 5 |
-| Neogen Corporation | [MFG Internship - Clean-Trace Launch Performance Characterization and Technical Support](https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Lansing-MI/MFG-Internship---Clean-Trace-Launch-Performance-Characterization-and-Technical-Support_REQ-11227) | Lansing, MI |  | Nov 5 |
-| Novacore | [Business Analytics Intern](https://nsminc.wd1.myworkdayjobs.com/Novacore_Careers/job/Conshohocken-PA/Business-Analytics-Intern_JR-000105) | Conshohocken-PA |  | Nov 5 |
-| Palantir Technologies | [Software Engineer, Internship - Sovereign AI Systems](https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312) | New York, NY |  | Nov 5 |
-| PayPal | [Cybersecurity Intern - Summer 2027](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/San-Jose-California-United-States-of-America/Cybersecurity-Intern---Summer-2027_R0138587)<br><sub>“Must be legally authorized to work in the U.S. without sponsorship.”</sub> | San Jose, CA | 🛂❌ no sponsor | Nov 5 |
-| PayPal | [Data Scientist Intern - Summer 2027](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/San-Jose-California-United-States-of-America/Data-Scientist-Intern---Summer-2027_R0138582)<br><sub>“Must be legally authorized to work in the U.S. without sponsorship.”</sub> | San Jose, CA | 🛂❌ no sponsor | Nov 5 |
-| PayPal | [Machine Learning Engineer Intern - Summer 2027](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-Intern---Summer-2027_R0138581)<br><sub>“Must be legally authorized to work in the U.S. without sponsorship.”</sub> | San Jose, CA | 🛂❌ no sponsor | Nov 5 |
 | PayPal | [Mobile Engineer Intern - Summer 2027](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/San-Jose-California-United-States-of-America/Mobile-Engineer-Intern---Summer-2027_R0138583)<br><sub>“Must be legally authorized to work in the U.S. without sponsorship.”</sub> | San Jose, CA | 🛂❌ no sponsor | Nov 5 |
 | PayPal | [Software Engineer Intern - Summer 2027](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586)<br><sub>“Must be legally authorized to work in the U.S. without sponsorship.”</sub> | San Jose, CA | 🛂❌ no sponsor | Nov 5 |
-| PCI Pharma Services | [Automation Engineer Intern](https://pciservices.wd1.myworkdayjobs.com/External/job/Rockford-IL-USA/Automation-Engineer-Intern_JR120427) | Rockford, IL |  | Nov 5 |
+| PCI Pharma Services | [Automation Engineer Intern](https://pciservices.wd1.myworkdayjobs.com/External/job/Rockford-IL-USA/Automation-Engineer-Intern_JR120427) | Rockford, IL | ⚠ unverified | Nov 5 |
 | RR Donnelley | [IT Support Engineer Summer Intern](https://jobs.smartrecruiters.com/RRDonnelley/744000159878934-it-support-engineer-summer-intern) | Wheeling, WV |  | Nov 5 |
 | Ryan | [Summer 2027 Intern, Software Engineering](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Summer-2027-Intern--Software-Engineering_R0020806-1) |  |  | Nov 5 |
 | Tenet Healthcare Corporation | [Data Engineer Intern – Summer 2027 – Onsite in Dallas, TX](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2603028291) | Dallas, TX | ⚠ unverified | Nov 5 |
@@ -121,8 +94,6 @@
 | SpartanNash | [Business Development &amp; Analytics Intern - Summer 2027](https://spartannash.wd1.myworkdayjobs.com/SpartanNash_Careers/job/Norfolk-Virginia/Business-Development---Analytics-Intern---Summer-2027_R90936)<br><sub>“We are not able to sponsor work visas for this position.”</sub> | Norfolk, VA | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>⚠ unverified | Nov 3 |
 | SpartanNash | [IS Internship - IT Planning &amp; Strategy](https://spartannash.wd1.myworkdayjobs.com/SpartanNash_Careers/job/Byron-Center-Michigan/IS-Internship---Planning---Strategy-Office_R90066-1)<br><sub>“We are not able to sponsor work visas for this position.”</sub> | Byron Center, MI | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>⚠ unverified | Nov 3 |
 | Spring Venture Group | [Data Integrity Specialist Intern](https://jobs.smartrecruiters.com/SpringVentureGroup1/744000159509589-data-integrity-specialist-intern) | Kansas City, MO |  | Nov 3 |
-| Staples Inc | [Software Engineer Intern \(SDS e-Commerce Team\)](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/77133) | Framingham, MA | ⚠ unverified | Nov 3 |
-| Staples Inc. | [Software Engineer Intern \(SDS e-Commerce Team\)](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/77133) | Framingham, MA | ⚠ unverified | Nov 3 |
 | Stratolaunch | [IT Intern- Summer 2027](https://job-boards.greenhouse.io/stratolaunch/jobs/5471933008)<br><sub>“For purposes of transparency, U.S. Citizenship may be required for some positions with a government clearance and certain other restricted p…”</sub> | Mojave, CA | 🗽 citizens<br>🔒 clearance | Nov 3 |
 | Sun Life | [Business Operations Software Engineer - 2027 Co-op](https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs/job/Milwaukee-Wisconsin/Business-Operations-Software-Engineer---2027-Co-op_JR00128846) | Milwaukee, WI | 🔄 co-op | Nov 3 |
 | Sun Life | [Business Operations Software Engineer 2027 Co-op](https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs/job/Sun-Life-Wellesley/Business-Operations-Software-Engineer-2027-Co-op_JR00128863-3) | Sun Life Wellesley | 🔄 co-op | Nov 3 |
@@ -151,9 +122,38 @@
 | Insmed Incorporated | [Summer Intern – Cloud/Application Security](https://insmed.wd504.myworkdayjobs.com/EXTERNAL/job/NJ-Corporate-Headquarters/Summer-Intern---Cloud-Application-Security_R3879) | NJ Corporate Headquarters |  | Nov 2 |
 | JSX | [IT Intern](https://jsx.wd503.myworkdayjobs.com/JSX_Careers/job/Dallas-Headquarters/IT-Intern_R-100738) | Dallas Headquarters | ⚠ unverified | Nov 2 |
 | KLA | [Software Engineer \(AI/ML\) Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125) | Austin, TX |  | Nov 2 |
-| KLA | [Software Engineer Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Totowa-NJ/Software-Engineer-Intern_2642151) | Totowa, NJ | ⚠ unverified | Nov 2 |
 | Labcorp | [Co-op - Agentic AI Developer](https://labcorp.wd1.myworkdayjobs.com/External/job/Durham-NC/Co-op---Agentic-AI-Developer_2639201-1)<br><sub>“This position is not eligible for visa sponsorship now or in the future.”</sub> | Durham NC | 🛂❌ no sponsor<br>🔄 co-op<br>⚠ unverified | Nov 2 |
 | Labcorp | [Co-op - Full-Stack Life Sciences Engineer](https://labcorp.wd1.myworkdayjobs.com/External/job/Durham-NC/Co-op---Full-Stack-Life-Sciences-Engineer_2639083)<br><sub>“This position is not eligible for visa sponsorship now or in the future.”</sub> | Durham NC | 🛂❌ no sponsor<br>🔄 co-op<br>⚠ unverified | Nov 2 |
+| MSD | [2027 Future Talent Program - Patient Data Learning - Co-op](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/XMLNAME-2027-Future-Talent-Program---Patient-Data-Learning---Co-op_R424526) | USA - Massachusetts - Cambridge \(320 Bent Str… | 🔄 co-op | Nov 2 |
+| MSD | [2027 Future Talent Program - Translational Genome Analytics - Co-op](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---California---San-Diego-Science-Park-Road/XMLNAME-2027-Future-Talent-Program---Translational-Genome-Analytics---Co-op_R424008) | USA - California - San Diego \(Science Park Ro… | 🔄 co-op | Nov 2 |
+| Novacore | [IT/Security Intern](https://nsminc.wd1.myworkdayjobs.com/Novacore_Careers/job/Conshohocken-PA/IT-Security-Intern_JR-000102) | Conshohocken-PA |  | Nov 2 |
+| ParetoHealth | [Analytics Summer Intern](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725326006)<br><sub>“Please note that ParetoHealth does not provide employment visa sponsorship for this position.”</sub> | Philadelphia, PA | 🛂❌ no sponsor | Nov 2 |
+| ParetoHealth | [Information Technology Summer Intern](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725319006)<br><sub>“Please note that ParetoHealth does not provide employment visa sponsorship for this position.”</sub> | Philadelphia, PA | 🛂❌ no sponsor | Nov 2 |
+| ParetoHealth | [Software Engineering Summer Intern](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4726117006)<br><sub>“Please note that ParetoHealth does not provide employment visa sponsorship for this position.”</sub> | Philadelphia, PA | 🛂❌ no sponsor | Nov 2 |
+| RTX | [Software Engineer Co-op \(Summer/Fall 2027\) - Onsite](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/Software-Engineer-Co-op--Summer-Fall-2027----Onsite_01871347)<br><sub>“U.S. Citizen, U.S. Person, or Immigration Status Requirements: This job requires a U.S. Person.”</sub> | US-IA-CEDAR RAPIDS-182 \~ 1100 Cimmie Ave Ne \~… | 🗽 citizens<br>🔄 co-op<br>🍂 fall<br>⚠ unverified | Nov 2 |
+| Samsung Semiconductor | [Intern, AI Application Engineer](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8163994003) | Folsom, CA |  | Nov 2 |
+| SAP IT Business Systeme | [SAP Concur iXp Intern - Data Strategy](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000159154348-sap-concur-ixp-intern-data-strategy) | Bellevue, WA |  | Nov 2 |
+| SAP IT Business Systeme | [SAP iXp Intern - Data Analytics](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000159206645-sap-ixp-intern-data-analytics) | Newtown Square, PA |  | Nov 2 |
+| Sierra Nevada Corporation | [DevOps Engineer Intern \(Summer 2027\)](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Southern-Pines-NC/DevOps-Engineer-Intern--Summer-2027-_R0031238-1)<br><sub>“IMPORTANT NOTICE: To conform to U.S. Government international trade regulations, applicant must be a U.S. Citizen, lawful permanent resident…”</sub> | Southern Pines, NC | 🗽 citizens<br>🔒 clearance | Nov 2 |
+| Trace3 | [Workplace AI Intern](https://job-boards.greenhouse.io/trace3/jobs/8274799) | Detroit, MI | 🎓 3.0+ GPA | Nov 2 |
+| Valmont Industries, Inc | [Embedded Systems Engineering Intern](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Valley-NE/Embedded-Systems-Engineering-Intern_R29223) | Valley NE |  | Nov 2 |
+| Veterinary Emergency Group \(VEG\) | [Intern IT Support Specialist I - White Plains, NY](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6233349004?gh_jid=6233349004) | VEG Headquarters, White Plains, NY |  | Nov 2 |
+| Wellmark, Inc | [Software Engineer Internship – AI Platform Team](https://jobs.smartrecruiters.com/WellmarkInc/744000159260670-software-engineer-internship-ai-platform-team) | Des Moines, IA |  | Nov 2 |
+| Zoox | [Hardware Engineer Intern, Vehicle Development \[Summer 2027\]](https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62) | Foster City, CA |  | Nov 2 |
+| Zoox | [Hardware Engineer Intern, Vehicle Systems \[Summer 2027\]](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b) | Foster City, CA |  | Nov 2 |
+| Zoox | [Information Technology &amp; Applications Intern \[Summer 2027\]](https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558) | Foster City, CA |  | Nov 2 |
+| Splish Splash Water Park | [Adventureland Park - IT Support Intern](https://hfecorp.wd503.myworkdayjobs.com/palace_jobs/job/Adventureland-3200-Adventureland-drive-Altoona--IA-50009-United-States-of-America/Adventureland-Park---IT-Support-Intern_JR107889) | Adventureland, 3200 Adventureland drive, Alto… |  | Nov 1 |
+| Firework | [Data Engineer Intern](https://jobs.lever.co/fireworkhq/36722fbd-2705-4beb-83aa-1884068eaa09) | San Mateo, CA |  | Oct 31 |
+| Tevora | [Cybersecurity Internship Summer 2027 - Enterprise Risk Management](https://jobs.lever.co/tevora/fb3b174b-07ac-410d-9c44-53c70793635c) | Irvine, CA |  | Oct 31 |
+| Tevora | [Cybersecurity Internship Summer 2027 - Healthcare](https://jobs.lever.co/tevora/a18eeda5-4b39-4e8f-b3b3-e4d80e3601b0) | Irvine, CA |  | Oct 31 |
+| Tevora | [Cybersecurity Internship Summer 2027 - International Organization for Standardization \(ISO\)](https://jobs.lever.co/tevora/648630ae-0dce-4b80-af2b-911c2c8f159c) | Irvine, CA |  | Oct 31 |
+| Tevora | [Cybersecurity Internship Summer 2027 - Payments](https://jobs.lever.co/tevora/7b1010a9-9379-459a-89f8-222af2fe7721) | Fairfax, VA |  | Oct 31 |
+| Tevora | [Cybersecurity Internship Summer 2027 - Solutions](https://jobs.lever.co/tevora/facb1a9a-67b3-42ca-90f1-65d934d9b68d) | Irvine, CA |  | Oct 31 |
+| Tevora | [Cybersecurity Internship Summer 2027 - Systems and Organizations Controls \(SOC\)](https://jobs.lever.co/tevora/4e3b7ae3-cb18-4c76-815c-0014e3c7598c) | Irvine, CA |  | Oct 31 |
+| Tevora | [Cybersecurity Internship Summer 2027 - Threat](https://jobs.lever.co/tevora/5acd8859-ba7f-4996-9503-13a231376758) | Irvine, CA |  | Oct 31 |
+| Tevora | [Cybersecurity Internship Summer2027 - Federal](https://jobs.lever.co/tevora/2ad5ba33-3c2a-4e51-a5ab-e5632adb0e0d) | Fairfax, VA | 🏛 gov | Oct 31 |
+| Amazon | [Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027](https://www.amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027) | Seattle, WA |  | Oct 30 |
+| Astera Institute | [Robotics Systems Intern](https://jobs.ashbyhq.com/astera/59578b73-571f-462d-a3d2-5f19b1ee6ed8) | Emeryville HQ |  | Oct 30 |
 
 [⬅ INTERNSHIPS page 6](INTERNSHIPS-6.md) · page 7 of 18 · [INTERNSHIPS page 8 ➡](INTERNSHIPS-8.md)
 

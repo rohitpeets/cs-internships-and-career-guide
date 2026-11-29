@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 2118 open · page 5 of 18 · updated 2026-11-28
+[⬅ Back to the main page](./) · 2067 open · page 5 of 18 · updated 2026-11-29
 
 [⬅ INTERNSHIPS page 4](INTERNSHIPS-4.md) · page 5 of 18 · [INTERNSHIPS page 6 ➡](INTERNSHIPS-6.md)
 
@@ -34,24 +34,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Micron Technology | [Intern - Data Science, SMAI](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Data-Science--SMAI_JR117444) | Boise, ID - Main Site | ⚠ unverified | Nov 16 |
-| Minitab | [Software Engineering Intern](https://job-boards.greenhouse.io/minitab/jobs/8200708003) | State College, PA |  | Nov 16 |
-| MongoDB | [2027 - Software Engineering Intern, AMER](https://www.mongodb.com/careers/job/?gh_jid=8209134) | Palo Alto, CA |  | — |
-| MSA Safety | [AI Engineer Co-Op Spring 2027](https://careers.msasafety.com/jobs/10243) | Cranberry Township, PA | 🔄 co-op<br>🌱 spring | — |
-| NBCUniversal | [Universal Film Production IT Support Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000161876175-universal-film-production-it-support-internships-summer-2027)<br><sub>“For further clarification, candidates currently on any student or exchange visa \(e.g. F-1 CPT, F-1 OPT, J-1, M-1\) are not eligible to apply…”</sub> | Universal City, CA | 🛂❌ no sponsor<br>🚫 no CPT/OPT<br>🎓 3.0+ GPA | Nov 16 |
-| Netsmart | [Software Engineer Intern \(Summer 2027 Internship\)](https://ntst.wd1.myworkdayjobs.com/Careers/job/Overland-Park-KS/Software-Engineer-Intern--Summer-2027-Internship-_R015667)<br><sub>“Netsmart does not provide work visa sponsorship for this position.”</sub> | Overland Park, KS | 🛂❌ no sponsor | Nov 16 |
-| Noblis | [Summer 2027 - Data Science and Innovation Intern](https://careers.noblis.org/jobs/28097) | Springfield, MO |  | — |
-| Nordson Corporation | [Intern \(Software Engineering\)](https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---Rhode-Island---East-Providence/Intern--Software-Engineering-_REQ53006) | USA - Rhode Island - East Providence |  | Nov 16 |
-| North Atlantic Industries | [Intern - Embedded Software Engineer \(Spring 2027\)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4663112) | Bohemia, NY | 🌱 spring | — |
-| Overland AI | [Internship - Software Engineering](https://ats.rippling.com/overland-ai/jobs/37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e) | Seattle, WA |  | — |
-| Parsons Corporation | [Electrical / Hardware Engineering Intern Summer 2027](https://parsons.wd5.myworkdayjobs.com/Search/job/US---MD-Columbia/Electrical---Hardware-Engineering-Intern-Summer-2027_R188502)<br><sub>“Eligibility for Security Clearance”</sub> | US - MD, Columbia | 🔒 clearance<br>⚠ unverified | Nov 16 |
-| PrizePicks | [Data &amp; Machine Learning Platform Engineering Internship - Spring 2027](https://prizepicks.com/position?gh_jid=8009261003) | Atlanta, GA | 🌱 spring<br>⚠ unverified | — |
-| PrizePicks | [Data Engineering Internship - Spring 2027](https://prizepicks.com/position?gh_jid=8009358003) | Atlanta, GA | 🌱 spring<br>⚠ unverified | — |
-| PrizePicks | [Machine Learning Internship - Spring 2027](https://prizepicks.com/position?gh_jid=8038883003) | Atlanta, GA | 🌱 spring<br>⚠ unverified | — |
-| Ralliant | [Hardware Verification Engineer Co-Op \(Spring 2027\)](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10490) | Solon, OH | 🔄 co-op<br>🌱 spring | Nov 16 |
-| Ralliant | [Hardware Verification Engineer Co-op \(Summer 2027\)](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10491) | Solon, OH | 🔄 co-op | Nov 16 |
-| Red Hat | [Cloud Services Intern](https://redhat.wd5.myworkdayjobs.com/Jobs/job/Santiago/Cloud-Services-Intern_R-059108)<br><sub>“Red Hat will not be providing visa sponsorship for this position.”</sub> | Santiago | 🛂❌ no sponsor | Nov 16 |
-| Regeneron | [2027 Summer Intern Workplace Strategy &amp; Planning Analytics](https://regeneron.wd1.myworkdayjobs.com/US_Only_University_Relations_Career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154) | TARRYTOWN |  | Nov 16 |
 | Regeneron Pharmaceuticals | [2027 Summer Intern Workplace Strategy &amp; Planning Analytics](https://regeneron.wd1.myworkdayjobs.com/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154-1) | TARRYTOWN |  | Nov 16 |
 | Riot Games | [Data Engineering Intern - Summer 2027](https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716) | Los Angeles, CA |  | — |
 | Riot Games | [Software Engineering Intern - Summer 2027 \(Remote\)](https://www.riotgames.com/en/work-with-us/job/8222014?gh_jid=8222014) | Los Angeles, California \(remote\) | 🌐 remote<br>⚠ unverified | — |
@@ -84,9 +66,8 @@
 | Westinghouse Electric Company | [Summer Intern - ICS Cyber Security](https://careers.westinghousenuclear.com/job/Warrendale-Summer-Intern-ICS-Cyber-Security-OR/1448123600/) | Warrendale, OR | ⚠ unverified | — |
 | Westinghouse Electric Company | [Summer Intern - Software Development](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Software-Development-NC/1441279500/) | Cranberry Township, PA | ⚠ unverified | — |
 | Westinghouse Electric Company | [Summer Intern - Software Engineering](https://careers.westinghousenuclear.com/job/Warrendale-Summer-Intern-Software-Engineering-OR/1442826200/) | Warrendale, OR | ⚠ unverified | — |
-| Zoetis | [Information Security Intern](https://zoetis.wd5.myworkdayjobs.com/broadbean_external/job/Parsippany/Information-Security-Intern_JR00021994) | Parsippany | ⚠ unverified | Nov 16 |
 | Zoetis | [IT/OT Security Intern](https://zoetis.wd5.myworkdayjobs.com/broadbean_external/job/Kalamazoo---Kilgore-Road/IT-OT-Security-Intern_JR00021980) | Kalamazoo - Kilgore Road |  | Nov 16 |
-| FlexStaff | [Emerging Technology &amp; AI Internship](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/203746) | New Hyde Park, Nassau |  | Nov 15 |
+| FlexStaff | [Emerging Technology &amp; AI Internship](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/203746) | New Hyde Park, Nassau | ⚠ unverified | Nov 15 |
 | RTX | [2027 Summer Intern - Software Engineering - Onsite](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CA-EL-SEGUNDO-E04--2006-E-El-Segundo-Blvd--BLDG-E04/XMLNAME-2027-Summer-Intern---Software-Engineering---Onsite_01885225)<br><sub>“U.S. Citizen, U.S. Person, or Immigration Status Requirements: U.S. citizenship is required, as only U.S. citizens are authorized to access…”</sub> | US-CA-EL SEGUNDO-E04 \~ 2006 E El Segundo Blvd… | 🗽 citizens<br>⚠ unverified | Nov 15 |
 | Amazon | [Data Center Infrastructure Engineer Intern, Summer 2027 - East](https://www.amazon.jobs/en/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east) | Herndon, VA |  | Nov 14 |
 | Amazon | [Data Center Infrastructure Engineer Intern, Summer 2027 - West Coast](https://www.amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast) | Umatilla, OR |  | Nov 14 |
@@ -95,12 +76,8 @@
 | Airbus | [Internship \(d/f/m\) Embedded Software Engineering for Weapon Systems](https://ag.wd3.myworkdayjobs.com/Airbus/job/Donauwrth/Internship--d-f-m--Embedded-Software-Engineering-for-Weapon-Systems_JR10442671-2) | Donauwörth | ⚠ unverified | Nov 13 |
 | Airbus | [Internship \(d/f/m\) within the mission software department](https://ag.wd3.myworkdayjobs.com/Airbus/job/Donauwrth/Internship--d-f-m--within-the-mission-software-department_JR10434978) | Donauwörth | ⚠ unverified | Nov 13 |
 | Amazon | [2027 Applied Science Internship - Robotics - United States](https://www.amazon.jobs/en/jobs/10604778/2027-applied-science-internship-robotics-united-states) | North Reading, MA |  | Nov 13 |
-| ASML | [Internship - EUV Data Science and Analytics](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Austin-TX-USA/Internship---EUV-Data-Science-and-Analytics_J-00357717) | Austin, TX | ⚠ unverified | Nov 13 |
 | Austal USA | [Cybersecurity Intern](https://austalusa.wd1.myworkdayjobs.com/austal/job/Mobile-AL/Cybersecurity-Intern_R0012221) | Mobile, AL | 🎓 2.0+ GPA | Nov 13 |
-| Bristol Myers Squibb | [Data &amp; Quantitative Sciences Statistical Programming Intern - Summer 2027](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Princeton---NJ---US/Data---Quantitative-Sciences-Statistical-Programming-Intern---Summer-2027_R1608542) | Princeton - NJ - | ⚠ unverified | Nov 13 |
-| Camping World | [AI Security Intern](https://campingworld.wd5.myworkdayjobs.com/Jobs/job/Chicago-IL/AI-Security-Intern_26_09083) | Chicago, IL | ⚠ unverified | Nov 13 |
 | Camping World | [Data Engineering Intern](https://campingworld.wd5.myworkdayjobs.com/Jobs/job/Chicago-IL/Data-Engineering-Intern_26_09297) | Chicago, IL |  | Nov 13 |
-| Carnegie Mellon University | [Cyber AI Engineering Intern \(Spring 2027\)](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Cyber-AI-Engineering-Intern--Spring-2027-_2025346-1)<br><sub>“• You will be subject to a background check and must be eligible to work in the United States without Visa sponsorship.”</sub> | Pittsburgh, PA | 🛂❌ no sponsor<br>🌱 spring<br>⚠ unverified | Nov 13 |
 | Carrier | [Data Analytics Intern - Summer](https://carrier.wd5.myworkdayjobs.com/jobs/job/CAI23-Carrier-Indianapolis-7310-West-Morris-Street-Indianapolis-IN-46231-USA/Data-Analytics-Intern---Summer_30220000)<br><sub>“Must be eligible to work in the US without sponsorship”</sub> | CAI23: Carrier-Indianapolis, 7310 West Morris… | 🛂❌ no sponsor<br>🎓 3.0+ GPA | Nov 13 |
 | CoStar Group | [Security Engineer Intern - Richmond, VA](https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/US-VA-Richmond/Security-Engineer-Intern---Richmond--VA_R39726)<br><sub>“However, please note that CoStar Group is not able to provide visa sponsorship for this position.”</sub> | US-VA Richmond | 🛂❌ no sponsor<br>🎓 3.0+ GPA | Nov 13 |
 | Direct Supply | [AI Engineer Intern](https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/AI-Engineer-Intern_REQ-2026-2553) | Milwaukee, WI |  | Nov 13 |
@@ -119,7 +96,6 @@
 | ServiceNow | [AI Security Engineer Intern](https://jobs.smartrecruiters.com/ServiceNow/744000161548289-ai-security-engineer-intern) | San Diego, CA |  | Nov 13 |
 | ServiceNow | [Information Security Analyst Intern](https://jobs.smartrecruiters.com/ServiceNow/744000161550869-information-security-analyst-intern) | San Diego, CA |  | Nov 13 |
 | ServiceNow | [Security Engineer Intern](https://jobs.smartrecruiters.com/ServiceNow/744000161592679-security-engineer-intern) | Kirkland, WA |  | Nov 13 |
-| Software Engineering Institute / Carnegie Mellon University | [Cyber AI Engineering Intern \(Spring 2027\)](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Cyber-AI-Engineering-Intern--Spring-2027-_2025346-2)<br><sub>“• You will be subject to a background check and must be eligible to work in the United States without Visa sponsorship.”</sub> | Pittsburgh, PA | 🛂❌ no sponsor<br>🌱 spring<br>⚠ unverified | Nov 13 |
 | State Street | [Cyber Security Operations Center Analyst, Full-time Internship \(Jan - June 2027\)](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Cyber-Security-Operations-Center-Analyst--Full-time-Internship--Jan---June-2027-_R-801091) | Quincy, MA | ⚠ unverified | Nov 13 |
 | Tapestry | [Summer IT, Digital &amp; Data Analytics Internship](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-IT--Digital---Data-Analytics-Internship_JR20965)<br><sub>“Please note: Visa sponsorship is not offered for this position.”</sub> | New York, New York, USA \(Corporate Headquarte… | 🛂❌ no sponsor<br>⚠ unverified | Nov 13 |
 | The Allen Institute for Artificial Intelligence | [Research Internship, AI for Neuroscience](https://job-boards.greenhouse.io/thealleninstitute/jobs/8293636) | Seattle, WA |  | Nov 13 |
@@ -132,7 +108,6 @@
 | ASML | [Internship - Data Scientist](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Data-Scientist_J-00356462) | Wilton, CT |  | Nov 12 |
 | AstraZeneca | [Summer 2027 Innovation and AI Transformation Intern](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Boston---MA/Summer-2027-Innovation-and-AI-Transformation-Intern_R-264282-1)<br><sub>“Applicants must have work authorization that does not require future sponsorship.”</sub> | US - Boston - MA | 🛂❌ no sponsor<br>⚠ unverified | Nov 12 |
 | Austal USA | [Information Technology Intern](https://austalusa.wd1.myworkdayjobs.com/austal/job/Mobile-AL/Information-Technology-Intern_R0012220) | Mobile, AL | 🎓 2.0+ GPA | Nov 12 |
-| Blue Cross Blue Shield of Michigan | [Summer 2027 Intern - Data Science / Biostatistician](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14837) | Detroit, MI | 🎓 3.0+ GPA<br>⚠ unverified | Nov 12 |
 | Bosch Group | [AI Research Intern – Time Series Foundation Models](https://jobs.smartrecruiters.com/BoschGroup/744000161339309-ai-research-intern-time-series-foundation-models) | Sunnyvale, CA | ⚠ unverified | Nov 12 |
 | CACI International | [Embedded Software Development Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/External/job/Denver-CO-US/Embedded-Software-Development-Intern---Summer-2027_333147)<br><sub>“Must be legally authorized to work in the United States without the need for employer sponsorship, now or at any me in the future”</sub> | Denver, CO | 🛂❌ no sponsor<br>🔒 clearance<br>🎓 3.0+ GPA<br>⚠ unverified | Nov 12 |
 | Cboe Global Markets | [DevOps Intern](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Overland-Park-OPX/Trade-Desk-Intern_R-4659)<br><sub>“This position is not eligible for visa sponsorship.”</sub> | Overland Park OPX | 🛂❌ no sponsor | Nov 12 |
@@ -154,6 +129,31 @@
 | ServiceNow | [Assoc Security Engineering &amp; Automation Intern](https://jobs.smartrecruiters.com/ServiceNow/744000161209810-assoc-security-engineering-automation-intern-) | Santa Clara, CA |  | Nov 12 |
 | ServiceNow | [Product Security Intern](https://jobs.smartrecruiters.com/ServiceNow/744000161385779-product-security-intern) | San Diego, CA |  | Nov 12 |
 | SharkNinja | [Spring 2027: Digital &amp; Website Technology Intern](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4728326006) | Needham, MA | 🌱 spring | Nov 12 |
+| SharkNinja | [Summer 2027: Data Science Intern \(May to August\)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727539006) | Needham, MA |  | Nov 12 |
+| Stanley Black &amp; Decker, Inc | [Intern, Data Analyst &amp; BI, Summer 2027](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Intern--Data-Analyst---BI--Summer-2027_REQ-1000052481)<br><sub>“This role is not eligible for visa sponsorship \(H1B, OPT/CPT, TN etc\).”</sub> | Towson, MD | 🛂❌ no sponsor<br>🚫 no CPT/OPT | Nov 12 |
+| Toyota Research Institute | [Robotics Intern, Prototyping and Research Operations](https://jobs.lever.co/tri/4f1efb39-385b-4ff9-8e82-1459a6b22628) | Cambridge, MA |  | Nov 12 |
+| Vizient | [2027 Summer Internship - Contract Operations – Analytics](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Contract-Operations---Analytics_36238R-1) | Chicago, IL 60607 |  | Nov 12 |
+| Zoox | [Data Scientist Intern \[Summer 2027\]](https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db) | Foster City, CA |  | Nov 12 |
+| AeroVironment | [GNC / Autonomy Engineering Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Lawrence-KS/GNC---Autonomy-Engineering-Intern_9363)<br><sub>“ITAR Requirement: This position requires access to information that is subject to compliance with the International Traffic Arms Regulations…”</sub> | Lawrence, KS | 📜 ITAR<br>🎓 3.0+ GPA | Nov 11 |
+| Arcesium LLC | [AI Transformation Intern](https://job-boards.greenhouse.io/arcesiumllc/jobs/5257251007) | NY |  | Nov 11 |
+| Arrowstreet Capital | [Quantitative Developer Intern, Summer 2027](https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Quantitative-Developer-Intern--Summer-2027_R1506) | Boston |  | Nov 11 |
+| Bose Corporation | [Agentic AI Engineering Co-op – Active Noise Cancellation / Fall 2027](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Agentic-AI-Engineering-Co-op---Active-Noise-Cancellation---Fall-2027_R29391) | US, MA - Framingham | 🔄 co-op<br>🍂 fall | Nov 11 |
+| Bose Corporation | [Digital Signal Processing ML Software Development Co-op](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Digital-Signal-Processing-ML-Software-Development-Co-op_R29372) | US, MA - Framingham | 🔄 co-op | Nov 11 |
+| Cummins | [Information Technology Co-op Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2442195) | Columbus, IN | 🎓 2.5+ GPA<br>🔄 co-op | Nov 11 |
+| Formlabs Internships | [Hardware R&amp;D Engineering Intern \(Summer 2027\)](https://job-boards.greenhouse.io/formlabsinternships/jobs/8381593) | Somerville, MA |  | Nov 11 |
+| Formlabs Internships | [Hardware Reliability Intern \(Summer 2027\)](https://job-boards.greenhouse.io/formlabsinternships/jobs/8381587) | Somerville, MA |  | Nov 11 |
+| Formlabs Internships | [Hardware Systems Integration Intern \(Summer 2027\)](https://job-boards.greenhouse.io/formlabsinternships/jobs/8381595) | Somerville, MA |  | Nov 11 |
+| Grant Thornton | [Cybersecurity and Privacy Intern - Summer 2027](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/115637)<br><sub>“No visa sponsorship is available for this position.”</sub> | New York, NY | 🛂❌ no sponsor<br>⚠ unverified | Nov 11 |
+| Health Care Service Corporation | [Early Careers - Automation Programmer Intern](https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/TX---Richardson/Early-Careers---Automation-Programmer-Intern_R0059484)<br><sub>“Unrestricted authorization to work in the United States; sponsorship is not available for this role.”</sub> | TX - Richardson | 🛂❌ no sponsor<br>🎓 3.0+ GPA | Nov 11 |
+| HNTB | [Technology Intern - Summer 2027](https://hntb.wd5.myworkdayjobs.com/HNTB_University_Careers/job/Atlanta-GA/Technology-Intern---Summer-2027_R-32424)<br><sub>“Visa sponsorship is not available for this position.”</sub> | Atlanta, GA | 🛂❌ no sponsor | Nov 11 |
+| Lightmatter | [IT and Security Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473539008?gh_jid=5473539008) | Boston, MA |  | Nov 11 |
+| Minitab | [Software Quality Engineer Intern](https://job-boards.greenhouse.io/minitab/jobs/8200698003) | State College, PA |  | Nov 11 |
+| NBCUniversal | [Software Engineering Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000161179529-software-engineering-internships-summer-2027)<br><sub>“For further clarification, candidates currently on any student or exchange visa \(e.g. F-1 CPT, F-1 OPT, J-1, M-1\) are not eligible to apply…”</sub> | Universal City, CA | 🛂❌ no sponsor<br>🚫 no CPT/OPT<br>🎓 3.0+ GPA | Nov 11 |
+| Newrez | [2027 Summer Internship - Software Developer](https://newrez.wd1.myworkdayjobs.com/NRZ/job/TX-Coppell/XMLNAME-2027-Summer-Internship---Software-Developer_R10390)<br><sub>“Newrez does not consider visa sponsorship for early career program opportunities.”</sub> | TX, Coppell | 🛂❌ no sponsor | Nov 11 |
+| PTC | [Creo Graphics Engineering Intern \(Summer 2027\)](https://ptc.wd1.myworkdayjobs.com/PTC/job/Boston-MA-USA/Creo-Graphics-Engineering-Intern--Summer-2027-_JR112970)<br><sub>“Applicants must be authorized to work in the United States without requiring current or future sponsorship from PTC.”</sub> | Boston, MA | 🛂❌ no sponsor | Nov 11 |
+| REGENT | [Cybersecurity &amp; IT Operations Intern \(Summer\)](https://jobs.ashbyhq.com/REGENT/dfdbb28f-f289-45b9-a2e5-158d81b93524) | North Kingstown, RI |  | Nov 11 |
+| REGENT | [Radar Signal Processing Intern \(Summer\)](https://jobs.ashbyhq.com/REGENT/2b98602b-2060-45c7-a916-ae7ca9656fd3) | North Kingstown, RI |  | Nov 11 |
+| Rockwell Automation | [Intern, Software Developer/Engineering](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/Intern--Software-Developer-Engineering_R26-8666-1)<br><sub>“Legal authorization to work in the U.S. We will not sponsor individuals for employment visas, now or in the future, for this job opening.”</sub> | Mequon, WI | 🛂❌ no sponsor | Nov 11 |
 
 [⬅ INTERNSHIPS page 4](INTERNSHIPS-4.md) · page 5 of 18 · [INTERNSHIPS page 6 ➡](INTERNSHIPS-6.md)
 

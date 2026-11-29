@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 2118 open · page 1 of 18 · updated 2026-11-28
+[⬅ Back to the main page](./) · 2067 open · page 1 of 18 · updated 2026-11-29
 
 page 1 of 18 · [INTERNSHIPS page 2 ➡](INTERNSHIPS-2.md)
 
@@ -34,24 +34,16 @@ page 1 of 18 · [INTERNSHIPS page 2 ➡](INTERNSHIPS-2.md)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Brex | [Software Engineer, Intern \(Summer 2027\)](https://www.brex.com/careers/8936403002?gh_jid=8936403002) | San Francisco, CA | ⚠ unverified | — |
-| Formlabs | [2027 \(Summer\) - Manufacturing - Manufacturing Test Software Intern](https://careers.formlabs.com/job/8374598/apply/?gh_jid=8374598) | Somerville, MA | ⚠ unverified | — |
-| General Dynamics Mission Systems | [Software Test Engineering Intern - Space and Embedded Crypto](https://careers-gdms.icims.com/jobs/75632/software-test-engineering-intern---space-and-embedded-crypto/job) | Scottsdale, AZ, US; Remote | 🌐 remote<br>⚠ unverified | — |
-| IDEMIA | [Cloud Software Engineering Internship](https://uscareers-idemia.icims.com/jobs/8707/cloud-software-engineering-internship/job) | Reston, VA | ⚠ unverified | — |
-| IDEMIA | [Full Stack Software Engineering Internship](https://uscareers-idemia.icims.com/jobs/8708/full-stack-software-engineering-internship/job) | Eden Prairie, MN | ⚠ unverified | — |
-| Keysight Technologies | [EDA AI/ML Software Intern](https://jobs.keysight.com/external/jobs/54582) | Calabasas, CA | ⚠ unverified | — |
-| SAS | [Summer 2027 - Software Developer Intern \(Go/Golang Experience\)](https://careers-sas.icims.com/jobs/42797/summer-2027---software-developer-intern-%28go-golang-experience%29/job) | Cary HQ, NC | ⚠ unverified | — |
-| Springs Window Fashions | [Consumer Business Unit - AI Analyst Internship - Summer 2027](https://careers-springswindowfashions.icims.com/jobs/12875/consumer-business-unit---ai-analyst-internship---summer-2027/job) | MIDDLETON, WI | ⚠ unverified | — |
-| Springs Window Fashions | [Consumer Business Unit - Data Analyst Internship - Summer 2027](https://careers-springswindowfashions.icims.com/jobs/12874/consumer-business-unit---data-analyst-internship---summer-2027/job) | MIDDLETON, WI | ⚠ unverified | — |
-| Springs Window Fashions | [Dealer Business Operations &amp; Analytics Internship - Summer 2027](https://careers-springswindowfashions.icims.com/jobs/12886/dealer-business-operations-%26-analytics-internship---summer-2027/job) | MIDDLETON, WI | ⚠ unverified | — |
-| Springs Window Fashions | [Software Engineering Internship - Summer 2027](https://careers-springswindowfashions.icims.com/jobs/12891/software-engineering-internship---summer-2027/job) | LONG ISLAND CITY, NY | ⚠ unverified | — |
-| V2X | [Artificial Intelligence Intern 2027](https://careers.gov2x.com/why-gov2x/jobs/62843) | Indianapolis, IN | ⚠ unverified | — |
-| Waymo | [2027 Summer Intern, BS, Software Engineering, Labeling](https://careers.withwaymo.com/jobs?gh_jid=8238525) | Mountain View, CA | ⚠ unverified | — |
-| Waymo | [2027 Summer Intern, BS, Waymo ML Ops &amp; Automation](https://careers.withwaymo.com/jobs?gh_jid=8257237) | Mountain View, CA | ⚠ unverified | — |
-| Waymo | [2027 Summer Intern, BS/MS, Software Engineering, Maneuvering Tech](https://careers.withwaymo.com/jobs?gh_jid=8203200) | San Francisco, CA | ⚠ unverified | — |
+| General Dynamics Mission Systems | [FPGA Engineer Intern](https://careers-gdms.icims.com/jobs/78722/fpga-engineer-intern/job) | Scottsdale, AZ | ⚠ unverified | — |
+| International | [AI/ML Intern](https://careers.international.com/jobs/60456) | Lisle, IL | ⚠ unverified | — |
+| International | [IT Security Intern](https://careers.international.com/jobs/60661) | Lisle, IL | ⚠ unverified | — |
+| Keysight Technologies | [EDA AI/ML Layout Engineering Intern](https://jobs.keysight.com/external/jobs/54606) | Calabasas, CA | ⚠ unverified | — |
+| Keysight Technologies | [R&amp;D Software Engineering Internship](https://jobs.keysight.com/external/jobs/54724) | Colorado Springs, CO | ⚠ unverified | — |
+| Schneider Electric | [Technical Support Engineering Intern](https://careers.se.com/jobs/134954) | Irvine, CA | ⚠ unverified | — |
+| Shure | [Mobile Applications \(Android\) Intern](https://careersus-shure.icims.com/jobs/5006/mobile-applications-%28android%29-intern/job) | Niles, IL | ⚠ unverified | — |
+| Walmart | [Summer 2027 Corporate Intern: APD Automation Engineer](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170)<br><sub>“IMMIGRATION SPONSORSHIP IS NOT AVAILABLE FOR THIS ROLE”</sub> | \(USA\) Together Building AR Bentonville Home O… | 🛂❌ no sponsor<br>⚠ unverified | Nov 29 |
 | Procter &amp; Gamble | [Data Engineer Internship \(m/f/x\)](https://pg.wd5.myworkdayjobs.com/1000/job/JIJONA-PLANT/Data-Engineer-Internship--m-f-x-_R000156073) | JIJONA PLANT |  | Nov 27 |
 | SAP IT Business Systeme | [Diploma Student / Intern-SAP &amp; AI Development Intern – Oil &amp; Gas Field Logistics](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164034508-diploma-student-intern-sap-ai-development-intern-oil-gas-field-logistics) | Bangalore, IN |  | Nov 27 |
-| Walmart | [Summer 2027 Corporate Intern: APD Automation Engineer](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170)<br><sub>“IMMIGRATION SPONSORSHIP IS NOT AVAILABLE FOR THIS ROLE”</sub> | \(USA\) Together Building AR Bentonville Home O… | 🛂❌ no sponsor<br>⚠ unverified | Nov 27 |
 | SAP IT Business Systeme | [SAP iXp Intern – Order to Invoice Cloud, Software &amp; Support](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000163918509-sap-ixp-intern-order-to-invoice-cloud-software-support) | Buenos Aires, AR |  | Nov 26 |
 | Thales | [Cryptography Bill of Material \(CBOM\) and Post-Quantum Cryptography \(PQC\) Internship \(6 months full time\)](https://thales.wd3.myworkdayjobs.com/Careers/job/Praha/Cryptography-Bill-of-Material--CBOM--and-Post-Quantum-Cryptography--PQC--Internship--6-months-full-time-_R0340929-1) | Praha | ⚠ unverified | Nov 26 |
 | AeroVironment | [Cyber Internship](https://avav.wd1.myworkdayjobs.com/AVAV/job/Sunrise-FL/Cyber-Internship_9430)<br><sub>“U.S. Citizenship required.”</sub> | Sunrise, FL | 🗽 citizens<br>🎓 3.0+ GPA | Nov 25 |
@@ -154,6 +146,14 @@ page 1 of 18 · [INTERNSHIPS page 2 ➡](INTERNSHIPS-2.md)
 | Badger Meter | [Business Analytics Intern](https://badgermeter.wd5.myworkdayjobs.com/US_CareerSite/job/US---WI---Milwaukee-HQ/Business-Analytics-Intern_4677) | US - WI - Milwaukee HQ |  | Nov 23 |
 | Barclays | [Markets Quantitative Analyst Summer Internship Program 2028 New York](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Markets-Quantitative-Analyst-Summer-Internship-Program-2028-New-York_JR-0000139049) | New York, 745 7th Avenue | 🎓 3.4+ GPA | Nov 23 |
 | Booz Allen | [University - 2027 Summer Games Cyber Security Intern - McLean, VA](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University---2027-Summer-Games-Cyber-Security-Intern---McLean--VA_R0248034)<br><sub>“Ability to obtain a Secret clearance”</sub> | McLean, VA | 🔒 secret<br>⚠ unverified | Nov 23 |
+| CACI International | [Software Development Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/External/job/Remote-Any-State/Software-Development-Intern---Summer-2027_335425)<br><sub>“Must be legally authorized to work in the United States without the need for employer sponsorship, now or at any time in the future.”</sub> | Remote \(Any State\) | 🛂❌ no sponsor<br>🌐 remote<br>⚠ unverified | Nov 23 |
+| Cadence Design Systems | [Software Engineering Intern - Circuit Simulation](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251) | AUSTIN |  | Nov 23 |
+| Camping World | [IT Support Intern](https://campingworld.wd5.myworkdayjobs.com/Jobs/job/Lincolnshire-IL-HHC/IT-Support-Intern_26_09289) | Lincolnshire, IL \(HHC\) |  | Nov 23 |
+| Centene Corporation | [Community Impact Data &amp; Reporting Intern \(Undergraduate - Summer\)](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Intern--Undergraduate---Summer-_1674027)<br><sub>“Applicants must be authorized to work in the United States without current or future employer sponsorship.”</sub> | Remote-MO | 🛂❌ no sponsor<br>🌐 remote<br>⚠ unverified | Nov 23 |
+| Children's Wisconsin | [Neurophysiology Tech Intern - Current END Program - Milwaukee](https://cwi.wd1.myworkdayjobs.com/CW_Careers/job/Milwaukee-WI/Neurophysiology-Tech-Intern---Current-END-Program---Milwaukee_R17208-1) | Milwaukee, WI |  | Nov 23 |
+| Cigna Healthcare | [Business Analytics Intern](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bloomfield-CT/Business-Analytics-Intern_26012472)<br><sub>“Therefore, this temporary internship is open only to individuals who are eligible for employment in the United States and who would not requ…”</sub> | Bloomfield, CT | 🚫 no CPT/OPT<br>⚠ unverified | Nov 23 |
+| Entegris | [Cyber Threat Analyst Co-Op - Spring 2027](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Chaska-MN/Cyber-Threat-Analyst-Co-Op_REQ-14505) | Chaska, MN | 🔄 co-op<br>🌱 spring | Nov 23 |
+| Federal Home Loan Bank of Indianapolis | [Data Platform Engineer Intern](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Data-Platform-Engineer-Intern_R646) | Indianapolis |  | Nov 23 |
 
 page 1 of 18 · [INTERNSHIPS page 2 ➡](INTERNSHIPS-2.md)
 
