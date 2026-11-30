@@ -1,6 +1,8 @@
 # Hardware and chips
 
-[⬅ Back to the main page](./) · 143 open · updated 2026-11-29
+[⬅ Back to the main page](./) · 142 open · page 1 of 2 · updated 2026-11-30
+
+page 1 of 2 · [track hardware page 2 ➡](track-hardware-2.md)
 
 Chip design, FPGA and ASIC work, and design verification. New to this track? Read the [Hardware and chips section of the Career tracks guide](guides/tracks.md#hardware-and-chips).
 
@@ -39,7 +41,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
 | General Dynamics Mission Systems | [FPGA Engineer Intern](https://careers-gdms.icims.com/jobs/78722/fpga-engineer-intern/job) | Scottsdale, AZ | ⚠ unverified | — |
-| Marvell Technology | [Design Verification - Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Design-Verification---Intern_2604487) | Yokneam |  | Nov 25 |
+| Marvell Technology | [Design Verification - Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Design-Verification---Intern_2604487) | Yokneam | ⚠ unverified | Nov 25 |
 | NVIDIA | [NVIDIA 2027 Internships: Hardware ASIC Design](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-ASIC-Design_JR2023486) | US, CA, Santa Clara | ⚠ unverified | Nov 25 |
 | NVIDIA | [NVIDIA 2027 Internships: Hardware Design for Test \(DFT\)](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-Design-for-Test--DFT-_JR2023487-1) | US, CA, Santa Clara | ⚠ unverified | Nov 25 |
 | NVIDIA | [NVIDIA 2027 Internships: Hardware Engineering](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-Engineering_JR2023508-1) | US, CA, Santa Clara | ⚠ unverified | Nov 25 |
@@ -51,7 +53,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Intel Corporation | [Design Verification Intern 2027](https://intel.wd1.myworkdayjobs.com/External/job/US-Colorado-Fort-Collins/Design-Verification-Intern-2027_JR0287646) | US, Colorado, Fort Collins |  | Nov 24 |
 | Lightmatter | [Design Verification, Intern Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5493962008?gh_jid=5493962008) | Boston, MA |  | Nov 24 |
 | Lightmatter | [Design Verification, Intern Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008) | Mountain View, CA |  | Nov 24 |
-| Ralliant | [Hardware Engineering Co-Op](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10451) | Solon, OH | 🔄 co-op | Nov 24 |
+| Ralliant | [Hardware Engineering Co-Op](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10451) | Solon, OH | 🔄 co-op<br>⚠ unverified | Nov 24 |
 | RTX | [Semiconductor Foundry Intern \(Summer 2027\)](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-ANDOVER-AR2--362-Lowell-St--AR2-PLYMOUTH-BLDG/Semiconductor-Foundry-Intern--Summer-2027-_01875840)<br><sub>“U.S. Citizen, U.S. Person, or Immigration Status Requirements: U.S. citizenship is required, as only U.S. citizens are authorized to access…”</sub> | US-MA-ANDOVER-AR2 \~ 362 Lowell St \~ AR2 PLYMO… | 🗽 citizens<br>⚠ unverified | Nov 23 |
 | Lightmatter | [Silicon Validation &amp; Test Automation, Intern Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473832008?gh_jid=5473832008) | Mountain View, CA |  | Nov 19 |
 | Ralliant | [System Level Verification Engineer Intern \(Summer 2027\)](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11168)<br><sub>“US citizenship is not required for most positions.”</sub> |  | 🗽 citizens | Nov 19 |
@@ -130,8 +132,8 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Hewlett Packard Enterprise | [ASIC Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Durham-North-Carolina-United-States-of-America/ASIC-Engineering-Intern_1214213) | Durham, NC | ⚠ unverified | Oct 2 |
 | Cisco | [Hardware Engineer I \(Co-op\) - United States](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Hardware-Engineer-I--Co-op----United-States_2025369) | San Jose, CA | 🔄 co-op<br>⚠ unverified | Oct 1 |
 | Micron Technology | [Intern - Semiconductor Research &amp; Technology Development](https://micron.wd1.myworkdayjobs.com/External/job/Albany-NY/Intern---Semiconductor-Research---Technology-Development_JR110876) | Albany, NY | ⚠ unverified | Oct 1 |
-| Astranis | [RF Hardware Intern \(Winter 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4708417006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco | 🗽 citizens | Sep 30 |
-| Base Power Company | [Hardware Reliability &amp; Test Engineering Intern](https://jobs.ashbyhq.com/base-power/fbb553e1-5fb8-49a1-b5a5-9c7dde6b4406) | Austin, TX |  | Sep 30 |
+| Astranis | [RF Hardware Intern \(Winter 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4708417006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco | 🗽 citizens<br>⏳ 60+ days | Sep 30 |
+| Base Power Company | [Hardware Reliability &amp; Test Engineering Intern](https://jobs.ashbyhq.com/base-power/fbb553e1-5fb8-49a1-b5a5-9c7dde6b4406) | Austin, TX | ⏳ 60+ days | Sep 30 |
 | Hermeus | [Flight Software Engineering Intern \(Simulation/Hardware-In-The-Loop\) - Spring &amp; Summer 2027](https://jobs.lever.co/hermeus/78008094-ca81-4a0c-9a18-93b30f932acd)<br><sub>“The person hired will have access to information and items subject to U.S. export controls, and therefore, must either be a “U.S. person” as…”</sub> | Los Angeles, CA | 🗽 citizens<br>🎓 3.0+ GPA<br>🌱 spring<br>⏳ 60+ days | Sep 29 |
 | Hewlett Packard Enterprise | [Electrical Hardware Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Hardware-Engineering-Intern_1213421) | Spring, TX | ⚠ unverified<br>⏳ 60+ days | Sep 29 |
 | Muon Space | [GNC Hardware Engineering Intern \(Summer 2027\)](https://job-boards.greenhouse.io/muonspace/jobs/5252677007)<br><sub>“To conform to U.S. Government export regulations applicable to that information, applicant must either be \(A\) a U.S. person, defined as a \(i…”</sub> | Mountain View, CA | 🗽 citizens<br>⏳ 60+ days | Sep 29 |
@@ -158,33 +160,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Solidigm | [2027 Graduate Hardware, Validation, and Product Engineering Internships - US](https://jobs.smartrecruiters.com/Solidigm/744000147613779-2027-graduate-hardware-validation-and-product-engineering-internships-us) | Rancho Cordova, CA | ⏳ 60+ days | Sep 5 |
 | Solidigm | [2027 Undergraduate Hardware &amp; Product Development Engineering Internships – US](https://jobs.smartrecruiters.com/Solidigm/744000147613839-2027-undergraduate-hardware-product-development-engineering-internships-us) | Rancho Cordova, CA | ⏳ 60+ days | Sep 5 |
 | Hewlett Packard Enterprise | [Pre-Silicon Diagnostics Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/Pre-Silicon-Diagnostics-Intern_1213394) | Ft. Collins, CO | ⚠ unverified<br>⏳ 60+ days | Sep 3 |
-| Hewlett Packard Enterprise | [Hardware Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Hardware-Engineering-Intern_1213408) | Spring, TX | ⚠ unverified<br>⏳ 60+ days | Sep 2 |
-| Texas Instruments | [Design Verification Engineering Intern - Bachelors](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017545)<br><sub>“Texas Instruments will not sponsor job applicants for visas or work authorization for this position.”</sub> | Dallas, TX | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>⏳ 60+ days | Sep 2 |
-| Amazon | [ASIC Engineer Intern, Annapurna Labs - 2027](https://www.amazon.jobs/en/jobs/10517535/asic-engineer-intern-annapurna-labs-2027) | Cupertino, CA | ⏳ 60+ days | Aug 27 |
-| Amazon | [Cloud Hardware Development Engineer Intern, Annapurna Labs - 2027](https://www.amazon.jobs/en/jobs/10517649/cloud-hardware-development-engineer-intern-annapurna-labs-2027) | Austin, TX | ⏳ 60+ days | Aug 27 |
-| Ambarella | [DFT Engineer Intern](https://ambarella.wd108.myworkdayjobs.com/Ambarella/job/US-Headquarters/DFT-Engineer-Intern_JR100360) | US Headquarters | ⏳ 60+ days | Aug 27 |
-| Ambarella | [Verification Engineer Intern](https://ambarella.wd108.myworkdayjobs.com/Ambarella/job/US-Headquarters/Verification-Engineer-Intern_JR100364) | US Headquarters | ⏳ 60+ days | Aug 27 |
-| Ambarella | [ASIC Design Engineer Intern](https://ambarella.wd108.myworkdayjobs.com/Ambarella/job/US-Headquarters/ASIC-Design-Engineer-Intern_JR100357) | US Headquarters | ⏳ 60+ days | Aug 26 |
-| Base Power Company | [Hardware Technical Program Management Intern](https://jobs.ashbyhq.com/base-power/c6228333-5f84-4363-9a3a-fd1dfb8ad1a2) | Austin, TX | ⏳ 60+ days | Aug 25 |
-| Analog Devices | [Digital Design Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-NC-Durham/Digital-Design-Engineer-Intern_R265298) | US, NC, Durham | ⏳ 60+ days | Aug 24 |
-| SpaceX | [Spring 2027 Silicon Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8636134002?gh_jid=8636134002)<br><sub>“ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a \(i\) U.S. citizen or national, \(ii\) U.S. lawful, per…”</sub> | Flexible - Any SpaceX Site | 📜 ITAR<br>🎓 3.5+ GPA<br>🔄 co-op<br>🌱 spring<br>⏳ 60+ days | Aug 3 |
-| SpaceX | [Summer 2027 Silicon Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621763002?gh_jid=8621763002)<br><sub>“ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a \(i\) U.S. citizen or national, \(ii\) U.S. lawful, per…”</sub> | Flexible - Any SpaceX Site | 📜 ITAR<br>🎓 3.5+ GPA<br>🔄 co-op<br>⏳ 60+ days | Aug 3 |
-| HPR | [FPGA Engineering Intern - Summer 2027](https://job-boards.greenhouse.io/hyannisportresearch/jobs/7822801003)<br><sub>“Please note: HPR currently does not currently provide employment sponsorship”</sub> | Needham, MA | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>⏳ 60+ days | Jul 31 |
-| Virtu Financial | [2027 Internship- Hardware Engineer \(FPGA\)](https://job-boards.greenhouse.io/virtu/jobs/8657286002) | Austin, TX | 🧪 OA<br>⏳ 60+ days | Jul 29 |
-| Base Power Company | [Hardware Engineering Intern](https://jobs.ashbyhq.com/base-power/f22cee0e-55d9-42cd-806e-1c1fc7217770) | Austin, TX | ⏳ 60+ days | May 21 |
-| Etched | [DFT Intern](https://jobs.ashbyhq.com/Etched/5f1f5739-3b58-467c-b351-ff183c94d96d) | San Jose | ⏳ 60+ days | Apr 13 |
-| Penn State University | [Electronic Systems and Hardware Co-Op](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Warminster-PA/Electronic-Systems-and-Hardware-Co-Op_REQ_0000066567-1)<br><sub>“You will be subject to a government security investigation and you must be a U.S. citizen to apply.”</sub> | Warminster, PA | 🗽 citizens<br>🔄 co-op<br>⚠ unverified<br>⏳ 60+ days | Apr 28 |
 
-## New grad (7)
-
-| Company | Role | Location | Tags | Posted |
-|---|---|---|---|---|
-| General Motors | [Entry-Level - Compute Platforms &amp; SoC/MCU Semiconductor Systems Researcher](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Entry-Level---Compute-Platforms---SoC-MCU-Semiconductor-Systems-Researcher_JR-202621829)<br><sub>“The position is subject to export control restrictions and requires the successful candidate to be a U.S. Person \(U.S. citizen, U.S. permane…”</sub> | Warren, MI | 🗽 citizens<br>⚠ unverified | Nov 12 |
-| GE Aerospace | [Entry Level - FPGA Design/Verification Engineer](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Grand-Rapids/Entry-Level---FPGA-Design-Verification-Engineer_R5041307-1) | Grand Rapids |  | Nov 10 |
-| Leidos | [Entry-Level Electrical Hardware Design Engineer](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Entry-Level-Electrical-Hardware-Design-Engineer_R-00194096)<br><sub>“Security Requirements: Candidate must be a US Citizen and possess \(and be able to maintain\) a Final Secret Clearance or meet the eligibility…”</sub> | Huntsville, AL | 🗽 citizens<br>🔒 secret<br>🎓 3.0+ GPA<br>⚠ unverified | Nov 9 |
-| Motorola Solutions | [Entry Level Control Hardware Development Engineer](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Entry-Level-Control-Hardware-Development-Engineer_R67706)<br><sub>“Employer work permit sponsorship is not available for this position”</sub> | Schaumburg, IL | 🛂❌ no sponsor | Oct 22 |
-| Freeform | [FPGA Engineer \(New Grad Summer 2027\)](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8016243003) | Los Angeles, CA \(On-site\) |  | Oct 7 |
-| Blue Origin | [ASIC Engineer - Early Career](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/ASIC-Engineer---Early-Career_R70802)<br><sub>“Applicants for employment at Blue Origin must be a U.S. citizen or national, U.S. permanent resident \(i.e. current Green Card holder\), or la…”</sub> | Greater Seattle Area | 🗽 citizens<br>⚠ unverified<br>⏳ 60+ days | Aug 20 |
-| Quantiq | [Hardware Developer- New Graduate](https://job-boards.greenhouse.io/quantiq/jobs/4280673009) | Chicago, IL | ⏳ 60+ days | Jun 11 |
+page 1 of 2 · [track hardware page 2 ➡](track-hardware-2.md)
 
 _Listings and tags are generated automatically from employers' postings and can be wrong or out of date. Always read the full posting._

@@ -1,6 +1,6 @@
 # Early Programs (freshmen & sophomores)
 
-[⬅ Back to the main page](./) · 6 open · updated 2026-11-29
+[⬅ Back to the main page](./) · 5 open · updated 2026-11-30
 
 Postings that say freshmen or sophomores can apply, or programs built for them. The grey line under each title is the sentence from the posting, so you can check it.
 
@@ -38,7 +38,6 @@ Only a few programs are open at a time. Freshmen and sophomores should also chec
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Google | [STEP \(Student Training in Engineering Program\)](https://buildyourfuture.withgoogle.com/programs/step)<br><sub>“Our STEP program is a developmental opportunity for first- and second-year undergraduate students with a passion for technology and Computer…”</sub> |  |  | — |
 | Microsoft | [Explore Microsoft Internship](https://careers.microsoft.com/students/us/en/ur-lp-united-states)<br><sub>“Created for first- and second-year college students, Explore Microsoft is a 12-week summer internship that lets you try out different softwa…”</sub> |  |  | — |
 | TruStage | [Information Technology - Development and Infrastructure Internship \(hybrid\)](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Wisconsin---Remote/Enterprise-Information---Technology-Internship--Hybrid-_R-012155)<br><sub>“Most appropriate for freshmen and sophomores.”</sub> | Wisconsin - Remote | 🌐 remote | Nov 23 |
 | CrowdStrike | [AI Research Launch Intern](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/AI-Research-Launch-Intern_R30599)<br><sub>“The CrowdStrike Launch Internship Program is an exclusive early-career opportunity designed for exceptional freshmen and sophomore level stu…”</sub> | USA - Sunnyvale, CA | ⚠ unverified | Nov 17 |
