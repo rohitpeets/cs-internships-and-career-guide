@@ -14,21 +14,34 @@ from pathlib import Path
 import jsonschema
 
 sys.path.insert(0, str(Path(__file__).parent))
-from common import DATA, POSTINGS, load_json  # noqa: E402
+from common import DATA, POSTINGS, ROOT, load_json  # noqa: E402
+
+
+def git(*args):
+    return subprocess.run(["git", *args], capture_output=True, text=True, encoding="utf-8", check=True, cwd=ROOT).stdout
 
 
 def previous_count(n=7):
     try:
-        log = subprocess.run(["git", "log", f"-{n}", "--format=%H %s", "--", "data/postings.json"],
-                             capture_output=True, text=True, encoding="utf-8", check=True).stdout.splitlines()
-        shas = []
-        for line in log:  # a commit whose message has [reset-baseline] is an intended shrink: look no further back
-            shas.append(line.split()[0])
-            if "[reset-baseline]" in line:
+        # the marker may sit on any recent commit, whatever files it changed, so scan every message (%B), not just postings.json commits
+        base = None
+        for entry in git("log", f"-{n}", "--format=%H%x00%B%x01").split("\x01"):
+            sha, _, body = entry.strip().partition("\x00")
+            if sha and "[reset-baseline]" in body:  # an intended shrink: look no further back than this commit
+                base = sha
                 break
+        if base:
+            shas = [base] + git("log", f"-{n}", "--format=%H", f"{base}..HEAD", "--", "data/postings.json").split()
+        else:
+            shas = git("log", f"-{n}", "--format=%H", "--", "data/postings.json").split()
         counts = []
         for sha in shas:
-            out = subprocess.run(["git", "show", f"{sha}:data/postings.json"], capture_output=True, text=True, encoding="utf-8", check=True).stdout
+            try:
+                out = git("show", f"{sha}:data/postings.json")
+            except subprocess.CalledProcessError:  # a baseline commit that has no postings.json yet
+                if sha == base:
+                    continue
+                raise
             counts.append(len(json.loads(out)))
         return max(counts) if counts else None
     except FileNotFoundError:  # git isn't installed: can't check, said loudly below
@@ -42,12 +55,12 @@ def main():
     jsonschema.validate(rows, schema, format_checker=jsonschema.FormatChecker())
     prev = previous_count()
     if prev and len(rows) < prev * 0.5:
-        sys.exit(f"open postings fell from {prev} (7-commit high) to {len(rows)}; refusing to publish")
+        sys.exit(f"open postings (including uncertain) fell from {prev} (7-commit high) to {len(rows)}; refusing to publish")
     if prev is None and os.environ.get("GITHUB_ACTIONS"):
         sys.exit("no postings.json in git history; the Action checks out full history, so this means something is wrong")
     if prev is None:
         print("WARNING: no previous postings.json found in git history; the shrink guard was skipped")
-    print(f"valid: {len(rows)} postings" + (f" (7-commit high {prev})" if prev is not None else ""))
+    print(f"valid: {len(rows)} postings (open and uncertain)" + (f" (7-commit high {prev})" if prev is not None else ""))
 
 
 if __name__ == "__main__":
