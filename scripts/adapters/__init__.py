@@ -59,8 +59,9 @@ def paginate(call, step, cap=1000):
         items, total = call(offset)
         out += items
         offset += step
-        if not items or len(items) < step:  # a short page is the end of the feed
-            return out, True
+        if not items or len(items) < step:  # a short page is the end of the feed, unless `total` says more remain
+            more = isinstance(total, int) and not isinstance(total, bool) and total > len(out)
+            return out, not more
         if isinstance(total, int) and not isinstance(total, bool) and total > 0 and offset >= total:
             return out, True
         if offset >= cap:
@@ -71,6 +72,7 @@ def each(items, build, source):
     """build(item) for every item; an item missing a field is skipped and logged, so one odd posting
     can't fail the whole board (which would leave all its rows unverified). A skip also makes the
     result incomplete, so the skipped posting isn't counted as closed while it may still be open."""
+    items = list(items)
     out, skipped = [], 0
     for j in items:
         try:
@@ -78,6 +80,8 @@ def each(items, build, source):
         except (KeyError, TypeError, AttributeError, ValueError) as e:
             skipped += 1
             print(f"  {source}: skipped one malformed posting ({type(e).__name__}: {str(e)[:60]})")
+    if items and (not out or skipped * 2 > len(items)):  # mostly or entirely unreadable: the format changed
+        raise ShapeError(f"{source}: skipped {skipped} of {len(items)} postings")
     return Jobs(out, skipped == 0)
 
 
