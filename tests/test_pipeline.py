@@ -135,6 +135,7 @@ def test_manual_early_program_keeps_its_section(tmp_path, monkeypatch):
 
 def test_shrink_guard_uses_7_commit_high_and_reset(tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(validate, "ROOT", tmp_path)  # git calls now pin to validate.ROOT, not process cwd
     (tmp_path / "data").mkdir()
     g = lambda *a: subprocess.run(["git", *a], check=True, capture_output=True)
     g("init", "-q")

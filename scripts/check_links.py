@@ -56,18 +56,20 @@ def main():
         if state == "open":
             r.update(status="uncertain" if r.get("unverified") else "open", misses=0, uncertain_since=None)
         elif state == "closed":
-            r["misses"] = r.get("misses", 0) + 1
-            if r["misses"] >= 2:
+            if r.get("last_checked") != today():  # two strikes must fall on two different days, so a second run the same day adds none
+                r["misses"] = r.get("misses", 0) + 1
+            if r.get("misses", 0) >= 2:
                 removed.append({**r, "removed_on": today(), "reason": "link closed twice"})
                 continue
         else:
             r["status"] = "uncertain"
+            r["misses"] = 0  # an unclear answer breaks the run of closed answers
             if not r.get("unverified"):  # unverified rows have an expiry date instead of a 7-day clock
                 r["uncertain_since"] = r.get("uncertain_since") or today()  # the 7-day expiry at the top of the loop handles it
         r["last_checked"] = today()
         keep.append(r)
+    save_json(REMOVED, removed)  # first, like merge_local: a crash never loses a closed row
     save_json(POSTINGS, keep)
-    save_json(REMOVED, removed)
     print(f"checked; open rows now {len(keep)}")
 
 
