@@ -65,21 +65,36 @@
     var timer = null;
 
     /* Cross-page search: lazy-load the full index on first keystroke */
-    var allJobs = null, loadingIndex = false;
+    var allJobs = null, indexPromise = null, indexFailed = false;
+    var UNAVAILABLE = 'Search across other pages is unavailable.';
     var crossBox = document.createElement('div');
     crossBox.className = 'cross-page-results';
-    crossBox.setAttribute('aria-live', 'polite');
     crossBox.hidden = true;
     bar.parentNode.insertBefore(crossBox, bar.nextSibling);
-    function loadIndex(cb) {
-      if (allJobs) return cb();
-      if (loadingIndex) return;
-      loadingIndex = true;
+    var emptyBox = document.createElement('div');
+    emptyBox.className = 'filter-empty';
+    emptyBox.hidden = true;
+    var emptyText = document.createElement('span');
+    emptyText.textContent = 'No jobs match. ';
+    var clearBtn = document.createElement('button');
+    clearBtn.type = 'button';
+    clearBtn.textContent = 'Clear filters';
+    emptyBox.appendChild(emptyText);
+    emptyBox.appendChild(clearBtn);
+    crossBox.parentNode.insertBefore(emptyBox, crossBox.nextSibling);
+    // One shared, cached request: every caller gets the same promise, and a failure is not retried.
+    function loadIndex() {
+      if (indexPromise) return indexPromise;
       var base = document.querySelector('link[rel="canonical"]');
       var root = base ? base.href.replace(/[^/]*$/, '') : location.href.replace(/[^/]*$/, '');
-      fetch(root + 'assets/search-index.json').then(function (r) { return r.json(); }).then(function (data) {
-        allJobs = data; cb();
-      }).catch(function () { loadingIndex = false; });
+      indexPromise = fetch(root + 'assets/search-index.json').then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        return r.json();
+      }).then(function (data) {
+        if (!Array.isArray(data)) throw new Error('bad index');
+        allJobs = data; later();
+      }).catch(function () { indexFailed = true; later(); });
+      return indexPromise;
     }
     var currentPageFile = location.pathname.split('/').pop() || 'index.html';
     if (currentPageFile.indexOf('.') === -1) currentPageFile += '.html';
@@ -96,9 +111,10 @@
       return true;
     }
 
+    var PAGE_FILE = /^[A-Za-z0-9_-]+\.html$/;
     function searchCrossPage(words, openOnly, remoteOnly, termOnly) {
       if (!allJobs || !words.length && !openOnly && !remoteOnly && !termOnly) {
-        crossBox.hidden = true; return;
+        crossBox.hidden = true; return 0;
       }
       // Index entries: [company, title, location, tags, url, page_file]
       var pageCounts = {};  // page_file → count
@@ -106,6 +122,7 @@
       for (var i = 0; i < allJobs.length; i++) {
         var j = allJobs[i];
         if (j[5] === currentPageFile) continue;  // skip current page
+        if (!PAGE_FILE.test(j[5])) continue;  // only well-formed page names become links
         var text = (j[0] + ' ' + j[1] + ' ' + j[2] + ' ' + j[3]).toLowerCase();
         if (words.length && !matchesFilter(text, words)) continue;
         if (openOnly && RESTRICTED.test(j[3].toLowerCase())) continue;
@@ -114,11 +131,11 @@
         pageCounts[j[5]] = (pageCounts[j[5]] || 0) + 1;
         totalOther++;
       }
-      if (totalOther === 0) { crossBox.hidden = true; return; }
+      if (totalOther === 0) { crossBox.hidden = true; return 0; }
       // Build links grouped by section
       var base = location.pathname.replace(/[^/]*$/, '');
-      var html = '<strong>' + totalOther + ' more match' + (totalOther > 1 ? 'es' : '') + ' on other pages:</strong> ';
-      var links = [];
+      var lead = document.createElement('strong');
+      lead.textContent = totalOther + ' more match' + (totalOther > 1 ? 'es' : '') + ' on other pages:';
       var pages = Object.keys(pageCounts).sort();
       var SECTION_NAMES = {
         'INTERNSHIPS': 'Internships', 'NEW_GRAD': 'New Grad',
@@ -131,11 +148,20 @@
         var pageNum = stem.match(/-(\d+)$/);
         var friendly = SECTION_NAMES[section] || section.replace(/_/g, ' ');
         var label = pageNum ? friendly + ' p.' + pageNum[1] : friendly;
-        links.push('<a href="' + base + pf + location.search + '">' + label + ' (' + pageCounts[pf] + ')</a>');
+        var a = document.createElement('a');
+        a.href = base + pf + location.search;
+        a.textContent = label + ' (' + pageCounts[pf] + ')';
+        links.push(a);
       }
-      html += links.join(', ');
-      crossBox.innerHTML = html;
+      crossBox.textContent = '';
+      crossBox.appendChild(lead);
+      crossBox.appendChild(document.createTextNode(' '));
+      for (var k = 0; k < links.length; k++) {
+        if (k) crossBox.appendChild(document.createTextNode(', '));
+        crossBox.appendChild(links[k]);
+      }
       crossBox.hidden = false;
+      return totalOther;
     }
 
     /* State name ↔ abbreviation aliases so "texas" finds "TX" and vice versa. */
@@ -196,11 +222,19 @@
         if (rows[j].next !== rows[j].show) { rows[j].show = rows[j].next; rows[j].el.hidden = !rows[j].show; }
       }
       var filtered = words.length || open.checked || remote.checked || term.checked;
-      count.textContent = filtered ? 'Showing ' + shown + ' of ' + total + ' jobs on this page' : total + ' jobs';
+      var countText = filtered ? 'Showing ' + shown + ' of ' + total + ' jobs on this page' : total + ' jobs';
+      emptyBox.hidden = !(filtered && shown === 0);
 
-      // Cross-page results (only if index is loaded)
-      if (filtered && allJobs) searchCrossPage(words, open.checked, remote.checked, term.checked);
-      else crossBox.hidden = true;
+      // Cross-page results (only if index is loaded); the count is folded into the status text.
+      if (filtered && allJobs) {
+        var other = searchCrossPage(words, open.checked, remote.checked, term.checked);
+        if (other) countText += '. ' + other + ' more match' + (other > 1 ? 'es' : '') + ' on other pages';
+      } else if (filtered && indexFailed) {
+        crossBox.textContent = UNAVAILABLE;
+        crossBox.hidden = false;
+        countText += '. ' + UNAVAILABLE;
+      } else crossBox.hidden = true;
+      count.textContent = countText;
 
       var p = new URLSearchParams();
       if (q.value.trim()) p.set('q', q.value.trim());
@@ -213,38 +247,30 @@
     function later() { clearTimeout(timer); timer = setTimeout(apply, 150); }
 
     q.addEventListener('input', function () {
-      loadIndex(function () {
-        // Re-run cross-page after index arrives
-        var words = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
-        if (words.length || open.checked || remote.checked || term.checked) {
-          searchCrossPage(words, open.checked, remote.checked, term.checked);
-        }
-      });
+      loadIndex();
       later();
     });
     [open, remote, term].forEach(function (c) {
       c.addEventListener('change', function () {
-        loadIndex(function () {
-          var words = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
-          searchCrossPage(words, open.checked, remote.checked, term.checked);
-        });
+        loadIndex();
         apply();
       });
+    });
+    clearBtn.addEventListener('click', function () {
+      q.value = ''; open.checked = remote.checked = term.checked = false;
+      apply(); q.focus();
     });
     bar.addEventListener('submit', function (e) { e.preventDefault(); apply(); });
     q.addEventListener('keydown', function (e) { if (e.key === 'Escape' && q.value) { q.value = ''; apply(); } });
     // Only filter at load when the URL asks for it; otherwise just show the count.
     if (q.value || open.checked || remote.checked || term.checked) {
       apply();
-      loadIndex(function () {
-        var words = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
-        searchCrossPage(words, open.checked, remote.checked, term.checked);
-      });
+      loadIndex();
     }
     else count.textContent = total + ' jobs';
     q.addEventListener('focus', function () {
       if ('requestIdleCallback' in window) requestIdleCallback(index); else setTimeout(index, 0);
-      loadIndex(function () {}); // pre-fetch index on focus
+      loadIndex(); // pre-fetch index on focus
     }, { once: true });
   }
 

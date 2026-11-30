@@ -90,7 +90,7 @@ def https_url(u: str) -> str:
 
 
 def read_leads(path: Path) -> list:
-    with open(path, newline="", encoding="utf-8") as f:
+    with open(path, newline="", encoding="utf-8-sig") as f:
         return [{"company": clean(r["company"]), "title": clean(r["title"]), "location": clean(r.get("location")),
                  "url": https_url(r.get("url") or r.get("apply_url"))} for r in csv.DictReader(f)]
 

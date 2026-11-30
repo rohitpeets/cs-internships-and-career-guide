@@ -17,6 +17,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import classify  # noqa: E402
+from build_readme import safe_url, text  # noqa: E402
 from common import POSTINGS, load_json  # noqa: E402
 
 CHECKS = {
@@ -60,6 +61,13 @@ def audit_row(r):
     return out
 
 
+def link(r):
+    """Markdown for one posting's link; every field is untrusted, so text() escapes it and safe_url() vets the URL."""
+    label = f"{text(r['company'])} — {text(r['title'])}"
+    url = safe_url(r.get("url"))
+    return f"[{label}]({url})" if url else label
+
+
 def report(rows, sample, results):
     lines = [f"# Accuracy audit, {len(sample)} random postings of {len(rows)}", ""]
     failures = {}
@@ -75,14 +83,14 @@ def report(rows, sample, results):
             continue
         lines += [f"## Wrong: {CHECKS[key]}", ""]
         for r, detail in bad[:25]:
-            lines.append(f"- [{r['company']} — {r['title']}]({r['url']}) — {detail}")
+            lines.append(f"- {link(r)} — {text(str(detail))}")
         if len(bad) > 25:
             lines.append(f"- ...and {len(bad) - 25} more")
         lines.append("")
     lines += ["## To judge by hand", "",
               "Is each of these really a CS or CE job a student could do? Mark the ones that aren't.", ""]
     for r, _ in results[:25]:
-        lines.append(f"- [ ] [{r['company']} — {r['title']}]({r['url']}) — {r.get('location')}")
+        lines.append(f"- [ ] {link(r)} — {text(r.get('location'))}")
     return lines
 
 
