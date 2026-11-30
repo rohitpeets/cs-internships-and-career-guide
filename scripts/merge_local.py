@@ -21,6 +21,11 @@ def main():
     local = load_json(LOCAL, None)
     if not local:
         print("no laptop data yet")
+        rows = load_json(POSTINGS, [])  # cloud-only rows still get deduped
+        before = len(rows)
+        rows = dedupe_rows(rows)
+        save_json(POSTINGS, sorted(rows, key=lambda r: (r["company"].lower(), r["title"].lower())))
+        print(f"{before - len(rows)} duplicates merged")
         return
     rows = [r for r in load_json(POSTINGS, []) if r.get("source") not in adapters.LOCAL]
     age = (datetime.now(timezone.utc) - datetime.fromisoformat(local["fetched_at"])).days

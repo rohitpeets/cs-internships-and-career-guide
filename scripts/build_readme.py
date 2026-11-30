@@ -135,7 +135,11 @@ def company_key(name: str) -> str:
 
 def career_links(missing, pages) -> str:
     """Names of companies the board can't read, each linked to its own careers page when we have one."""
-    return ", ".join(f"[{m}]({pages[m]})" if pages.get(m) else m for m in missing)
+    out = []
+    for m in missing:
+        url = safe_url(pages.get(m))  # names and links come from yaml files, so they get the same treatment as a posting's cells
+        out.append(f"[{text(m)}]({url})" if url else text(m))
+    return ", ".join(out)
 
 
 def when(r) -> str:
@@ -200,6 +204,18 @@ def table(rows, early=False) -> tuple[str, int]:
     return "\n".join(lines), skipped
 
 
+def section_nav(stem, idx, total):
+    name_of = (lambda i: f"{stem}.md" if i == 1 else f"{stem}-{i}.md")
+    label = stem.replace("_", " ").replace("-", " ")
+    bits = []
+    if idx > 1:
+        bits.append(f"[⬅ {label} page {idx - 1}]({name_of(idx - 1)})")
+    bits.append(f"page {idx} of {total}")
+    if idx < total:
+        bits.append(f"[{label} page {idx + 1} ➡]({name_of(idx + 1)})")
+    return " · ".join(bits)
+
+
 TRACK_GUIDE = {"software": "guides/tracks.md#software", "embedded": "guides/tracks.md#embedded-and-firmware",
                "hardware": "guides/tracks.md#hardware-and-chips", "security": "guides/tracks.md#security",
                "it": "guides/tracks.md#it-and-networking", "data": "guides/tracks.md#data-and-ml", "gov": "guides/tracks.md#government-and-defense"}
@@ -220,24 +236,38 @@ def track_rows(rows, slug):
 
 def write_track_pages(rows) -> int:
     """One page per track: internships and new-grad roles, newest first. Early programs are listed with the internships.
-    A government/defense row also stays on its main track's page; the gov page is the second way in."""
+    A government/defense row also stays on its main track's page; the gov page is the second way in.
+    Like the internships list, a long track is split into numbered pages (track-software.md, track-software-2.md, ...)
+    so no page can pass GitHub's render limit. Internships come first, then new grad, across the pages."""
     skipped = 0
+    order = lambda r: (-date.fromisoformat(when(r)).toordinal(), r["company"].lower(), r["title"].lower())
     for slug, name in TRACKS:
+        stem = f"track-{slug}"
+        for old in ROOT.glob(f"{stem}-*.md"):  # drop continuation pages from an earlier, larger run
+            old.unlink()
         part = track_rows(rows, slug)
-        interns = [r for r in part if r["section"] in ("internship", "early")]
-        grads = [r for r in part if r["section"] == "new_grad"]
-        blocks = []
-        for title, group in (("Internships", interns), ("New grad", grads)):
-            body, n = table(group)
-            skipped += n
-            blocks.append(f"## {title} ({len(group)})\n\n" + (body if group else "_Nothing open in this track right now._"))
+        interns = sorted((r for r in part if r["section"] in ("internship", "early")), key=order)
+        grads = sorted((r for r in part if r["section"] == "new_grad"), key=order)
         why = ("A posting is on this page if its title names government, a national lab or defense, or the posting asks for a clearance or U.S. citizenship. "
                "The same job can also appear on its main track's page.\n\n" if slug == "gov" else
                "The track comes from the words in the job title, so a few jobs may land in the wrong one. If a title doesn't say, it goes under Software.\n\n")
-        (ROOT / f"track-{slug}.md").write_text(
-            f"# {name}\n\n[⬅ Back to the main page](./) · {len(part)} open · updated {today()}\n\n"
-            f"{TRACK_BLURB[slug]} New to this track? Read the [{name} section of the Career tracks guide]({TRACK_GUIDE[slug]}).\n\n{why}"
-            f"**Click a job title to open the company's application page.**\n\n{LEGEND}\n\n{FILTER_SLOT}\n\n" + "\n\n".join(blocks) + f"\n\n{DISCLAIMER}\n", encoding="utf-8")
+        chunks = paginate(interns + grads)
+        for idx, chunk in enumerate(chunks, 1):
+            total = len(chunks)
+            blocks = []
+            for title, group, whole in (("Internships", [r for r in chunk if r["section"] != "new_grad"], interns),
+                                      ("New grad", [r for r in chunk if r["section"] == "new_grad"], grads)):
+                if group or (idx == 1 and not whole):  # a page shows only the groups that have rows on it
+                    body, n = table(group)
+                    skipped += n
+                    blocks.append(f"## {title} ({len(whole)})\n\n" + (body if group else "_Nothing open in this track right now._"))
+            nav = f"{section_nav(stem, idx, total)}\n\n" if total > 1 else ""
+            (ROOT / (f"{stem}.md" if idx == 1 else f"{stem}-{idx}.md")).write_text(
+                f"# {name}\n\n[⬅ Back to the main page](./) · {len(part)} open" + (f" · page {idx} of {total}" if total > 1 else "") + f" · updated {today()}\n\n"
+                + nav
+                + f"{TRACK_BLURB[slug]} New to this track? Read the [{name} section of the Career tracks guide]({TRACK_GUIDE[slug]}).\n\n{why}"
+                f"**Click a job title to open the company's application page.**\n\n{LEGEND}\n\n{FILTER_SLOT}\n\n" + "\n\n".join(blocks)
+                + (f"\n\n{section_nav(stem, idx, total)}" if total > 1 else "") + f"\n\n{DISCLAIMER}\n", encoding="utf-8")
     return skipped
 
 
@@ -261,6 +291,10 @@ def unverified_count(rows):
 
 def main():
     rows = dedupe(load_json(POSTINGS, []))
+    # Drop rows without a safe link once, here, so the pages, their counts and the search index all describe the same rows.
+    safe_rows = [r for r in rows if safe_url(r.get("url"))]
+    skipped = len(rows) - len(safe_rows)
+    rows = safe_rows
     for r in rows:  # an early-program row has to show the sentence that makes it one; otherwise it's listed as a normal internship
         if r["section"] == "early" and not (r.get("tag_evidence") or {}).get("early"):
             r["section"] = "internship"
@@ -290,9 +324,9 @@ def main():
                       "Big tech programs for first- and second-years, like Microsoft Explore and NVIDIA Ignite, usually open in September "
                       "and close in October, so check their student pages in late summer. Programs are added here only while they're open.\n\n"
                       "Only a few programs are open at a time. Freshmen and sophomores should also check the full [internships list](INTERNSHIPS.md) — most roles there don't require a class year.\n\n"}
-    must = (load_yaml(DATA / "must_have.yaml", {}) or {}).get("companies") or []
+    must = [str(m) for m in (load_yaml(DATA / "must_have.yaml", {}) or {}).get("companies") or [] if m]
     have = {company_key(r["company"]) for r in rows}
-    pages = (load_yaml(DATA / "career_pages.yaml", {}) or {}).get("pages") or {}
+    pages = {str(k): str(v) for k, v in ((load_yaml(DATA / "career_pages.yaml", {}) or {}).get("pages") or {}).items() if k and v}
     must_missing = [m for m in must if company_key(m) not in have]
     must_keys = {company_key(m) for m in must_missing}
     extra = sorted(name for name in pages if company_key(name) not in have and company_key(name) not in must_keys)
@@ -301,25 +335,12 @@ def main():
         return (f"**Not on this board yet:** {career_links(missing, pages)}. These companies hire {roles}, but their job sites aren't read here yet. "
                 f"The links go to each company's own careers page.") if missing else ""
 
-    skipped = 0
-    def section_nav(stem, idx, total):
-        name_of = (lambda i: f"{stem}.md" if i == 1 else f"{stem}-{i}.md")
-        label = stem.replace("_", " ").replace("-", " ")
-        bits = []
-        if idx > 1:
-            bits.append(f"[⬅ {label} page {idx - 1}]({name_of(idx - 1)})")
-        bits.append(f"page {idx} of {total}")
-        if idx < total:
-            bits.append(f"[{label} page {idx + 1} ➡]({name_of(idx + 1)})")
-        return " · ".join(bits)
-
     for key, name, fname in SECTIONS:
         stem = fname[:-3]
         for old in ROOT.glob(f"{stem}-*.md"):  # drop continuation pages from an earlier, larger run
             old.unlink()
         part = sorted((r for r in rows if r["section"] == key),
                       key=lambda r: (-date.fromisoformat(when(r)).toordinal(), r["company"].lower(), r["title"].lower()))
-        skipped += sum(1 for r in part if not safe_url(r.get("url")))  # same rows table() leaves out
         tail = (f"\n{not_yet('new grads' if key == 'new_grad' else 'CS interns')}\n" if key != "early" and missing else "")
 
         def render(chunk, idx, total):
@@ -339,7 +360,7 @@ def main():
             (ROOT / (f"{stem}.md" if idx == 1 else f"{stem}-{idx}.md")).write_text(t, encoding="utf-8")
 
 
-    skipped += write_track_pages(rows)
+    write_track_pages(rows)
 
     # postings from this week get their own page, so the landing page stays short
     (ROOT / "NEW_THIS_WEEK.md").write_text(
@@ -433,7 +454,6 @@ This board is provided as is, without warranty of any kind. Listings and tags ar
         stem = fname[:-3]
         part = sorted((r for r in rows if r["section"] == key),
                       key=lambda r: (-date.fromisoformat(when(r)).toordinal(), r["company"].lower(), r["title"].lower()))
-        part = [r for r in part if safe_url(r.get("url"))]
         for i, r in enumerate(part):
             page_num = i // MAX_ROWS_PER_PAGE + 1
             page_file = f"{stem}.html" if page_num == 1 else f"{stem}-{page_num}.html"

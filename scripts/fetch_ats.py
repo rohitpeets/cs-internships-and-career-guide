@@ -110,6 +110,7 @@ def main():
     rows = {r["id"]: r for r in stored}
     removed_ids = {r["id"] for r in removed}
     failed, gone, unsure, seen = [], [], set(), {}
+    prior = {rid: r.get("uncertain_since") for rid, r in rows.items() if r.get("status") == "uncertain"}  # a fresh row replaces the old one; remember its clock
     by_name = {(c["name"], c["ats"]): c["board"] for c in boards}
     for c in [c for c in boards if f'{c["ats"]}|{c["board"]}' in blocked]:  # it said no before: don't ask again
         unsure.add((c["ats"], c["board"]))  # its rows show ⚠ and leave after 7 days
@@ -146,6 +147,7 @@ def main():
                     new = to_row(c["name"], c["ats"], c["board"], j)
                 except Exception as e:
                     print(f"  skipped one posting from {c['name']}: {type(e).__name__} {str(e)[:80]}")
+                    unsure.add(key)  # a skipped posting looks missing: flag the board so one bug can't strike-close an open row
                     continue
                 if not new["section"]:
                     continue
@@ -168,8 +170,12 @@ def main():
     for rid, r in list(rows.items()):
         key = board_of(r, by_name)
         if key in unsure:
+            if rid in seen.get(key, ()):  # seen fresh this run: keep its existing clock (so it can age out), never start or reset one
+                if prior.get(rid):
+                    r["status"], r["uncertain_since"] = "uncertain", prior[rid]
+                continue
             r["status"] = "uncertain"
-            r["uncertain_since"] = r.get("uncertain_since") or today()
+            r["uncertain_since"] = prior.get(rid) or r.get("uncertain_since") or today()
             continue
         if key in seen and rid not in seen[key]:
             if r.get("last_miss") == today():  # strikes count days, not runs: two runs on one day are one strike
