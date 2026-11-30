@@ -48,21 +48,31 @@ def load_board_companies(repo):
     
     return companies
 
+NON_US = ("Canada", "UK", "Germany", "India", "Singapore", "Japan",
+          "Australia", "Ireland", "Netherlands", "France", "Italy",
+          "Spain", "China", "Korea", "Israel", "Sweden", "Switzerland",
+          "Denmark", "Finland", "Norway", "Belgium", "Austria", "Poland",
+          "Czech", "Brazil", "Mexico", "Taiwan", "Hong Kong")
+# whole words only ("Indiana" is not India); "New Mexico" is a U.S. state, not Mexico
+_NON_US_RE = re.compile(r"(?<!New )\b(?:" + "|".join(re.escape(n) for n in NON_US) + r")\b", re.I)
+
+
+def is_non_us(loc):
+    return bool(_NON_US_RE.search(loc or ""))
+
+
 def main():
     repo = Path(__file__).resolve().parent.parent
-    simplify_path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(r"C:\Users\rohit\projects\simplify-compare\README.md")
+    if len(sys.argv) < 2:
+        sys.exit("usage: python scripts/compare_simplify.py PATH_TO_SIMPLIFY_README.md")
+    simplify_path = Path(sys.argv[1])
 
     simplify_text = simplify_path.read_text(encoding="utf-8")
     simplify_rows = extract_simplify_companies(simplify_text)
 
     # Unique companies in Simplify (US-only, skip non-US locations)
-    non_us = ("Canada", "UK", "Germany", "India", "Singapore", "Japan",
-              "Australia", "Ireland", "Netherlands", "France", "Italy",
-              "Spain", "China", "Korea", "Israel", "Sweden", "Switzerland",
-              "Denmark", "Finland", "Norway", "Belgium", "Austria", "Poland",
-              "Czech", "Brazil", "Mexico", "Taiwan", "Hong Kong")
     us_rows = [(c, t, loc) for c, t, loc in simplify_rows
-               if not any(x in loc for x in non_us)]
+               if not is_non_us(loc)]
     simplify_companies = {}
     for c, t, loc in us_rows:
         key = normalize(c)

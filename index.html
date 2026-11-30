@@ -29,22 +29,22 @@ seo:
     <div class="grid jobs">
       <a class="card featured" href="{{ '/INTERNSHIPS.html' | relative_url }}">
         <h3>Internships</h3>
-        <div class="num">{{ s.internships }}</div>
+        <div class="num">{{ s.internships }}<span class="visually-hidden"> open roles</span></div>
         <p>Summer and semester roles in software, data, hardware, security and IT.</p>
       </a>
       <a class="card" href="{{ '/NEW_GRAD.html' | relative_url }}">
         <h3>New grad</h3>
-        <div class="num">{{ s.new_grad }}</div>
+        <div class="num">{{ s.new_grad }}<span class="visually-hidden"> open roles</span></div>
         <p>Full-time jobs for students finishing their degree.</p>
       </a>
       <a class="card" href="{% if s.early > 0 %}{{ '/EARLY.html' | relative_url }}{% else %}{{ '/guides/#where-are-you' | relative_url }}{% endif %}">
         <h3>Early programs</h3>
-        <div class="num">{{ s.early | default: 0 }}</div>
+        <div class="num">{{ s.early | default: 0 }}<span class="visually-hidden"> open roles</span></div>
         <p>{% if s.early > 0 %}Programs and internships open to first- and second-years.{% else %}None open right now. See what first- and second-years can do instead.{% endif %}</p>
       </a>
       <a class="card" href="{{ '/NEW_THIS_WEEK.html' | relative_url }}">
         <h3>New this week</h3>
-        <div class="num">{{ s.new_week }}</div>
+        <div class="num">{{ s.new_week }}<span class="visually-hidden"> open roles</span></div>
         <p>Roles companies posted in the last 7 days.</p>
       </a>
     </div>
@@ -54,13 +54,13 @@ seo:
     <h2 id="lanes-title"><span class="mark-h">Jobs by track</span></h2>
     <p class="sub">The same jobs, sorted by the kind of work. Not sure which fits? The <a href="{{ '/guides/tracks.html' | relative_url }}">Career tracks guide</a> covers classes, starter projects and how interviews differ.</p>
     <div class="grid lanes">
-      <a class="card lane" href="{{ '/track-software.html' | relative_url }}"><h3>Software</h3><div class="num">{{ t.software | default: "–" }}</div><p>Web, backend, mobile, tools.</p></a>
-      <a class="card lane" href="{{ '/track-data.html' | relative_url }}"><h3>Data and ML</h3><div class="num">{{ t.data | default: "–" }}</div><p>Analytics, data science, AI.</p></a>
-      <a class="card lane" href="{{ '/track-it.html' | relative_url }}"><h3>IT and networking</h3><div class="num">{{ t.it | default: "–" }}</div><p>Help desk, networks, cloud ops.</p></a>
-      <a class="card lane" href="{{ '/track-security.html' | relative_url }}"><h3>Security</h3><div class="num">{{ t.security | default: "–" }}</div><p>Cyber, SOC, testing systems.</p></a>
-      <a class="card lane" href="{{ '/track-hardware.html' | relative_url }}"><h3>Hardware and chips</h3><div class="num">{{ t.hardware | default: "–" }}</div><p>FPGA, ASIC, verification.</p></a>
-      <a class="card lane" href="{{ '/track-embedded.html' | relative_url }}"><h3>Embedded and firmware</h3><div class="num">{{ t.embedded | default: "–" }}</div><p>Firmware, microcontrollers.</p></a>
-      <a class="card lane" href="{{ '/track-gov.html' | relative_url }}"><h3>Government and defense</h3><div class="num">{{ t.gov | default: "–" }}</div><p>Agencies, contractors, labs.</p></a>
+      <a class="card lane" href="{{ '/track-software.html' | relative_url }}"><h3>Software</h3><div class="num">{{ t.software | default: "–" }}<span class="visually-hidden"> open roles</span></div><p>Web, backend, mobile, tools.</p></a>
+      <a class="card lane" href="{{ '/track-data.html' | relative_url }}"><h3>Data and ML</h3><div class="num">{{ t.data | default: "–" }}<span class="visually-hidden"> open roles</span></div><p>Analytics, data science, AI.</p></a>
+      <a class="card lane" href="{{ '/track-it.html' | relative_url }}"><h3>IT and networking</h3><div class="num">{{ t.it | default: "–" }}<span class="visually-hidden"> open roles</span></div><p>Help desk, networks, cloud ops.</p></a>
+      <a class="card lane" href="{{ '/track-security.html' | relative_url }}"><h3>Security</h3><div class="num">{{ t.security | default: "–" }}<span class="visually-hidden"> open roles</span></div><p>Cyber, SOC, testing systems.</p></a>
+      <a class="card lane" href="{{ '/track-hardware.html' | relative_url }}"><h3>Hardware and chips</h3><div class="num">{{ t.hardware | default: "–" }}<span class="visually-hidden"> open roles</span></div><p>FPGA, ASIC, verification.</p></a>
+      <a class="card lane" href="{{ '/track-embedded.html' | relative_url }}"><h3>Embedded and firmware</h3><div class="num">{{ t.embedded | default: "–" }}<span class="visually-hidden"> open roles</span></div><p>Firmware, microcontrollers.</p></a>
+      <a class="card lane" href="{{ '/track-gov.html' | relative_url }}"><h3>Government and defense</h3><div class="num">{{ t.gov | default: "–" }}<span class="visually-hidden"> open roles</span></div><p>Agencies, contractors, labs.</p></a>
     </div>
   </section>
 

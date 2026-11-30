@@ -18,9 +18,10 @@ EARLY_TEXT = re.compile(r"\b(freshm[ae]n|sophomores?)\b[^.]{0,60}\b(eligible|enc
 NEW_GRAD = re.compile(r"\b(new grad(uate)?s?|entry[- ]level|university grad(uate)?|early career|graduate program)\b", re.I)
 INTERN = re.compile(r"\b(intern(ship)?s?|co-?op)\b", re.I)
 
-NEG = re.compile(r"\b(no|not|unable|cannot|can't|won't|without|neither|nor)\b", re.I)
+NEG = re.compile(r"\b(no|not|never|unable|cannot|can\s?not|without|neither|nor|unwilling|unfortunately)\b|\w+n't\b", re.I)
 SPONSOR_NO = re.compile(
-    r"(unable|not able|will not|won't|cannot|can't|can ?not|does not|doesn't|do not|don't|is not able|are not able|not in a position)\s+(to\s+)?(\w+\s+){0,3}(sponsor|offer (visa |employment )?sponsorship)"
+    r"(unable|not able|aren't able|isn't able|weren't able|wasn't able|will not|won't|cannot|can't|can ?not|does not|doesn't|do not|don't|is not able|are not able|not in a position)\s+(to\s+)?(\w+\s+){0,3}(sponsor|offer (visa |employment )?sponsorship)"
+    r"|\bnever\s+(\w+\s+){0,3}sponsor"
     r"|\bno\b[^.]{0,40}\bsponsorship"
     r"|without (the )?(need for |requiring )?(current or future )?(visa |employer |employment |immigration )?sponsorship"
     r"|not eligible for (visa |immigration )?sponsorship"
@@ -35,7 +36,18 @@ SPONSOR_NO = re.compile(
 SPONSOR_YES = re.compile(
     r"\b(we|will|can|able to|happy to|willing to)\s+(\w+\s+){0,2}sponsor"
     r"|sponsorship (is )?(available|provided|offered)", re.I)
+# "sponsor" has non-visa meanings: tuition/relocation sponsorship, sponsoring an event or ERG, or a person (a
+# sponsor and a mentor). None of these says the employer sponsors work visas, so they must not set a YES.
+SPONSOR_YES_BLOCK = re.compile(
+    r"\b(tuition|relocation|employee resource|resource group|\berg\b|scholarship|events?|conferences?|meetups?|community|charit\w*|non-?profit|booth|golf|marathon|races?)\b[^.]{0,20}sponsor"
+    r"|sponsor\w*\s+(\w+\s+){0,3}(employee resource|resource group|\berg\b|events?|scholarship|conferences?|meetups?|community|booth|table|golf|marathon|races?|teams?)"
+    r"|\b(a|an|your|our|their|personal|assigned|dedicated|executive|project|business)\s+sponsors?\b", re.I)
 SPONSOR_HEDGE = re.compile(r"clearance|(available|offered|provided|sponsor)\s+(only\s+)?(for|to)\s+(select|exceptional|certain|some)\b|case[- ]by[- ]case|\bmay\b[^.]{0,20}sponsor|\b(cpt|opt|f-?1)\b", re.I)
+# Sponsorship of a work visa vs. an export license are different things; a sentence only about an export
+# license is dropped from sponsor matching, but one that also mentions a visa (e.g. "we do not sponsor
+# visas or export licenses") is kept so its "no" still counts.
+VISA_WORD = re.compile(r"\b(visas?|immigration|h-?1b|green card|work authoriz\w*|employment authoriz\w*)\b", re.I)
+EXPORT_LICENSE = re.compile(r"export[- ]?(control )?licen\w*", re.I)
 # citizenship / green card / U.S. person must be stated as a requirement; export-control boilerplate alone doesn't count
 CITIZEN = re.compile(
     r"u\.?s\.? citizen(ship)?[^.]{0,60}(required|only|must)|(must|required to) be (a )?u\.?s\.? (citizen|person)|(only|limited to) u\.?s\.? (citizens|persons)"
@@ -109,11 +121,14 @@ _STATE_NAMES = ("alabama|alaska|arizona|arkansas|california|colorado|connecticut
                 "nebraska|nevada|new hampshire|new jersey|new mexico|new york|north carolina|north dakota|ohio|oklahoma|oregon|"
                 "pennsylvania|rhode island|south carolina|south dakota|tennessee|texas|utah|vermont|virginia|washington|west virginia|"
                 "wisconsin|wyoming")
-_TOWN_STATE = (r"\b(?i:rome|paris|athens|berlin|dublin|vienna|milan|geneva|lisbon|moscow|naples|palermo),\s*"
+_TOWN_STATE = (r"\b(?i:rome|paris|athens|berlin|dublin|vienna|milan|geneva|lisbon|moscow|naples|palermo|london|cairo|glasgow|hamburg|madrid|edinburgh|belfast|northampton|lebanon|florence),\s*"
                r"(?:AL|AK|AZ|AR|CA|CO|CT|DC|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY"
                r"|(?i:" + _STATE_NAMES + r"))\b")
 US_TOWN = re.compile(_TOWN_STATE)
 US_TOWN_END = re.compile(_TOWN_STATE + r"\s*(,\s*(?i:us|usa|united states( of america)?))?\s*$")
+# "City, <full US state name>" at the end (e.g. "Albuquerque, New Mexico"). Checked by stripping this tail and
+# testing the remaining city against NON_US, so a foreign city ("Tbilisi, Georgia") still reads as foreign.
+US_STATE_NAME_END = re.compile(r",\s*(?i:" + _STATE_NAMES + r")\s*(,\s*(?i:us|usa|united states( of america)?))?\s*$")
 # "Sophomore, Junior, Senior" names who can apply; it isn't a senior-level job
 CLASS_YEARS = re.compile(r"\b(?:(?:freshm[ae]n|sophomores?|juniors?)\s*[,/&]\s*(?:and\s+)?)+seniors?\b", re.I)
 
@@ -123,18 +138,22 @@ def us_job(location: str) -> bool:
     "Blumenau, SC, Brazil" isn't South Carolina, because the code isn't at the end. Otherwise a location naming another
     country or city counts as US only if it also says "United States"/"US" (multi-location postings)."""
     loc = (location or "").strip()
+    if ";" in loc or "|" in loc:  # multi-location posting: it's US if any listed location is US
+        return any(us_job(p) for p in re.split(r"[;|]", loc))
     if US_TOWN_END.search(loc):
         return True
     parts = [p.strip() for p in loc.split(",") if p.strip()]
-    if ";" not in loc and "|" not in loc and len(parts) >= 3 and re.fullmatch(r"[A-Z]{2}", parts[-1]):
+    if len(parts) >= 3 and re.fullmatch(r"[A-Z]{2}", parts[-1]):
         # "City, Region, CC": the last code is a country ("Toronto, ON, CA" is Canada, "Bengaluru, KA, IN" is India),
         # unless it's US, or a state after a county-style name ("Indianapolis, Marion County, IN")
         if parts[-1] == "US":
             return True
         if re.fullmatch(r"[A-Z]{2}", parts[-2]) or not US_STATE_END.search(loc):
             return False
-    if US_STATE_END.search(loc):
-        return True
+    if US_STATE_NAME_END.search(loc) and not NON_US.search(US_STATE_NAME_END.sub("", loc)):
+        return True  # "Albuquerque, New Mexico" is US; "Tbilisi, Georgia" (foreign city) is not
+    if US_STATE_END.search(loc) and not NON_US.search(loc):
+        return True  # a US state code wins, unless the string also names a foreign city ("Munich, DE" -> Germany)
     return not (NON_US.search(loc) or COUNTRY_CODE.search(loc)) or bool(US_MARK.search(loc))
 
 
@@ -242,12 +261,16 @@ def section(title: str, text: str = "") -> str | None:
     if INTERN.search(title):
         return "internship"
     y = today_date().year
-    if re.search(rf"\b(class of|graduat\w*[^.]{{0,30}})({y}|{y + 1})\b", blob, re.I) and not INTERN.search(blob[:500]):
+    if re.search(rf"\b(class of\s+|graduat\w*[^.]{{0,30}})({y}|{y + 1})\b", blob, re.I) and not INTERN.search(blob[:500]):
         return "new_grad"
     return None
 
 
-SENT_END = re.compile(r"(?<=[.!?])(?<!\b[A-Za-z]\.)(?<!e\.g\.)(?<!i\.e\.)(?<!etc\.)\s+(?=[A-Z(])|\n+")
+# Split on sentence-ending punctuation, and on a line break ONLY when the next line starts a new sentence
+# (a capital/paren, a bullet, or a numbered item) or is a blank line. A line break mid-sentence
+# ("We are not\nable to sponsor") must NOT split, or a negation gets severed from its verb.
+SENT_END = re.compile(r"(?<=[.!?])(?<!\b[A-Za-z]\.)(?<!e\.g\.)(?<!i\.e\.)(?<!etc\.)\s+(?=[A-Z(])"
+                      r"|\n[^\S\n]*(?=[-*•·‣◦]|\d+[.)]|[A-Z(])|\n\s*\n")
 
 
 def sentences(text: str) -> list[str]:
@@ -378,10 +401,14 @@ def clearance_level(text: str) -> str | None:
 
 
 def tags(text: str, location: str = "") -> tuple[dict, dict]:
+    text = (text or "").replace("’", "'").replace("‘", "'")  # curly apostrophes -> straight, so "don't" matches
     t, ev = {"sponsor": None, "citizen": None, "clearance": None, "no_cpt": None, "remote": bool(REMOTE.search(location))}, {}
-    sents = [x for x in sentences(text) if not re.search(r"export licen[cs]e", x, re.I)]
-    no = next((x for x in sents if SPONSOR_NO.search(x)), None)
-    yes = next((x for x in sents if SPONSOR_YES.search(x) and not NEG.search(x) and not SPONSOR_HEDGE.search(x)), None)
+    sents = sentences(text)
+    # export-license-only sentences are not about visas; keep a sentence that mentions a visa too
+    sponsor_sents = [x for x in sents if not (EXPORT_LICENSE.search(x) and not VISA_WORD.search(x))]
+    no = next((x for x in sponsor_sents if SPONSOR_NO.search(x)), None)
+    yes = next((x for x in sponsor_sents if SPONSOR_YES.search(x) and not NEG.search(x)
+                and not SPONSOR_HEDGE.search(x) and not SPONSOR_YES_BLOCK.search(x)), None)
     if no:  # any "no" sentence wins: a wrong "sponsors" tag costs a student the most
         t["sponsor"], ev["sponsor"] = False, no[:300]
     elif yes:
