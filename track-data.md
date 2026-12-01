@@ -1,6 +1,6 @@
 # Data and ML
 
-[⬅ Back to the main page](./) · 678 open · page 1 of 6 · updated 2026-11-30
+[⬅ Back to the main page](./) · 610 open · page 1 of 6 · updated 2026-11-30
 
 page 1 of 6 · [track data page 2 ➡](track-data-2.md)
 
@@ -36,20 +36,20 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (665)
+## Internships (597)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Keysight Technologies | [EDA AI/ML Software Intern](https://jobs.keysight.com/external/jobs/54582) | Calabasas, CA |  | — |
+| Bosch Group | [Video Production Intern - AI &amp; Automation - Summer 2027 - Diablo Tools](https://jobs.smartrecruiters.com/BoschGroup/744000164350259-video-production-intern-ai-automation-summer-2027-diablo-tools) | Atlanta, GA |  | Nov 30 |
+| Intuitive | [AI/ML Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000164381059-ai-ml-engineer-intern) | Sunnyvale, CA |  | Nov 30 |
+| Keysight Technologies | [EDA AI/ML Software Intern](https://jobs.keysight.com/external/jobs/54582) | Calabasas, CA | ⚠ unverified | — |
 | Live Nation Entertainment | [Strategy and Analytics Intern](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/Strategy-and-Analytics-Intern_JR-94525) | Beverly Hills, CA | ⚠ unverified | Nov 30 |
-| Springs Window Fashions | [Consumer Business Unit - AI Analyst Internship - Summer 2027](https://careers-springswindowfashions.icims.com/jobs/12875/consumer-business-unit---ai-analyst-internship---summer-2027/job) | MIDDLETON, WI |  | — |
-| Springs Window Fashions | [Consumer Business Unit - Data Analyst Internship - Summer 2027](https://careers-springswindowfashions.icims.com/jobs/12874/consumer-business-unit---data-analyst-internship---summer-2027/job) | MIDDLETON, WI |  | — |
-| Springs Window Fashions | [Dealer Business Operations &amp; Analytics Internship - Summer 2027](https://careers-springswindowfashions.icims.com/jobs/12886/dealer-business-operations-%26-analytics-internship---summer-2027/job) | MIDDLETON, WI |  | — |
+| Springs Window Fashions | [Consumer Business Unit - AI Analyst Internship - Summer 2027](https://careers-springswindowfashions.icims.com/jobs/12875/consumer-business-unit---ai-analyst-internship---summer-2027/job) | MIDDLETON, WI | ⚠ unverified | — |
+| Springs Window Fashions | [Consumer Business Unit - Data Analyst Internship - Summer 2027](https://careers-springswindowfashions.icims.com/jobs/12874/consumer-business-unit---data-analyst-internship---summer-2027/job) | MIDDLETON, WI | ⚠ unverified | — |
+| Springs Window Fashions | [Dealer Business Operations &amp; Analytics Internship - Summer 2027](https://careers-springswindowfashions.icims.com/jobs/12886/dealer-business-operations-%26-analytics-internship---summer-2027/job) | MIDDLETON, WI | ⚠ unverified | — |
 | Travelers | [Data Science Leadership Development Program \(DSLDP\) Intern](https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1) | CT - Hartford |  | Nov 30 |
 | V2X | [Artificial Intelligence Intern 2027](https://careers.gov2x.com/why-gov2x/jobs/62843) | Indianapolis, IN | ⚠ unverified | — |
 | Waymo | [2027 Summer Intern, BS, Waymo ML Ops &amp; Automation](https://careers.withwaymo.com/jobs?gh_jid=8257237) | Mountain View, CA | ⚠ unverified | — |
-| International | [AI/ML Intern](https://careers.international.com/jobs/60456) | Lisle, IL | ⚠ unverified | — |
-| Keysight Technologies | [EDA AI/ML Layout Engineering Intern](https://jobs.keysight.com/external/jobs/54606) | Calabasas, CA | ⚠ unverified | — |
 | Micron Technology | [Intern - Product Development AI](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871) | Boise, ID - Main Site | ⚠ unverified | Nov 29 |
 | Procter &amp; Gamble | [Data Engineer Internship \(m/f/x\)](https://pg.wd5.myworkdayjobs.com/1000/job/JIJONA-PLANT/Data-Engineer-Internship--m-f-x-_R000156073) | JIJONA PLANT |  | Nov 27 |
 | First Bank &amp; Trust | [Data Analyst Intern](https://bankeasy.wd5.myworkdayjobs.com/bank-easy-job-openings/job/Brookings-SD-East/Data-Analyst-Intern_R-100864)<br><sub>“FBT will not sponsor, renew, or extend immigration visas for this position.”</sub> | Brookings, SD \(East\) | 🛂❌ no sponsor | Nov 25 |
@@ -101,17 +101,16 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | The Toro Company | [Data Science Intern - The Toro Company](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Data-Science-Intern---The-Toro-Company_JR17932)<br><sub>“We are unable to sponsor or take over sponsorship of a school/employment or any other visa, regardless of expiration date, now or in the fut…”</sub> | Bloomington, MN | 🛂❌ no sponsor | Nov 23 |
 | ASML | [Internship - Contract Management and AI](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Diego-CA-USA/Internship---Contract-Management-and-AI_J-00357971) | San Diego, CA |  | Nov 20 |
 | Centene Corporation | [Analytics Summer 2027 Intern \(Graduate\)](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-FL/Centene-2027-Graduate-Summer-Intern_1660479)<br><sub>“Sponsorship and future sponsorship are not available for this opportunity, including employment-based visa types H-1B, L-1, O-1, H-1B1, F-1,…”</sub> | Remote-FL | 🛂❌ no sponsor<br>🌐 remote<br>⚠ unverified | Nov 20 |
-| Cisco | [Data Science Analyst II \(Intern\) – Untied States](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Data-Science-Analyst-II--Intern----Untied-States_2032691) | San Jose, CA | ⚠ unverified | Nov 20 |
 | Genworth | [Data Analytics Intern – Summer 2027](https://gnw.wd1.myworkdayjobs.com/GNW/job/Richmond-Virginia/Data-Analytics-Intern---Summer-2027_REQ-260288-1)<br><sub>“At this time, Genworth will not sponsor a new applicant for employment authorization for this position.”</sub> | Richmond, VA | 🛂❌ no sponsor<br>🎓 3.2+ GPA | Nov 20 |
 | GlobalFoundries | [AI-Enabled Device Modeling Intern \(Summer 2027\)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/AI-Enabled-Device-Modeling-Intern--Summer-2027-_JR-2604437) | USA - New York - Malta | 🎓 3.0+ GPA | Nov 20 |
 | GlobalFoundries | [AI-Enabled PDK Development Intern \(Summer 2027\)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/AI-Enabled-PDK-Development-Intern--Summer-2027-_JR-2604440) | USA - New York - Malta | 🎓 3.0+ GPA | Nov 20 |
 | Great American Insurance Group | [Desktop AI Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Desktop-AI-Intern---Summer-2027_R9817) | Cincinnati, OH \(USA\) |  | Nov 20 |
-| Intuitive | [Data Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000162832659-data-engineering-intern) | Sunnyvale, CA |  | Nov 20 |
+| Intuitive | [Data Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000162832659-data-engineering-intern) | Sunnyvale, CA | ⚠ unverified | Nov 20 |
 | Leidos | [Data Engineer Intern](https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00196994)<br><sub>“US Citizenship required”</sub> | Fort Belvoir, VA | 🗽 citizens<br>🔒 secret<br>⚠ unverified | Nov 20 |
 | MSD | [2027 Future Talent Program - Data, AI, and Genome Sciences, Precision Genetics - Co-op](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---California---South-San-Francisco-Grand-Ave/XMLNAME-2027-Future-Talent-Program---Data--AI--and-Genome-Sciences--Precision-Genetics---Co-op_R427119) | USA - California - South San Francisco \(Grand… | 🔄 co-op | Nov 20 |
 | onsemi | [Spring 2027 - AI &amp; Data Analytics Intern](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2507010) | Scottsdale, AZ | 🌱 spring | Nov 20 |
 | Otis Elevator Co | [Data Science &amp; Analytics Intern](https://otis.wd504.myworkdayjobs.com/REC_Ext_Gateway/job/OTCTH-Connecticut-Home-Offices-Remote-Location-Remote-City-CT-06032-USA/Data-Science---Analytics-Intern_20168987-1) | OTCTH: Connecticut Home Offices Remote Locati… | 🌐 remote<br>⚠ unverified | Nov 20 |
-| Resultant | [Data &amp; Analytics Consultant Intern - Summer 2027 \(Hybrid in Indianapolis\)](https://jobs.smartrecruiters.com/Resultant/744000162782371-data-analytics-consultant-intern-summer-2027-hybrid-in-indianapolis-)<br><sub>“﻿﻿Must be legally authorized to work in the United States for any employer without sponsorship.”</sub> | Indianapolis, IN | 🛂❌ no sponsor | Nov 20 |
+| Resultant | [Data &amp; Analytics Consultant Intern - Summer 2027 \(Hybrid in Indianapolis\)](https://jobs.smartrecruiters.com/Resultant/744000162782371-data-analytics-consultant-intern-summer-2027-hybrid-in-indianapolis-)<br><sub>“Expectation of 3 days in office per week at a minimum. ﻿﻿Must be legally authorized to work in the United States for any employer without sp…”</sub> | Indianapolis, IN | 🛂❌ no sponsor | Nov 20 |
 | State Street | [State Street Product Team - Data Intelligence - 2027 Summer Internship](https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/State-Street-Product-Team---Data-Intelligence---2027-Summer-Internship_R-801340) | Cambridge, MA |  | Nov 20 |
 | T-Mobile | [Summer 2027 Data Analyst Internship](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Data-Analyst-Internship_REQ383587) | Bellevue, WA | ⚠ unverified | Nov 20 |
 | UMB Bank | [AI Intern](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/AI-Intern_R-9796)<br><sub>“Work Visa sponsorship is not available for this position.”</sub> | Kansas City MO | 🛂❌ no sponsor | Nov 20 |
@@ -140,7 +139,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Marsh McLennan | [Data Science Intern](https://mmc.wd1.myworkdayjobs.com/careers/job/Raleigh---Sugar-Bush/Data-Science-Intern_R_373306)<br><sub>“Legal work authorization to work in the U.S. on a permanent and ongoing basis without the need for sponsorship now or in the future”</sub> | Raleigh - Sugar Bush | 🛂❌ no sponsor | Nov 18 |
 | Samsung Semiconductor | [Intern, Architecture Research Engineer \(Agentic AI Workload Characterization\)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003) | San Jose, CA |  | Nov 18 |
 | Samsung Semiconductor | [Intern, LLM Inference Acceleration Architecture \(Distributed Memory-Centric Accelerators\)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208641003) | San Jose, CA |  | Nov 18 |
-| Smith+Nephew | [Intern AI Center of Excellence Data Science](https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Pittsburgh-PA/Intern-AI-Center-of-Excellence-Data-Science_R92480-1) | US - Pittsburgh, PA | ⚠ unverified | Nov 18 |
 | State Street | [Agentic AI Engineering, Technology Intern - Full-time Internship \(Jan - June 2027\)](https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277) | Burlington MA |  | Nov 18 |
 | State Street | [AI Engineering Intern - Full-time Internship \(Jan - June 2027\)](https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273) | Cambridge, MA |  | Nov 18 |
 | State Street | [Data Engineering &amp; Product, Technology Intern - Full-time Internship \(Jan - June 2027\)](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801274)<br><sub>“Authorized to work in the United States without current or future visa sponsorship.”</sub> | Boston, MA | 🛂❌ no sponsor | Nov 18 |
@@ -153,13 +151,15 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Amgen | [Grad Intern – AI-Enabled Knowledge Graphs for Patient Journey Analytics \(Summer 2027\)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Grad-Intern---Knowledge-Graph-Applications--Summer-2027-_R-260625) | United States - Remote | 🌐 remote<br>⚠ unverified | Nov 17 |
 | Anduril Industries | [2027 Machine Learning Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5274037007?gh_jid=5274037007)<br><sub>“Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required…”</sub> | Santa Ana, CA | 🗽 citizens | Nov 17 |
 | Anduril Industries | [2027 Product Data Quality Co-op](https://boards.greenhouse.io/andurilindustries/jobs/5273039007?gh_jid=5273039007)<br><sub>“Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required…”</sub> | Santa Ana, CA | 🗽 citizens<br>🔄 co-op | Nov 17 |
-| Bosch Group | [AI Application Intern \(8 months/40 hours per week\)](https://jobs.smartrecruiters.com/BoschGroup/744000162076254-ai-application-intern-8-months-40-hours-per-week-) | Farmington Hills, MI | 🎓 3.0+ GPA<br>⚠ unverified | Nov 17 |
 | Bose Corporation | [Data Science Co-Op \(NLP &amp; GenAI\)](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Data-Science-Co-Op--NLP---GenAI-_R29251) | US, MA - Framingham | 🔄 co-op | Nov 17 |
 | Camping World | [AI Intern](https://campingworld.wd5.myworkdayjobs.com/Jobs/job/Chicago-IL/AI-Intern_26_09302) | Chicago, IL |  | Nov 17 |
 | CrowdStrike | [AI Research Launch Intern](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/AI-Research-Launch-Intern_R30599) | USA - Sunnyvale, CA | ⚠ unverified | Nov 17 |
 | General Dynamics Mission Systems | [Ontology Data Analysis and Validation Intern, Summer 2027](https://careers-gdms.icims.com/jobs/76095/ontology-data-analysis-and-validation-intern%2c-summer-2027/job) | Pittsfield, MA, US; Scottsdale, AZ, US; Chant… | ⚠ unverified | — |
 | Hewlett Packard Enterprise | [HPE Labs - AI Enablement Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---AI-Enablement-Intern_1217939) | Milpitas, CA | ⚠ unverified | Nov 17 |
 | Idaho National Laboratory | [Electric Vehicle Charging Data Analysis Intern - Summer 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2149) | Idaho Falls, ID | 🎓 3.0+ GPA<br>⚠ unverified | Nov 17 |
+| Nelnet | [Intern - Data Analytics](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Intern---Data-Analytics_R23367) | Lincoln, NE |  | Nov 17 |
+| S&amp;P Global | [Summer Intern, Client Services, Equity Analytics Products](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Summer-Intern--Client-Services--Equity-Analytics-Products_332606-1) | New York, NY |  | Nov 17 |
+| Shure | [AI Specialist \(Operations\) Intern](https://careersus-shure.icims.com/jobs/5029/ai-specialist-%28operations%29-intern/job) | Niles, IL |  | — |
 
 page 1 of 6 · [track data page 2 ➡](track-data-2.md)
 

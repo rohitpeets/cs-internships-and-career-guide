@@ -1,6 +1,6 @@
 # Security
 
-[⬅ Back to the main page](./) · 205 open · page 2 of 2 · updated 2026-11-30
+[⬅ Back to the main page](./) · 192 open · page 2 of 2 · updated 2026-11-30
 
 [⬅ track security page 1](track-security.md) · page 2 of 2
 
@@ -36,28 +36,16 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (196)
+## Internships (183)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Ciena | [Software Engineer \(Security\) - Intern \(Winter 2027\)](https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/Software-Engineer--Security----Intern--Winter-2027-_R031926) | Atlanta |  | Oct 20 |
-| Adobe | [2027 Intern - Security Engineer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Lehi/XMLNAME-2027-Intern---Security-Engineer_R173000) | Lehi |  | Oct 19 |
-| Werner Enterprises | [Information Security Intern](https://werner.wd501.myworkdayjobs.com/Werner/job/Omaha-NE/Information-Security-Intern_JR23746) | Omaha, NE |  | Oct 19 |
-| General Matter | [Summer 2027 Internship - Information Security Engineer](https://job-boards.greenhouse.io/generalmatter/jobs/5448019008) | Los Angeles, CA |  | Oct 15 |
-| National Laboratory of the Rockies | [Graduate \(10-12 weeks\) Intern - AI/ML for Cybersecurity](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate--10-12-weeks--Intern---AI-ML-for-Cybersecurity_R14563) | Golden, CO | 🎓 3.0+ GPA | Oct 15 |
-| American Family Insurance | [Summer 2027 Intern - Cybersecurity](https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Cybersecurity-Intern_R39591)<br><sub>“Sponsorship will not be considered for this position unless specified in the posting”</sub> | WI Madison | 🛂❌ no sponsor | Oct 14 |
-| IAT Insurance Group | [Cyber Security Internship](https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Raleigh-NC/Cyber-Security-Internship_JR100410)<br><sub>“Must be authorized to work in the United States without visa sponsorship by employer, now or in the future.”</sub> | Raleigh NC | 🛂❌ no sponsor | Oct 13 |
-| Papa Johns | [2027 Summer Intern - Cyber Security](https://papajohns.wd1.myworkdayjobs.com/PapaJohnsCareers/job/HQ_Atlanta/XMLNAME-2027-Summer-Intern---Cyber-Security_R26_0000002175) | HQ\_Atlanta | ⚠ unverified | Oct 13 |
-| Bosch Group | [Information Security and Privacy Intern](https://jobs.smartrecruiters.com/BoschGroup/744000155120934-information-security-and-privacy-intern) | Farmington Hills, MI | 🎓 3.0+ GPA<br>⚠ unverified | Oct 12 |
-| UL Solutions | [2027 Summer Intern: Cyber Security Intern](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11186) | Northbrook, IL | ⚠ unverified | Oct 12 |
 | Allison Transmission | [IT Security Analyst Internship - Summer 2027](https://allisontransmission.wd1.myworkdayjobs.com/ATI-External/job/Indianapolis-IN/IT-Security-Analyst-Internship---Summer-2027_R008295) | Indianapolis, IN |  | Oct 9 |
-| CACI International | [Cyber Security Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/External/job/Springfield-VA-US/Cyber-Security-Intern---Summer-2027_333046)<br><sub>“Must be legally authorized to work in the United States without the need for employer sponsorship, now or at any time in the future.”</sub> | Springfield, VA | 🛂❌ no sponsor<br>🔒 ts/sci<br>⚠ unverified | Oct 9 |
 | Manitowoc | [Summer 2027 Intern - Cybersecurity](https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3330) | Shady Grove, PA |  | Oct 6 |
 | Expedia | [Security Engineering Intern - 2027 - Seattle](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Security-Engineering-Intern---2027---Seattle_R-110310) | Washington - Seattle Camp | 🧪 OA | Oct 5 |
 | National Laboratory of the Rockies | [Undergraduate / Graduate \(Spring / Summer\) Intern - Cyber Security Research – 5G](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergraduate---Graduate--Spring---Summer--Intern---Cyber-Security-Research---5G_R14555) | Golden, CO | 🎓 3.0+ GPA<br>🌱 spring | Oct 5 |
 | Vanguard | [College to Corporate IT Internship-Risk &amp; Security Engineer \(PA\)](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship-Risk---Security-Engineer--PA-_182784) | Malvern, PA |  | Oct 2 |
 | Vanguard | [College to Corporate IT Internship-Risk &amp; Security-Engineer \(NC\)](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/College-to-Corporate-IT-Internship-Risk---Security-Engineer--NC-_182785) | Charlotte, NC |  | Oct 2 |
-| American Bar Association | [Intern, Cybersecurity Policy Analyst](https://aba.wd1.myworkdayjobs.com/ABA/job/US-DC-Main-Office/Intern--Cybersecurity-Policy-Analyst_R611) | US DC Main Office | ⚠ unverified | Oct 1 |
 | Federal Reserve System | [Summer 2027 Intern-Cybersecurity and Information Security](https://rb.wd5.myworkdayjobs.com/FRS/job/Chicago-IL/Summer-2027-Intern-Cybersecurity-and-Information-Security_R-0000033612-1)<br><sub>“Applicants must be currently authorized to work in the United States without the need for visa sponsorship now or in the future.”</sub> | Chicago, IL | 🛂❌ no sponsor | Oct 1 |
 | Oceaneering | [IT/OT CyberSecurity Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11623) | Houston, TX | 🎓 3.0+ GPA | Oct 1 |
 | Varda Space Industries | [Cybersecurity Internship - Summer 2027](https://job-boards.greenhouse.io/vardaspace/jobs/8005821003)<br><sub>“ITAR Requirements”</sub> | El Segundo, CA | 📜 ITAR | Oct 1 |
@@ -84,7 +72,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Navy Federal | [Summer Associate Internship \(Product Security Engineer\)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32619) | Vienna, VA | ⏳ 60+ days | Sep 15 |
 | Navy Federal Credit Union | [Summer Associate Internship \(Product Security Engineer\)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32619) | Vienna, VA | ⏳ 60+ days | Sep 15 |
 | Texas Instruments | [Information Technology Intern – Security](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017626)<br><sub>“Texas Instruments will not sponsor job applicants for visas or work authorization for this position.”</sub> | Dallas, TX | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>⏳ 60+ days | Sep 15 |
-| Guardian Life Insurance | [2027 Guardian Summer Intern, Digital &amp; Technology, Cybersecurity](https://guardianlife.wd5.myworkdayjobs.com/Guardian-Life-Careers/job/New-York/XMLNAME-2027-Guardian-Summer-Intern--Digital---Technology--Cybersecurity_R000110211)<br><sub>“H1-B and green card sponsorship are not available for this position.”</sub> | NY | 🛂❌ no sponsor<br>⚠ unverified<br>⏳ 60+ days | Sep 14 |
 | Tencent | [Cyber Security Engineer Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Cyber-Security-Engineer-Intern_R108141-2) | US-California-Palo Alto | ⏳ 60+ days | Sep 14 |
 | Walmart | [Summer 2027 Intern: Cybersecurity Undergrad](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern--Cybersecurity-Undergrad_R-2630025) | \(USA\) ISD Office - DGTC AR BENTONVILLE Home O… | ⚠ unverified<br>⏳ 60+ days | Sep 14 |
 | Oshkosh Corporation | [Cyber Security Intern](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Oshkosh-Wisconsin-United-States/Cyber-Security-Intern_R50267)<br><sub>“Applicants for these positions may need to be "U.S. Persons," as defined in these regulations.”</sub> | Oshkosh, WI | 🗽 citizens<br>⏳ 60+ days | Sep 11 |

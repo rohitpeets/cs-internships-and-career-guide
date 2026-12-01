@@ -1,8 +1,8 @@
 # Internships
 
-[⬅ Back to the main page](./) · 2203 open · page 2 of 19 · updated 2026-11-30
+[⬅ Back to the main page](./) · 2037 open · page 2 of 17 · updated 2026-11-30
 
-[⬅ INTERNSHIPS page 1](INTERNSHIPS.md) · page 2 of 19 · [INTERNSHIPS page 3 ➡](INTERNSHIPS-3.md)
+[⬅ INTERNSHIPS page 1](INTERNSHIPS.md) · page 2 of 17 · [INTERNSHIPS page 3 ➡](INTERNSHIPS-3.md)
 
 **Click a job title to open the company's application page.**
 
@@ -34,8 +34,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| UMB Bank | [IT Quantum Intern](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/IT-Quantum-Intern_R-9840)<br><sub>“Work Visa sponsorship is not available for this position.”</sub> | Kansas City MO | 🛂❌ no sponsor | Nov 24 |
-| Veolia Environnement SA | [Manufacturing Software Engineer Intern](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163377969-manufacturing-software-engineer-intern)<br><sub>“\*\*\*\*Candidates must be immediately eligible to work legally in Canada; the employer will not sponsor candidates for a work permit or any oth…”</sub> | Boulder, CO | 🛂❌ no sponsor<br>⚠ unverified | Nov 24 |
 | WSP | [Geographic Information Systems Science Intern - Summer 2027](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99829) | Denver, CO | ⚠ unverified | Nov 24 |
 | Amgen | [Grad Intern - siRNA Stability and Data Science \(Summer 2027\)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---Thousand-Oaks/Grad-Intern---siRNA-Stability-and-Data-Science--Summer-2027-_R-261404) | US - California - Thousand Oaks | ⚠ unverified | Nov 23 |
 | ASML | [Internship-Data &amp; AI, Controls](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Diego-CA-USA/Internship-Data---AI--Controls_J-00357861) | San Diego, CA |  | Nov 23 |
@@ -99,7 +97,6 @@
 | ASML | [Internship- Chandler CS DUV / EUV](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Chandler-AZ-USA/Internship--Chandler-CS-DUV---EUV_J-00357416) | Chandler, AZ |  | Nov 20 |
 | Centene Corporation | [Analytics Summer 2027 Intern \(Graduate\)](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-FL/Centene-2027-Graduate-Summer-Intern_1660479)<br><sub>“Sponsorship and future sponsorship are not available for this opportunity, including employment-based visa types H-1B, L-1, O-1, H-1B1, F-1,…”</sub> | Remote-FL | 🛂❌ no sponsor<br>🌐 remote<br>⚠ unverified | Nov 20 |
 | Cisco | [AI Cybersecurity Engineer I \(Intern\) – United States](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/AI-Cybersecurity-Engineer-I--Intern----United-States_2030295) | RTP, NC | ⚠ unverified | Nov 20 |
-| Cisco | [Data Science Analyst II \(Intern\) – Untied States](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Data-Science-Analyst-II--Intern----Untied-States_2032691) | San Jose, CA | ⚠ unverified | Nov 20 |
 | Exol | [Intern- Software Engineer, Front-End](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Austin-TX/Intern--Software-Engineer--Front-End_R8567-1) | USA Austin, TX |  | Nov 20 |
 | General Motors | [2027 Summer Intern - Cybersecurity Education &amp; Awareness Program Intern](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Cybersecurity-Education---Awareness-Program-Intern_JR-202624606) | Warren, MI |  | Nov 20 |
 | Genworth | [Data Analytics Intern – Summer 2027](https://gnw.wd1.myworkdayjobs.com/GNW/job/Richmond-Virginia/Data-Analytics-Intern---Summer-2027_REQ-260288-1)<br><sub>“At this time, Genworth will not sponsor a new applicant for employment authorization for this position.”</sub> | Richmond, VA | 🛂❌ no sponsor<br>🎓 3.2+ GPA | Nov 20 |
@@ -108,7 +105,7 @@
 | Great American Insurance Group | [Desktop AI Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Desktop-AI-Intern---Summer-2027_R9817) | Cincinnati, OH \(USA\) |  | Nov 20 |
 | Idaho National Laboratory | [Stochastic Tools Software Intern - Summer 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2385) | Idaho Falls, ID | 🎓 3.0+ GPA | Nov 20 |
 | Insmed Incorporated | [Summer Intern – ServiceNow Developer](https://insmed.wd504.myworkdayjobs.com/EXTERNAL/job/NJ-Corporate-Headquarters/Summer-Intern---ServiceNow-Developer_R3942) | NJ Corporate Headquarters |  | Nov 20 |
-| Intuitive | [Data Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000162832659-data-engineering-intern) | Sunnyvale, CA |  | Nov 20 |
+| Intuitive | [Data Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000162832659-data-engineering-intern) | Sunnyvale, CA | ⚠ unverified | Nov 20 |
 | Jabil | [Software Engineering Intern](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Austin-TX/Software-Engineering-Intern_J2472697) | Austin, TX | ⚠ unverified | Nov 20 |
 | Labcorp | [Intern - Bioinformatics](https://labcorp.wd1.myworkdayjobs.com/External/job/USA---MA---Westborough---3400-Computer-Drive/Intern---Bioinformatics_2639114)<br><sub>“This position is not eligible for visa sponsorship now or in the future”</sub> | USA - MA - Westborough - 3400 Computer Drive | 🛂❌ no sponsor<br>⚠ unverified | Nov 20 |
 | Leidos | [Data Engineer Intern](https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00196994)<br><sub>“US Citizenship required”</sub> | Fort Belvoir, VA | 🗽 citizens<br>🔒 secret<br>⚠ unverified | Nov 20 |
@@ -118,7 +115,7 @@
 | Otis Elevator Co | [Data Science &amp; Analytics Intern](https://otis.wd504.myworkdayjobs.com/REC_Ext_Gateway/job/OTCTH-Connecticut-Home-Offices-Remote-Location-Remote-City-CT-06032-USA/Data-Science---Analytics-Intern_20168987-1) | OTCTH: Connecticut Home Offices Remote Locati… | 🌐 remote<br>⚠ unverified | Nov 20 |
 | Ralliant | [Software Design Engineer Intern \(Summer 2027\)](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11154)<br><sub>“Note that US Citizenship is not required for most positions.”</sub> | Beaverton, OR | 🗽 citizens | Nov 20 |
 | Ralliant | [Software Engineering \(AI Building\) Intern \(Summer 2027\)](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11324) | Beaverton, OR |  | Nov 20 |
-| Resultant | [Data &amp; Analytics Consultant Intern - Summer 2027 \(Hybrid in Indianapolis\)](https://jobs.smartrecruiters.com/Resultant/744000162782371-data-analytics-consultant-intern-summer-2027-hybrid-in-indianapolis-)<br><sub>“﻿﻿Must be legally authorized to work in the United States for any employer without sponsorship.”</sub> | Indianapolis, IN | 🛂❌ no sponsor | Nov 20 |
+| Resultant | [Data &amp; Analytics Consultant Intern - Summer 2027 \(Hybrid in Indianapolis\)](https://jobs.smartrecruiters.com/Resultant/744000162782371-data-analytics-consultant-intern-summer-2027-hybrid-in-indianapolis-)<br><sub>“Expectation of 3 days in office per week at a minimum. ﻿﻿Must be legally authorized to work in the United States for any employer without sp…”</sub> | Indianapolis, IN | 🛂❌ no sponsor | Nov 20 |
 | Rockwell Automation | [Intern - Embedded Controls Engineering](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Orlando-Florida-United-States/Intern---Embedded-Controls-Engineering_R26-5043-1)<br><sub>“Legal authorization to work in the U.S. We will not sponsor individuals for employment visas, now or in the future”</sub> | Orlando, FL | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>⚠ unverified | Nov 20 |
 | Rockwell Automation | [Intern - ISM, Cyber Security and AI](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mayfield-Heights-Ohio-United-States/Intern---ISM--Cyber-Security-and-AI_R26-5040-1)<br><sub>“Legal authorization to work in the U.S. We will not sponsor individuals for employment visas, now or in the future”</sub> | Mayfield Heights, OH | 🛂❌ no sponsor<br>⚠ unverified | Nov 20 |
 | Rockwell Automation | [Intern, Content IDE Software Development \(LCS\)](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mayfield-Heights-Ohio-United-States/Intern--Content-IDE-Software-Development--LCS-_R26-5010-1)<br><sub>“Legal authorization to work in the U.S. We will not sponsor individuals for employment visas, now or in the future”</sub> | Mayfield Heights, OH | 🛂❌ no sponsor<br>⚠ unverified | Nov 20 |
@@ -154,7 +151,10 @@
 | Minitab | [Data Privacy Intern \(Summer 2027\)](https://job-boards.greenhouse.io/minitab/jobs/8200490003) | State College, PA |  | Nov 19 |
 | Neogen Corporation | [Software or Firmware Engineer Intern](https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Oakdale/Software-or-Firmware-Engineer-Intern_REQ-11064) | Oakdale |  | Nov 19 |
 | Northrop Grumman | [2027 AI/ML Engineering Intern - Morrisville NC](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-North-Carolina-Morrisville/XMLNAME-2027-AI-ML-Engineering-Intern---Morrisville-NC_R10261585-1)<br><sub>“U.S. Citizenship is required for all positions with a government clearance and certain other restricted positions.”</sub> | United States-North Carolina-Morrisville | 🗽 citizens<br>🔒 top secret<br>🎓 3.0+ GPA<br>⚠ unverified | Nov 19 |
+| Pivotal Aero | [Internship, Autonomy - Path Planning \(Summer 2027\)](https://jobs.lever.co/pivotal/092eb283-16ac-4f68-a6e9-b6a0a9564067) | Palo Alto, CA |  | Nov 19 |
+| QuEra Computing, Inc | [Intern, Quantum Calibrations, Quantum Computing Services](https://job-boards.greenhouse.io/queracomputinginc/jobs/5490107008) | Boston, MA |  | Nov 19 |
+| Ralliant | [Software Engineering Intern \(Summer 2027\)](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11167) | Beaverton, OR |  | Nov 19 |
 
-[⬅ INTERNSHIPS page 1](INTERNSHIPS.md) · page 2 of 19 · [INTERNSHIPS page 3 ➡](INTERNSHIPS-3.md)
+[⬅ INTERNSHIPS page 1](INTERNSHIPS.md) · page 2 of 17 · [INTERNSHIPS page 3 ➡](INTERNSHIPS-3.md)
 
 _Listings and tags are generated automatically from employers' postings and can be wrong or out of date. Always read the full posting._

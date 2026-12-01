@@ -1,6 +1,6 @@
 # Hardware and chips
 
-[⬅ Back to the main page](./) · 142 open · page 2 of 2 · updated 2026-11-30
+[⬅ Back to the main page](./) · 137 open · page 2 of 2 · updated 2026-11-30
 
 [⬅ track hardware page 1](track-hardware.md) · page 2 of 2
 
@@ -36,14 +36,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (136)
+## Internships (132)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Hewlett Packard Enterprise | [Hardware Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Hardware-Engineering-Intern_1213408) | Spring, TX | ⚠ unverified<br>⏳ 60+ days | Sep 2 |
-| Texas Instruments | [Design Verification Engineering Intern - Bachelors](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017545)<br><sub>“Texas Instruments will not sponsor job applicants for visas or work authorization for this position.”</sub> | Dallas, TX | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>⏳ 60+ days | Sep 2 |
-| Amazon | [ASIC Engineer Intern, Annapurna Labs - 2027](https://www.amazon.jobs/en/jobs/10517535/asic-engineer-intern-annapurna-labs-2027) | Cupertino, CA | ⏳ 60+ days | Aug 27 |
-| Amazon | [Cloud Hardware Development Engineer Intern, Annapurna Labs - 2027](https://www.amazon.jobs/en/jobs/10517649/cloud-hardware-development-engineer-intern-annapurna-labs-2027) | Austin, TX | ⏳ 60+ days | Aug 27 |
 | Ambarella | [DFT Engineer Intern](https://ambarella.wd108.myworkdayjobs.com/Ambarella/job/US-Headquarters/DFT-Engineer-Intern_JR100360) | US Headquarters | ⏳ 60+ days | Aug 27 |
 | Ambarella | [Verification Engineer Intern](https://ambarella.wd108.myworkdayjobs.com/Ambarella/job/US-Headquarters/Verification-Engineer-Intern_JR100364) | US Headquarters | ⏳ 60+ days | Aug 27 |
 | Ambarella | [ASIC Design Engineer Intern](https://ambarella.wd108.myworkdayjobs.com/Ambarella/job/US-Headquarters/ASIC-Design-Engineer-Intern_JR100357) | US Headquarters | ⏳ 60+ days | Aug 26 |
@@ -57,12 +53,11 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Etched | [DFT Intern](https://jobs.ashbyhq.com/Etched/5f1f5739-3b58-467c-b351-ff183c94d96d) | San Jose | ⏳ 60+ days | Apr 13 |
 | Penn State University | [Electronic Systems and Hardware Co-Op](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Warminster-PA/Electronic-Systems-and-Hardware-Co-Op_REQ_0000066567-1)<br><sub>“You will be subject to a government security investigation and you must be a U.S. citizen to apply.”</sub> | Warminster, PA | 🗽 citizens<br>🔄 co-op<br>⚠ unverified<br>⏳ 60+ days | Apr 28 |
 
-## New grad (6)
+## New grad (5)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
 | GE Aerospace | [Entry Level - FPGA Design/Verification Engineer](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Grand-Rapids/Entry-Level---FPGA-Design-Verification-Engineer_R5041307-1) | Grand Rapids |  | Nov 10 |
-| Leidos | [Entry-Level Electrical Hardware Design Engineer](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Entry-Level-Electrical-Hardware-Design-Engineer_R-00194096)<br><sub>“Security Requirements: Candidate must be a US Citizen and possess \(and be able to maintain\) a Final Secret Clearance or meet the eligibility…”</sub> | Huntsville, AL | 🗽 citizens<br>🔒 secret<br>🎓 3.0+ GPA<br>⚠ unverified | Nov 9 |
 | Motorola Solutions | [Entry Level Control Hardware Development Engineer](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Entry-Level-Control-Hardware-Development-Engineer_R67706)<br><sub>“Employer work permit sponsorship is not available for this position”</sub> | Schaumburg, IL | 🛂❌ no sponsor<br>⚠ unverified | Oct 22 |
 | Freeform | [FPGA Engineer \(New Grad Summer 2027\)](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8016243003) | Los Angeles, CA \(On-site\) |  | Oct 7 |
 | Blue Origin | [ASIC Engineer - Early Career](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/ASIC-Engineer---Early-Career_R70802)<br><sub>“Applicants for employment at Blue Origin must be a U.S. citizen or national, U.S. permanent resident \(i.e. current Green Card holder\), or la…”</sub> | Greater Seattle Area | 🗽 citizens<br>⚠ unverified<br>⏳ 60+ days | Aug 20 |

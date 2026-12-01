@@ -1,6 +1,6 @@
 # IT and networking
 
-[⬅ Back to the main page](./) · 302 open · page 3 of 3 · updated 2026-11-30
+[⬅ Back to the main page](./) · 284 open · page 3 of 3 · updated 2026-11-30
 
 [⬅ track it page 2](track-it-2.md) · page 3 of 3
 
@@ -36,28 +36,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (295)
+## Internships (277)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| NJM Insurance Group | [IT Workstation Support Intern](https://njm.wd1.myworkdayjobs.com/njm/job/NJM---Trenton/IT-Workstation-Support--Intern_R2008273) | NJM - Trenton | 🎓 3.0+ GPA<br>⏳ 60+ days | Sep 15 |
-| NYISO Internship Program | [Intern - IT Service Delivery](https://job-boards.greenhouse.io/nyisointernships/jobs/5236071007) | Rensselaer, NY | ⏳ 60+ days | Sep 15 |
-| AtkinsRéalis | [Water Infrastructure Engineering Intern - Summer 2027](https://slihrms.wd3.myworkdayjobs.com/Careers/job/USNVHenderson/Water-Infrastructure-Engineering-Intern---Summer-2027_R-160500-2) | US.NV.Henderson | ⚠ unverified<br>⏳ 60+ days | Sep 14 |
-| Baird | [Internship – IT AI &amp; Automation \(Year-Round\)](https://wd1.myworkdaysite.com/recruiting/baird/Careers/job/WI-Milwaukee/Internship---IT-Operations-Automation---AI--Year-Round-_R2026986-1) | WI-Milwaukee | ⏳ 60+ days | Sep 14 |
-| Baird | [Internship – IT Business Analyst \(Year-Round\)](https://wd1.myworkdaysite.com/recruiting/baird/Careers/job/WI-Milwaukee/Internship---IT-Business-Analyst--Year-Round-_R20261022-2) | WI-Milwaukee | ⏳ 60+ days | Sep 14 |
-| Campbell's | [Information Technology Internship Program - Summer 2027](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---NJ---Camden/Information-Technology-Internship-Program---Summer-2027_Req-68193) | USA - NJ - Camden | 🎓 3.0+ GPA<br>⏳ 60+ days | Sep 14 |
-| Guardian Life Insurance | [2027 Guardian Summer Intern, Digital &amp; Technology, Cloud &amp; DevOps](https://guardianlife.wd5.myworkdayjobs.com/Guardian-Life-Careers/job/Bethlehem/XMLNAME-2027-Guardian-Summer-Intern--Digital---Technology--Cloud---DevOps_R000110210)<br><sub>“H1-B and green card sponsorship are not available for this position.”</sub> | Bethlehem | 🛂❌ no sponsor<br>⚠ unverified<br>⏳ 60+ days | Sep 14 |
-| National Life Group - Interns | [IT Application Development Intern \(Inforce\) – Summer 2027](https://job-boards.greenhouse.io/nlginterns/jobs/4402185009)<br><sub>“Please note that we do not offer visa sponsorship for this position.”</sub> | Addison, TX; Montpelier, VT | 🛂❌ no sponsor<br>⏳ 60+ days | Sep 14 |
-| National Life Insurance Company | [IT Application Development Intern \(Inforce\) – Summer 2027](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4402184009)<br><sub>“Please note that we do not offer visa sponsorship for this position.”</sub> | Addison, TX; Montpelier, VT | 🛂❌ no sponsor<br>⏳ 60+ days | Sep 14 |
-| Baird | [Internship – IT Service Desk \(Year-Round\)](https://wd1.myworkdaysite.com/recruiting/baird/Careers/job/WI-Milwaukee/Internship---IT-Service-Desk--Year-Round-_R20261014-1) | WI-Milwaukee | ⏳ 60+ days | Sep 11 |
-| Faith Technologies | [IT Internships -Summer 2027](https://faithtechnologies.wd1.myworkdayjobs.com/FTI/job/WI---Menasha/IT-Internship-Summer-2027_R12062-1) | WI - Menasha | ⏳ 60+ days | Sep 11 |
-| Faith Technologies Incorporated \(FTI\) | [IT Internships -Summer 2027](https://faithtechnologies.wd1.myworkdayjobs.com/FTI_Intern/job/WI---Menasha/IT-Internship-Summer-2027_R12062) | WI - Menasha | ⏳ 60+ days | Sep 11 |
-| Bedrock Robotics Inc | [2027 Internship Onboard Infrastructure Engineer, ML Inference](https://jobs.ashbyhq.com/bedrock-robotics/0331551e-c18e-428a-8e91-e6cb25c9c2e8) | San Francisco, CA | ⏳ 60+ days | Sep 10 |
-| National Information Solutions Cooperative | [Intern - Technical \(IT\) Services](https://job-boards.greenhouse.io/testnisc/jobs/8192033) | Lake Saint Louis, MO | ⏳ 60+ days | Sep 10 |
-| National Information Solutions Cooperative | [Intern - Technical \(IT\) Services](https://job-boards.greenhouse.io/testnisc/jobs/8192034) | Mandan, ND | ⏳ 60+ days | Sep 10 |
-| National Information Solutions Cooperative | [Intern - Technical \(IT\) Services](https://job-boards.greenhouse.io/testnisc/jobs/8192097) | Cedar Rapids, IA | ⏳ 60+ days | Sep 10 |
-| National Information Solutions Cooperative \(NISC\) | [Intern - Technical \(IT\) Services](https://job-boards.greenhouse.io/nisc/jobs/8191366) | Any NISC Location | ⏳ 60+ days | Sep 10 |
-| Vertiv | [IT Oracle CPQ Intern \(Summer 2027\)](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279229) | Westerville, OH | ⚠ unverified<br>⏳ 60+ days | Sep 10 |
 | Auto-Owners Insurance | [IT Document Automation Developer Internship - Summer 2027](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/IT-Document-Automation-Developer-Internship---Summer-2027_R_14471)<br><sub>“\*Please note that the ability to work in the U.S. without current or future sponsorship is a requirement.”</sub> | Lansing, MI | 🛂❌ no sponsor<br>⏳ 60+ days | Sep 9 |
 | Danaher Corporation | [IT Governance, Risk &amp; Compliance Intern](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Coralville-Iowa-United-States/IT-Governance--Risk---Compliance-Intern_R1316774) | Coralville, IA | ⚠ unverified<br>⏳ 60+ days | Sep 9 |
 | Pilot Company | [Program Intern, Network Operations](https://jobs.smartrecruiters.com/PilotCompany/744000148572860-program-intern-network-operations) | Knoxville, TN | ⏳ 60+ days | Sep 9 |
@@ -103,10 +85,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Marsh McLennan | [Public Cloud Administrator \(Entry Level\)](https://mmc.wd1.myworkdayjobs.com/MMC/job/Louisville---West-Market/Public-Cloud-Administrator--Entry-Level-_R_368461) | Louisville - West Market | ⚠ unverified | Nov 13 |
 | Vulcan Materials Company | [2027 New Graduate Information Technology Development Program](https://vmcfa-prod-iccgjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1252) | Birmingham, AL |  | Oct 13 |
 | Verkada | [Technical Support Engineer - University Graduate 2027](https://job-boards.greenhouse.io/verkada/jobs/5121488007)<br><sub>“We do sponsor and take over sponsorship of employment visas for this role.”</sub> | San Mateo, CA | 🛂✅ sponsors<br>⏳ 60+ days | Sep 8 |
-| Palantir Technologies | [Forward Deployed Infrastructure Engineer, New Grad - US Government](https://jobs.lever.co/palantir/701a9307-0619-45d3-b077-cabe9897cd12)<br><sub>“Active US Security clearance, or eligibility and willingness to obtain a US Security clearance”</sub> | Honolulu, HI | 🔒 clearance<br>⏳ 60+ days | Aug 31 |
-| Palantir Technologies | [Forward Deployed Infrastructure Engineer, New Grad - US Government](https://jobs.lever.co/palantir/33243fb5-6907-40c7-930c-968b25d825d0)<br><sub>“Active US Security clearance, or eligibility and willingness to obtain a US Security clearance”</sub> | Palo Alto, CA | 🔒 clearance<br>⏳ 60+ days | Oct 29 |
-| Palantir Technologies | [Forward Deployed Infrastructure Engineer, New Grad - US Government](https://jobs.lever.co/palantir/5a28f3a5-8655-47f2-ab19-a79b8a319da8)<br><sub>“Active US Security clearance, or eligibility and willingness to obtain a US Security clearance”</sub> | Washington, D.C. | 🔒 clearance<br>⏳ 60+ days | Oct 29 |
-| Palantir Technologies | [Forward Deployed Infrastructure Engineer, New Grad - US Government](https://jobs.lever.co/palantir/91117724-9389-48dc-912f-98e48d4d45d8)<br><sub>“Active US Security clearance, or eligibility and willingness to obtain a US Security clearance”</sub> | New York, NY | 🔒 clearance<br>⏳ 60+ days | Oct 29 |
+| Palantir Technologies | [Forward Deployed Infrastructure Engineer, New Grad - US Government](https://jobs.lever.co/palantir/701a9307-0619-45d3-b077-cabe9897cd12)<br><sub>“Active US Security clearance, or eligibility and willingness to obtain a US Security clearance”</sub> | Honolulu, HI | 🔒 clearance<br>⚠ unverified<br>⏳ 60+ days | Aug 31 |
+| Palantir Technologies | [Forward Deployed Infrastructure Engineer, New Grad - US Government](https://jobs.lever.co/palantir/33243fb5-6907-40c7-930c-968b25d825d0)<br><sub>“Active US Security clearance, or eligibility and willingness to obtain a US Security clearance”</sub> | Palo Alto, CA | 🔒 clearance<br>⚠ unverified<br>⏳ 60+ days | Oct 29 |
+| Palantir Technologies | [Forward Deployed Infrastructure Engineer, New Grad - US Government](https://jobs.lever.co/palantir/5a28f3a5-8655-47f2-ab19-a79b8a319da8)<br><sub>“Active US Security clearance, or eligibility and willingness to obtain a US Security clearance”</sub> | Washington, D.C. | 🔒 clearance<br>⚠ unverified<br>⏳ 60+ days | Oct 29 |
+| Palantir Technologies | [Forward Deployed Infrastructure Engineer, New Grad - US Government](https://jobs.lever.co/palantir/91117724-9389-48dc-912f-98e48d4d45d8)<br><sub>“Active US Security clearance, or eligibility and willingness to obtain a US Security clearance”</sub> | New York, NY | 🔒 clearance<br>⚠ unverified<br>⏳ 60+ days | Oct 29 |
 
 [⬅ track it page 2](track-it-2.md) · page 3 of 3
 
