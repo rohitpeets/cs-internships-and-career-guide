@@ -1,6 +1,6 @@
 # Software
 
-[⬅ Back to the main page](./) · 765 open · page 2 of 7 · updated 2026-12-27
+[⬅ Back to the main page](./) · 807 open · page 2 of 7 · updated 2026-12-27
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="2" data-total="7">
 
@@ -40,10 +40,13 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (693)
+## Internships (732)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Toyota Research Institute | [Robotics Intern, Tactile Sensing](https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149) | Cambridge, MA |  | Dec 3 |
+| M&amp;T Bank | [Technology Intern - Summer 2027](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627) | Buffalo, NY | 🎓 3.0+ GPA | Dec 2 |
+| Minitab | [DevOps Software Engineering Intern](https://job-boards.greenhouse.io/minitab/jobs/8222281003) | State College, PA |  | Dec 2 |
 | Rivian and Volkswagen Group Technologies | [Software Engineering Intern - Applications, Infotainment &amp; Mobile \(May/June - December 2027\)](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4) | Irvine, CA |  | Dec 2 |
 | RTX | [Engineering Intern Summer 2027 – Agile Software Development - Onsite](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359)<br><sub>“U.S. Citizen, U.S. Person, or Immigration Status Requirements: U.S. citizenship is required, as only U.S. citizens are authorized to access…”</sub> | US-CT-EAST HARTFORD-ETC \~ 400 Main St \~ BLDG… | 🗽 citizens<br>🎓 3.0+ GPA | Dec 2 |
 | Trimble Inc | [Telecom Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Telecom-Intern_R58202-1) | US - CO, Westminster |  | Dec 2 |
@@ -55,6 +58,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | State Street | [Software Engineer Internship - Full-time \(Jan - June 2027\)](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer-Internship---Full-time--Jan---June-2027-_R-801732) | Quincy, MA |  | Dec 1 |
 | The Toro Company | [Automation Engineering Intern - The Toro Company](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Automation-Engineering-Intern---The-Toro-Company_JR18010)<br><sub>“We are unable to sponsor or take over sponsorship of a school/employment or any other visa, regardless of expiration date, now or in the fut…”</sub> | Bloomington, MN | 🛂❌ no sponsor | Dec 1 |
 | Uline | [Software Development Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Software-Development-Internship---Summer-2027_R268537) | Pleasant Prairie, WI |  | Dec 1 |
+| CACI International | [Cleared Software Engineer Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/External/job/Denver-CO-US/Cleared-Software-Engineer-Intern---Summer-2027_331999)<br><sub>“Minimum Clearance Required to Start: TS/SCI with Polygraph”</sub> | Denver, CO | 🔒 ts/sci + poly | Nov 30 |
 | KLA | [Software Quality Engineering Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-1) | Milpitas, CA |  | Nov 30 |
 | ModMed | [Software Engineering Intern](https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148) | Boca Raton, FL | 🎓 3.5+ GPA | Nov 30 |
 | National Information Solutions Cooperative \(NISC\) | [Intern - Technical Application Analyst \(Financials Software, SQL\)](https://job-boards.greenhouse.io/nisc/jobs/8430969) | Mandan, ND | ⚠ unverified | Nov 30 |
@@ -64,10 +68,17 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Solidigm | [AI Software Engineer Intern](https://jobs.smartrecruiters.com/Solidigm/744000164417609-ai-software-engineer-intern) | San Jose, CA |  | Nov 30 |
 | Toyota Research Institute | [Robotics Intern, Mobile Manipulation](https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72) | Los Altos, CA |  | Nov 30 |
 | Trimble Inc | [Software Engineering Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/Software-Engineering-Intern_R58214)<br><sub>“Visa sponsorship is not available for this position.”</sub> | US - OR, Lake Oswego | 🛂❌ no sponsor<br>⚠ unverified | Nov 29 |
+| Thales | [Cryptography Bill of Material \(CBOM\) and Post-Quantum Cryptography \(PQC\) Internship \(6 months full time\)](https://thales.wd3.myworkdayjobs.com/Careers/job/Praha/Cryptography-Bill-of-Material--CBOM--and-Post-Quantum-Cryptography--PQC--Internship--6-months-full-time-_R0340929-1) | Praha |  | Nov 26 |
 | ASML | [Internship-Timing and Energy Software](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Diego-CA-USA/Internship-Timing-and-Energy-Software_J-00358478) | San Diego, CA | ⚠ unverified | Nov 25 |
 | BHE | [Intern - Telecom Engineering](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006130) | Des Moines, IA |  | Nov 25 |
 | BHE \(Berkshire Hathaway Energy\) | [Intern - Telecom Engineering](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10006130) | Des Moines, IA |  | Nov 25 |
 | Carrier | [Software &amp; Controls Engineering Intern - Summer](https://carrier.wd5.myworkdayjobs.com/jobs/job/CAN05-CCS-Charlotte-5900-Northwoods-Business-Parkway-Charlotte-NC-28269-USA/Software---Controls-Engineering-Intern---Summer_30222979)<br><sub>“Must be eligible to work in the United States without sponsorship.”</sub> | CAN05: CCS-Charlotte, 5900 Northwoods Busines… | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>⚠ unverified | Nov 25 |
+| NVIDIA | [Compiler Software Engineering Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607) | US, WA, Redmond |  | Nov 25 |
+| NVIDIA | [NVIDIA 2027 Internships: Autonomous Vehicles and Robotics](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496) | US, CA, Santa Clara |  | Nov 25 |
+| NVIDIA | [NVIDIA 2027 Internships: Computer Architecture](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Computer-Architecture_JR2023489) | US, CA, Santa Clara |  | Nov 25 |
+| NVIDIA | [NVIDIA 2027 Internships: Software Engineering](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) | US, CA, Santa Clara |  | Nov 25 |
+| NVIDIA | [NVIDIA 2027 Internships: Systems Software Engineering](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492) | US, CA, Santa Clara |  | Nov 25 |
+| NVIDIA | [NVIDIA Spring 2027 Internships: Developer and Performance Technology](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-Spring-2027-Internships--Developer-and-Performance-Technology_JR2023499) | US, CA, Santa Clara | 🌱 spring | Nov 25 |
 | Revvity | [Software Engineering Intern, In Vivo Imaging](https://revvity.wd103.myworkdayjobs.com/External/job/Morrisville/Software-Engineering-Intern--In-Vivo-Imaging_JR-046080) | Morrisville | ⚠ unverified | Nov 25 |
 | Signet Jewelers | [Software Engineering Intern- Digital Commerce](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Irving-TX/Software-Engineering-Intern--Digital-Commerce_REQ_84709) | Support Center - Irving, TX | ⚠ unverified | Nov 25 |
 | Carrier | [Digital Technology Intern - Summer](https://carrier.wd5.myworkdayjobs.com/jobs/job/CAF77-CCS---CIB-13995-Pasteur-Boulevard-Palm-Beach-Gardens-FL-33418-USA/Digital-Technology-Intern---Summer_30222631)<br><sub>“Must be eligible to work in the US without sponsorship”</sub> | CAF77: CCS - CIB, 13995 Pasteur Boulevard, Pa… | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>⚠ unverified | Nov 24 |
@@ -113,9 +124,11 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Toyota Research Institute | [Robotics Intern, Generalist Robot Learning \(GRL\)](https://jobs.lever.co/tri/4cac9569-cc90-4dcd-96b8-d9777c35c943) | Los Altos, CA |  | Nov 18 |
 | Toyota Research Institute | [Robotics Intern, Program Management and Operations](https://jobs.lever.co/tri/b2bed6be-16bd-48ee-ba71-215307fa2ab8) | Cambridge, MA |  | Nov 18 |
 | Amazon | [Software Development Engineer Intern - Artificial General Intelligence \(Summer 2027\)](https://www.amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027) | Sunnyvale, CA | ⚠ unverified | Nov 17 |
+| Amgen | [Grad Intern - Quantitative Pharmacology \(Summer 2027\)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Grad-Intern---Quantitative-Pharmacology--Summer-2027-_R-261804) | US - California - South San Francisco |  | Nov 17 |
 | Fermilab | [Quantum Computing Internship for Physics Undergraduates Program \(QCIPU\) - Summer 2027](https://fermilab.wd5.myworkdayjobs.com/FermilabCareers/job/Batavia/Quantum-Computing-Internship-for-Physics-Undergraduates-Program--QCIPU----Summer-2027_R_010003) | Batavia |  | Nov 17 |
 | KLA | [Software Engineering Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2641572) | Milpitas, CA |  | Nov 17 |
 | Motorola Solutions | [Software System Technologist Intern \(Summer 2027 Internship\)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70839)<br><sub>“Employer work permit sponsorship is not available for this position.”</sub> | Chicago, IL | 🛂❌ no sponsor<br>🔒 clearance | Nov 17 |
+| Parsons Corporation | [Software Engineer Co-Op - TS/SCI](https://parsons.wd5.myworkdayjobs.com/Search/job/US---VA-Centreville/Software-Engineer-Co-Op---TS-SCI_R187147)<br><sub>“Required Qualifications: Active TS/SCI clearance”</sub> | US - VA, Centreville | 🔒 ts/sci<br>🔄 co-op | Nov 17 |
 | Acadian Asset Management | [Quantitative Investment Internship Program - Summer 2027](https://www.acadian-asset.com/careers/open-positions?gh_jid=4720681006) | Boston, MA |  | — |
 | BorgWarner | [Software Test Intern](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Software-Test-Intern_R2026-4385-1) | Auburn Hills - Michigan - | ⚠ unverified | Nov 16 |
 | Burns Engineering | [Software Engineering Intern - Summer 2027](https://www.burns-group.com/careers/current-openings/?gh_jid=4467848009) | Pittsburgh, PA |  | — |
@@ -151,19 +164,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Bose Corporation | [Digital Signal Processing ML Software Development Co-op](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Digital-Signal-Processing-ML-Software-Development-Co-op_R29372) | US, MA - Framingham | 🔄 co-op<br>⚠ unverified | Nov 11 |
 | HNTB | [Technology Intern - Summer 2027](https://hntb.wd5.myworkdayjobs.com/HNTB_University_Careers/job/Atlanta-GA/Technology-Intern---Summer-2027_R-32424)<br><sub>“Visa sponsorship is not available for this position.”</sub> | Atlanta, GA | 🛂❌ no sponsor | Nov 11 |
 | Minitab | [Software Quality Engineer Intern](https://job-boards.greenhouse.io/minitab/jobs/8200698003) | State College, PA |  | Nov 11 |
-| NBCUniversal | [Software Engineering Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000161179529-software-engineering-internships-summer-2027)<br><sub>“For further clarification, candidates currently on any student or exchange visa \(e.g. F-1 CPT, F-1 OPT, J-1, M-1\) are not eligible to apply…”</sub> | Universal City, CA | 🛂❌ no sponsor<br>🚫 no CPT/OPT<br>🎓 3.0+ GPA<br>⚠ unverified | Nov 11 |
-| Newrez | [2027 Summer Internship - Software Developer](https://newrez.wd1.myworkdayjobs.com/NRZ/job/TX-Coppell/XMLNAME-2027-Summer-Internship---Software-Developer_R10390)<br><sub>“Newrez does not consider visa sponsorship for early career program opportunities.”</sub> | TX, Coppell | 🛂❌ no sponsor<br>⚠ unverified | Nov 11 |
-| PTC | [Creo Graphics Engineering Intern \(Summer 2027\)](https://ptc.wd1.myworkdayjobs.com/PTC/job/Boston-MA-USA/Creo-Graphics-Engineering-Intern--Summer-2027-_JR112970)<br><sub>“Applicants must be authorized to work in the United States without requiring current or future sponsorship from PTC.”</sub> | Boston, MA | 🛂❌ no sponsor | Nov 11 |
-| REGENT | [Radar Signal Processing Intern \(Summer\)](https://jobs.ashbyhq.com/REGENT/2b98602b-2060-45c7-a916-ae7ca9656fd3) | North Kingstown, RI |  | Nov 11 |
-| Rockwell Automation | [Intern, Software Developer/Engineering](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/Intern--Software-Developer-Engineering_R26-8666-1)<br><sub>“Legal authorization to work in the U.S. We will not sponsor individuals for employment visas, now or in the future, for this job opening.”</sub> | Mequon, WI | 🛂❌ no sponsor<br>⚠ unverified | Nov 11 |
-| Toyota Research Institute | [Future Product Innovation Research Intern, Human Computer Interaction](https://jobs.lever.co/tri/e01def2d-0ee0-4f24-bf38-0b52a8047ea7) | Los Altos, CA |  | Nov 11 |
-| 7-Eleven | [Enterprise Technology Intern](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Enterprise-Technology-Intern_R26_6466) | SSC Irving TX |  | Nov 10 |
-| Addepar | [Software Engineering Intern - Summer 2027](https://job-boards.greenhouse.io/addepar1/jobs/8927531002)<br><sub>“Applicants must be legally authorized to work in the United States for any employer without requiring current or future visa sponsorship \(fo…”</sub> | New York, NY | 🛂❌ no sponsor | Nov 10 |
-| Entegris | [Solutions Engineering Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Billerica-MA/Solutions-Engineering-Intern_REQ-15884) | Billerica, MA |  | Nov 10 |
-| Motorola Solutions | [Software System Technologist Intern \(Summer 2027 Internship\)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Software-System-Technologist-Intern--Summer-2027-Internship-_R70511)<br><sub>“Employer work permit sponsorship is not available for this position.”</sub> | Allen, TX \(TX139\) | 🛂❌ no sponsor<br>🔒 clearance | Nov 10 |
-| National Information Solutions Cooperative \(NISC\) | [Intern - Test Automation](https://job-boards.greenhouse.io/nisc/jobs/8372340) | Lake Saint Louis, MO |  | Nov 10 |
-| Palantir Technologies | [Software Engineer, Internship - Connectivity Platform and Product](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e) | Denver, CO |  | Nov 10 |
-| REGENT | [Mission Software Engineering Intern \(Summer\)](https://jobs.ashbyhq.com/REGENT/1da518a0-9030-48d1-a58c-15d1f88f0eaa) | North Kingstown, RI |  | Nov 10 |
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="2" data-total="7">
 

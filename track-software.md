@@ -1,6 +1,6 @@
 # Software
 
-[⬅ Back to the main page](./) · 765 open · page 1 of 7 · updated 2026-12-27
+[⬅ Back to the main page](./) · 807 open · page 1 of 7 · updated 2026-12-27
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="1" data-total="7">
 
@@ -40,10 +40,11 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (693)
+## Internships (732)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Walmart | [Summer 2027 Corporate Intern: APD Automation Engineer](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170)<br><sub>“IMMIGRATION SPONSORSHIP IS NOT AVAILABLE FOR THIS ROLE”</sub> | \(USA\) Together Building AR Bentonville Home O… | 🛂❌ no sponsor | Dec 27 |
 | Fox Corporation | [Summer 2027 FOX Technology Internship Program - Los Angeles, CA](https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Summer-2027-FOX-Technology-Internship-Program---Los-Angeles--CA_R50033966) | Los Angeles, CA |  | Dec 24 |
 | ASML | [Internship- Chandler CS DUV / EUV](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Chandler-AZ-USA/Internship--Chandler-CS-DUV---EUV_J-00357416) | Chandler, AZ |  | Dec 23 |
 | Qube Research &amp; Technologies | [2027 - Internship, Quantitative Research](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) | Houston |  | Dec 23 |
@@ -119,6 +120,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Analog Devices | [Garage Business Discovery Intern - Robotics Solution Development](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Garage-Business-Discovery-Intern---Robotics-Solution-Development_R269887) | US, MA, Boston |  | Dec 14 |
 | ASML | [Internship - CS EUV Sustaining](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Austin-TX-USA/Internship---CS-EUV-Sustaining_J-00360153) | Austin, TX |  | Dec 14 |
 | Brunswick | [Mercury Marine: Software Controls Engineering Intern](https://brunswick.wd1.myworkdayjobs.com/search/job/Fond-du-Lac-WI/Mercury-Marine--Software-Controls-Engineering-Intern_JR-051436) | Fond du Lac, WI |  | Dec 14 |
+| Genuine Parts Company | [Technology Intern 2027](https://genpt.wd1.myworkdayjobs.com/Careers/job/Atlanta-GA-USA/Technology-Intern-2027_R26_0000037382) | Atlanta, GA | 🧪 OA<br>🎓 3.6+ GPA | Dec 14 |
 | HP | [Software Internship Roles - HP Solutions \(HPS\)](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States/Software-Internship-Roles---HP-Solutions--HPS-_3167906-1)<br><sub>“This opportunity is intended for conversion to a full-time role that will not offer work authorization sponsorship in the future \(full-time…”</sub> | Spring, TX | 🛂❌ no sponsor | Dec 14 |
 | Oshkosh Corporation | [Autonomy Engineering Intern](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Frederick-Maryland-United-States/Autonomy-Engineering-Intern_R49417)<br><sub>“Applicants for these positions may need to be "U.S. Persons," as defined in these regulations.”</sub> | Frederick, MD | 🗽 citizens | Dec 14 |
 | Parsons Corporation | [Computer Engineer Internship \(Summer 2027\)](https://parsons.wd5.myworkdayjobs.com/Search/job/US---AL-Huntsville/Computer-Engineer-Internship--Summer-2027-_R189637)<br><sub>“Must be a U.S. citizen”</sub> | US - AL, Huntsville | 🗽 citizens<br>🔒 clearance<br>🎓 3.0+ GPA | Dec 14 |
@@ -150,6 +152,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | U-Haul | [Software Development Spring Internship](https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023)<br><sub>“Applicants must be legally authorized to work and must not require employer sponsorship.”</sub> | Phoenix, AZ | 🛂❌ no sponsor<br>🎓 3.5+ GPA<br>🌱 spring | Dec 8 |
 | Bristol Myers Squibb | [Quantitative Biology Intern: Target Discovery &amp; Combination Assessment](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/San-Diego---CA---US/Quantitative-Biology-Intern--Target-Discovery---Combination-Assessment_R1609334)<br><sub>“Candidates must have work authorization that does not require sponsorship now or in the future.”</sub> | San Diego - CA - | 🛂❌ no sponsor | Dec 7 |
 | Bristol Myers Squibb | [Summer Intern, Computational Genomics &amp; Bioinformatics](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing---MA---US/Summer-Intern--Computational-Genomics---Bioinformatics_R1609292)<br><sub>“Candidates must have work authorization that does not require sponsorship now or in the future.”</sub> | Cambridge Crossing - MA - | 🛂❌ no sponsor | Dec 7 |
+| CACI International | [Software Engineering Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/External/job/Sarasota-FL-US/Software-Engineering-Intern---Summer-2027_332618)<br><sub>“Must be legally authorized to work in the United States without the need for employer sponsorship, now or at any time in the future”</sub> | Sarasota, FL | 🛂❌ no sponsor<br>🔒 ts/sci | Dec 7 |
 | Trace3 | [Software Engineer Intern](https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690)<br><sub>“Eligible to obtain security clearance”</sub> | Colorado Springs, CO | 🔒 clearance<br>🎓 3.0+ GPA | Dec 7 |
 | Crane Company | [Software Engineering Intern](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036)<br><sub>“Where the position requires such access only US Persons will be considered.”</sub> | Lynnwood, WA | 🗽 citizens<br>🎓 3.1+ GPA | Dec 4 |
 | Toyota Research Institute | [Robotics Intern, Research Transfer and Operations](https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3) | Los Altos, CA |  | Dec 4 |
@@ -161,9 +164,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Rivian and Volkswagen Group Technologies | [Software Engineering Intern - Vehicle Controls \(May/June - December 2027\)](https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4) | Irvine, CA |  | Dec 3 |
 | Solidigm | [AI Software Engineer Intern](https://jobs.smartrecruiters.com/Solidigm/744000165085689-ai-software-engineer-intern) | Longmont, CO |  | Dec 3 |
 | Thales | [Internship / Graduation assignment: Software &amp; Real-Time 3D Visualization](https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Internship---Graduation-assignment--Software---Real-Time-3D-Visualization_R0350520) | Hengelo |  | Dec 3 |
-| Toyota Research Institute | [Robotics Intern, Tactile Sensing](https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149) | Cambridge, MA |  | Dec 3 |
-| M&amp;T Bank | [Technology Intern - Summer 2027](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627) | Buffalo, NY | 🎓 3.0+ GPA | Dec 2 |
-| Minitab | [DevOps Software Engineering Intern](https://job-boards.greenhouse.io/minitab/jobs/8222281003) | State College, PA |  | Dec 2 |
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="1" data-total="7">
 

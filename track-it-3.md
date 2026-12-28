@@ -1,6 +1,6 @@
 # IT and networking
 
-[⬅ Back to the main page](./) · 262 open · page 3 of 3 · updated 2026-12-27
+[⬅ Back to the main page](./) · 278 open · page 3 of 3 · updated 2026-12-27
 
 <div class="pager-bar" markdown="1" data-stem="track-it" data-page="3" data-total="3">
 
@@ -40,11 +40,25 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (260)
+## Internships (276)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| National Information Solutions Cooperative \(NISC\) | [Intern - Technical \(IT\) Services](https://job-boards.greenhouse.io/nisc/jobs/8191366) | Any NISC Location | ⏳ 60+ days | Sep 10 |
+| Vertiv | [IT Oracle CPQ Intern \(Summer 2027\)](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279229) | Westerville, OH | ⏳ 60+ days | Sep 10 |
+| Auto-Owners Insurance | [IT Document Automation Developer Internship - Summer 2027](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/IT-Document-Automation-Developer-Internship---Summer-2027_R_14471)<br><sub>“\*Please note that the ability to work in the U.S. without current or future sponsorship is a requirement.”</sub> | Lansing, MI | 🛂❌ no sponsor<br>⏳ 60+ days | Sep 9 |
+| Pilot Company | [Program Intern, Network Operations](https://jobs.smartrecruiters.com/PilotCompany/744000148572860-program-intern-network-operations) | Knoxville, TN | ⚠ unverified<br>⏳ 60+ days | Sep 9 |
+| Saronic Technologies | [Information Technology Intern \(Summer 2027\)](https://jobs.ashbyhq.com/saronic/0fa1ca8f-0dca-43cc-a5fa-59c40840986f)<br><sub>“If this role is based in the United States, it requires access to export-controlled information or items that require “U.S. Person” status.”</sub> | Austin, TX | 🗽 citizens<br>⏳ 60+ days | Sep 9 |
+| AtkinsRéalis | [Water Infrastructure Engineering Intern - Summer 2027](https://slihrms.wd3.myworkdayjobs.com/Careers/job/USGAAtlanta2018-Powers-Ferry-Rd/Water-Infrastructure-Engineering-Intern---Summer-2027_R-163480-1) | US.GA.Atlanta.2018 Powers Ferry Rd | ⏳ 60+ days | Sep 8 |
+| SWBC | [DevOps Intern](https://swbc.wd1.myworkdayjobs.com/CollegeInternships/job/San-Antonio-TX/DevOps-Intern_R0015484-1) | San Antonio, TX | ⏳ 60+ days | Sep 8 |
+| Swivel | [DevOps Intern](https://swbc.wd1.myworkdayjobs.com/Swivel/job/San-Antonio-TX/DevOps-Intern_R0015484) | San Antonio, TX | ⏳ 60+ days | Sep 8 |
+| Verkada | [Technical Support Engineering Intern - Spring 2027](https://job-boards.greenhouse.io/verkada/jobs/5056164007)<br><sub>“We do sponsor and take over sponsorship of employment visas for this role.”</sub> | San Mateo, CA | 🛂✅ sponsors<br>🌱 spring<br>⏳ 60+ days | Sep 8 |
+| Verkada | [Technical Support Engineering Intern - Summer 2027](https://job-boards.greenhouse.io/verkada/jobs/5233011007)<br><sub>“We do sponsor and take over sponsorship of employment visas for this role.”</sub> | San Mateo, CA | 🛂✅ sponsors<br>⚠ unverified<br>⏳ 60+ days | Sep 8 |
+| Hewlett Packard Enterprise | [HPC AI Systems Administrator Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bloomington-Minnesota-United-States-of-America/HPC-AI-Systems-Administrator-Intern_1213396) | Bloomington, MN | ⏳ 60+ days | Sep 6 |
+| POET | [IT Service Specialist Intern - Summer 2027](https://poet.wd1.myworkdayjobs.com/POET/job/Wichita-KS/IT-Service-Specialist-Intern---Summer-2027_R101707) | Wichita, KS | ⏳ 60+ days | Sep 4 |
+| BorgWarner | [IT Technician Intern](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Arden---North-Carolina---USA/IT-Technician-Intern_R2026-2600) | Arden - North Carolina - | ⏳ 60+ days | Sep 3 |
 | Blue Cross Blue Shield of Michigan | [2027 Summer Intern-Information Technology](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14706) | Detroit, MI | 🎓 3.0+ GPA<br>⏳ 60+ days | Sep 2 |
+| Genuine Parts Company | [Cloud SRE Intern](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Cloud-SRE-Intern_R26_0000029134) | Birmingham, AL | ⏳ 60+ days | Sep 1 |
 | IAT Insurance Group | [Network Operations Internship](https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Cheshire-CT/Network-Operations-Internship_JR100371)<br><sub>“To qualify, applicants must be authorized to work in the United States and must not require VISA sponsorship, now or in the future, for empl…”</sub> | Cheshire CT | 🛂❌ no sponsor<br>⏳ 60+ days | Sep 1 |
 | IAT Insurance Group | [System Administrator Internship](https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Newark-NJ/System-Administrator-Internship_JR100415)<br><sub>“To qualify, applicants must be authorized to work in the United States and must not require VISA sponsorship, now or in the future, for empl…”</sub> | Newark NJ | 🛂❌ no sponsor<br>⏳ 60+ days | Sep 1 |
 | IAT Insurance Group | [Tier 2 IT Support Internship](https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Naperville-IL/Tier-2-IT-Support-Internship_JR100400)<br><sub>“Must be authorized to work in the United States without visa sponsorship by employer, now or in the future.”</sub> | Naperville IL | 🛂❌ no sponsor<br>⏳ 60+ days | Sep 1 |
@@ -53,6 +67,8 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Tarrant Regional Water District | [Summer 2027 Infrastructure Engineering Intern \(T036\)](https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Infrastructure-Engineering-Intern--T036-_JR100218) | Fort Worth, TX | ⏳ 60+ days | Sep 1 |
 | Vanguard | [College to Corporate IT Internship - Application Development \(TX\)](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/DallasFt-Worth-TX/College-to-Corporate-IT-Internship---Application-Development---TX-_181846)<br><sub>“Vanguard does not offer visa sponsorship for this role”</sub> | Dallas/Ft. Worth, TX | 🛂❌ no sponsor<br>🎓 3.2+ GPA<br>⏳ 60+ days | Sep 1 |
 | Elanco | [Junior IT Engineer – Information Technology Intern \(Summer 2027\)](https://elanco.wd5.myworkdayjobs.com/External_Career/job/Indianapolis-IN/Junior-IT-Engineer---Information-Technology-Intern--Summer-2027-_R0026986-1) | Indianapolis, IN | ⏳ 60+ days | Aug 31 |
+| Vertiv | [IT Quality Assurance Intern \(Summer 2027\)](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279193) | Westerville, OH | ⏳ 60+ days | Aug 31 |
+| Hewlett Packard Enterprise | [Cloud Engineer Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Cloud-Engineer-Intern_1213629) | Spring, TX | ⏳ 60+ days | Aug 28 |
 | Honeywell | [Future IT Leaders - Summer 2027 Intern \(US Person Required\)](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156751)<br><sub>“Candidates must be authorized to legally work in the United States without current or future sponsorship requirements.”</sub> |  | 🛂❌ no sponsor<br>🗽 citizens<br>⏳ 60+ days | Aug 27 |
 | Vanguard | [College to Corporate IT Internship - Technology Operations \(PA\)](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Technology-Operations--PA-_181788) | Malvern, PA | ⏳ 60+ days | Aug 27 |
 | DTCC | [Infrastructure Engineer Intern \[2027 Intern Program\]](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214473)<br><sub>“Authorization to work permanently in the United States without current or future sponsorship.”</sub> | Jersey City, NJ | 🛂❌ no sponsor<br>🎓 3.2+ GPA<br>⚠ unverified<br>⏳ 60+ days | Aug 25 |

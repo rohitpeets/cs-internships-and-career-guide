@@ -1,10 +1,10 @@
 # Data and ML
 
-[⬅ Back to the main page](./) · 584 open · page 1 of 5 · updated 2026-12-27
+[⬅ Back to the main page](./) · 629 open · page 1 of 6 · updated 2026-12-27
 
-<div class="pager-bar" markdown="1" data-stem="track-data" data-page="1" data-total="5">
+<div class="pager-bar" markdown="1" data-stem="track-data" data-page="1" data-total="6">
 
-**1** [2](track-data-2.md) [3](track-data-3.md) [4](track-data-4.md) [5](track-data-5.md) [Next ›](track-data-2.md)
+**1** [2](track-data-2.md) [3](track-data-3.md) [4](track-data-4.md) [5](track-data-5.md) [6](track-data-6.md) [Next ›](track-data-2.md)
 
 </div>
 
@@ -40,13 +40,14 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (571)
+## Internships (616)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
 | Bosch Group | [Digital Projects &amp; Analytics Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168893289-digital-projects-analytics-intern) | Beograd, RS |  | Dec 24 |
 | Intuitive | [AI Research Intern](https://jobs.smartrecruiters.com/Intuitive/744000168821019-ai-research-intern) | Sunnyvale, CA |  | Dec 24 |
 | Adobe | [2027 Intern - GTM AI Engineer Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) | San Jose |  | Dec 23 |
+| CACI International | [Configuration Control/Data Management Co-op - Spring &amp; Summer 2027](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005)<br><sub>“Must be legally authorized to work in the United States without the need for employer sponsorship, now or at any time in the future”</sub> | Danbury, CT | 🛂❌ no sponsor<br>🔄 co-op<br>🌱 spring | Dec 23 |
 | Midwest Heritage, A Hy-Vee Company | [Financial Data Analyst Internship Summer 2027](https://hyvee.wd1.myworkdayjobs.com/MidwestHeritageCareers/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755) | Midwest Heritage, Ep True Parkway, West Des M… | 🎓 3.0+ GPA | Dec 23 |
 | Motorola Solutions | [Data Scientist \(Summer 2027 Internship\)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914)<br><sub>“Employer work permit sponsorship is not available for this position.”</sub> | Schaumburg, IL | 🛂❌ no sponsor | Dec 23 |
 | SAP IT Business Systeme | [SAP iXp- Analytics Engineering iXp Intern](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168797789-sap-ixp-analytics-engineering-ixp-intern-) | Houston, TX |  | Dec 23 |
@@ -163,11 +164,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | ASML | [Internship – Production Data Analyst](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Production-Data-Analyst_J-00358884) | Wilton, CT |  | Dec 7 |
 | Bristol Myers Squibb | [Agentic AI &amp; Knowledge Graphs Intern](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/San-Diego---CA---US/Agentic-AI---Knowledge-Graphs-Intern_R1609333)<br><sub>“Candidates must have work authorization that does not require sponsorship now or in the future.”</sub> | San Diego - CA - | 🛂❌ no sponsor | Dec 7 |
 | Bristol Myers Squibb | [Spatial Omics Data Platform &amp; AI Agents Intern](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing---MA---US/Spatial-Omics-Data-Platform---AI-Agents-Intern_R1609335)<br><sub>“Candidates must have work authorization that does not require sponsorship now or in the future.”</sub> | Cambridge Crossing - MA - | 🛂❌ no sponsor | Dec 7 |
-| Bristol Myers Squibb | [Summer Intern – AI for Single-Cell &amp; Spatial Genomics in Neurodegeneration](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Seattle-400-Dexter---WA---US/Summer-Intern---AI-for-Single-Cell---Spatial-Genomics-in-Neurodegeneration_R1609308)<br><sub>“Candidates must have work authorization that does not require sponsorship now or in the future.”</sub> | Seattle 400 Dexter - WA - | 🛂❌ no sponsor | Dec 7 |
 
-<div class="pager-bar" markdown="1" data-stem="track-data" data-page="1" data-total="5">
+<div class="pager-bar" markdown="1" data-stem="track-data" data-page="1" data-total="6">
 
-**1** [2](track-data-2.md) [3](track-data-3.md) [4](track-data-4.md) [5](track-data-5.md) [Next ›](track-data-2.md)
+**1** [2](track-data-2.md) [3](track-data-3.md) [4](track-data-4.md) [5](track-data-5.md) [6](track-data-6.md) [Next ›](track-data-2.md)
 
 </div>
 

@@ -1,10 +1,10 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1844 open · page 2 of 16 · updated 2026-12-27
+[⬅ Back to the main page](./) · 1989 open · page 2 of 17 · updated 2026-12-27
 
-<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="2" data-total="16">
+<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="2" data-total="17">
 
-[‹ Prev](INTERNSHIPS.md) [1](INTERNSHIPS.md) **2** [3](INTERNSHIPS-3.md) [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [16](INTERNSHIPS-16.md) [Next ›](INTERNSHIPS-3.md)
+[‹ Prev](INTERNSHIPS.md) [1](INTERNSHIPS.md) **2** [3](INTERNSHIPS-3.md) [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [17](INTERNSHIPS-17.md) [Next ›](INTERNSHIPS-3.md)
 
 </div>
 
@@ -38,6 +38,8 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| ITW | [DevOps Summer Intern 2027](https://itw.wd5.myworkdayjobs.com/External/job/Remote-FL---Job-Posting-Location-Only/DevOps-Summer-Intern-2027_JR11780) | Remote FL - Job Posting Location Only | 🌐 remote | Dec 17 |
+| Mayo Clinic | [Intern - IT Supplier Management - Hybrid](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/398117) | Rochester, MN |  | Dec 17 |
 | Monolithic Power Systems, Inc | [iOS / iPadOS Engineering Intern](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190) | San Jose - CA |  | Dec 17 |
 | Motorola Solutions | [2027 Software Engineering Summer Internship](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/XMLNAME-2027-Software-Engineering-Summer-Internship_R68125)<br><sub>“Must be a US Citizen, permanent resident or be an MS student with work authorization \(F1 Visa on CPT accepted only for masters-level student…”</sub> | Plantation, FL | 🗽 citizens | Dec 17 |
 | Motorola Solutions | [Android Platform Software Engineering Intern - Summer 2027](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365)<br><sub>“Must be a US Citizen, permanent resident or be an MS student with work authorization \(F1 Visa on CPT accepted only for masters-level student…”</sub> | Plantation, FL | 🗽 citizens | Dec 17 |
@@ -129,6 +131,7 @@
 | Genentech | [2027 Summer Intern - AIBT CsCoE \(Agentic AI for Drug Discovery\)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT-CsCoE--Agentic-AI-for-Drug-Discovery-_202612-131832) | South San Francisco |  | Dec 14 |
 | Genentech | [2027 Summer Intern – AI Biology and Translation \(AIBT\)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology---AI-ML-for-Single-Cell-Cancer-Biology--AIBT-_202612-131211-1) | South San Francisco |  | Dec 14 |
 | Genentech | [2027 Summer Machine Learning Scientist Intern - AI for Drug Discovery \(AIDD\)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Machine-Learning-Scientist-Intern---AI-for-Drug-Discovery--AIDD-_202612-130852) | South San Francisco |  | Dec 14 |
+| Genuine Parts Company | [Technology Intern 2027](https://genpt.wd1.myworkdayjobs.com/Careers/job/Atlanta-GA-USA/Technology-Intern-2027_R26_0000037382) | Atlanta, GA | 🧪 OA<br>🎓 3.6+ GPA | Dec 14 |
 | HP | [Software Internship Roles - HP Solutions \(HPS\)](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States/Software-Internship-Roles---HP-Solutions--HPS-_3167906-1)<br><sub>“This opportunity is intended for conversion to a full-time role that will not offer work authorization sponsorship in the future \(full-time…”</sub> | Spring, TX | 🛂❌ no sponsor | Dec 14 |
 | KLA | [Software Engineering Intern – Tooling Analytics &amp; Automation](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517)<br><sub>“Authorized to work in the US \(no immigration sponsorship available\)”</sub> | Ann Arbor, MI | 🛂❌ no sponsor | Dec 14 |
 | Oshkosh Corporation | [Autonomy Engineering Intern](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Frederick-Maryland-United-States/Autonomy-Engineering-Intern_R49417)<br><sub>“Applicants for these positions may need to be "U.S. Persons," as defined in these regulations.”</sub> | Frederick, MD | 🗽 citizens | Dec 14 |
@@ -155,13 +158,10 @@
 | Skydio | [Wireless Hardware Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea) | San Mateo, CA |  | Dec 11 |
 | Thornton Tomasetti | [AI &amp; Computer Vision Intern](https://tt.wd503.myworkdayjobs.com/ThorntonTomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675) | New York, NY |  | Dec 11 |
 | Toyota Research Institute | [Human-Centered AI Research Intern, Human Computer Interaction](https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e) | Los Altos, CA |  | Dec 11 |
-| ABB | [Computer Engineering Intern - Summer 2027](https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Greenville-South-Carolina-United-States-of-America/Computer-Engineering-Intern---Summer-2027_JR00048883) | Greenville, SC |  | Dec 10 |
-| Analog Devices | [Design Verification Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-NC-Durham/Design-Verification-Engineer-Intern_R269966) | US, NC, Durham |  | Dec 10 |
-| AstraZeneca | [Biologics Engineering Intern: Benchmarking AI-Guided Bispecific Antibody Design and Characterization](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Biologics-Engineering-Intern--Benchmarking-AI-Guided-Bispecific-Antibody-Design-and-Characterization_R-266326) | US - Gaithersburg - MD |  | Dec 10 |
 
-<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="2" data-total="16">
+<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="2" data-total="17">
 
-[‹ Prev](INTERNSHIPS.md) [1](INTERNSHIPS.md) **2** [3](INTERNSHIPS-3.md) [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [16](INTERNSHIPS-16.md) [Next ›](INTERNSHIPS-3.md)
+[‹ Prev](INTERNSHIPS.md) [1](INTERNSHIPS.md) **2** [3](INTERNSHIPS-3.md) [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [17](INTERNSHIPS-17.md) [Next ›](INTERNSHIPS-3.md)
 
 </div>
 

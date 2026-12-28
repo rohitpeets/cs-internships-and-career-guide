@@ -1,6 +1,6 @@
 # IT and networking
 
-[⬅ Back to the main page](./) · 262 open · page 1 of 3 · updated 2026-12-27
+[⬅ Back to the main page](./) · 278 open · page 1 of 3 · updated 2026-12-27
 
 <div class="pager-bar" markdown="1" data-stem="track-it" data-page="1" data-total="3">
 
@@ -40,7 +40,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (260)
+## Internships (276)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
@@ -89,8 +89,11 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Red Hat | [Cloud Services Intern](https://redhat.wd5.myworkdayjobs.com/Jobs/job/Brasilia---MSO/Cloud-Services-Intern_R-059111)<br><sub>“Red Hat will not be providing visa sponsorship for this position.”</sub> | Brasilia - MSO | 🛂❌ no sponsor | Nov 30 |
 | TruStage | [Information Technology - Application Development Internship \(hybrid\)](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Madison-WI/Enterprise-Information---Technology-Internship--Hybrid-_R-012155) | Madison, WI |  | Nov 30 |
 | TruStage | [Information Technology - Technology Compliance Internship \(Hybrid - Madison WI\)](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Madison-WI/Information-Technology---Technology-Compliance-Internship--Hybrid---Madison-WI-_R-012375) | Madison, WI |  | Nov 30 |
+| Hitachi | [Information Technology Internship](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Holland-Michigan-United-States/Information-Technology-Internship_R0152887) | Holland, MI |  | Nov 24 |
 | QuEra Computing, Inc | [Control Systems &amp; Site Reliability Engineering Co-op](https://job-boards.greenhouse.io/queracomputinginc/jobs/5493521008) | Boston, MA | 🔄 co-op | Nov 24 |
 | UMB Bank | [IT Quantum Intern](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/IT-Quantum-Intern_R-9840)<br><sub>“Work Visa sponsorship is not available for this position.”</sub> | Kansas City MO | 🛂❌ no sponsor | Nov 24 |
+| WSP | [Geographic Information Systems Science Intern - Summer 2027](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99829) | Denver, CO |  | Nov 24 |
+| Jabil | [IT Programmer Analyst Intern](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/IT-Programmer-Analyst-Intern_J2472386) | Florence, KY |  | Nov 23 |
 | Legrand Slovenija | [IT/IS Intern](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1921) | Canonsburg, PA |  | Nov 23 |
 | Procter &amp; Gamble | [IT Internship - January 2027](https://pg.wd5.myworkdayjobs.com/1000/job/Santiago/IT-Internship---January-2027_R000163293) | Santiago | ⚠ unverified | Nov 23 |
 | TruStage | [Information Technology - Development and Infrastructure Internship \(hybrid\)](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Wisconsin---Remote/Enterprise-Information---Technology-Internship--Hybrid-_R-012155) | Wisconsin - Remote | 🌐 remote<br>⚠ unverified | Nov 23 |
@@ -120,9 +123,11 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Great American Insurance Group | [IT Summer Internship Program Event Coordinator Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/IT-Summer-Internship-Program-Event-Coordinator-Intern---Summer-2027_R9889) | Cincinnati, OH \(USA\) |  | Nov 10 |
 | Netsmart | [Cloud Engineer Future \(Summer 2027 Internship\)](https://ntst.wd1.myworkdayjobs.com/Careers/job/Overland-Park-KS/Cloud-Engineer-Future---Summer-2027-Internship-_R015668)<br><sub>“Netsmart does not provide work visa sponsorship for this position.”</sub> | Overland Park, KS | 🛂❌ no sponsor<br>⚠ unverified | Nov 10 |
 | First Bank &amp; Trust | [IT Services Intern](https://bankeasy.wd5.myworkdayjobs.com/bank-easy-job-openings/job/Brookings-SD-East/IT-Services-Intern_R-100853) | Brookings, SD \(East\) | ⚠ unverified | Nov 9 |
+| Jabil | [Finance &amp; IT Controls Intern](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Finance---IT-Controls-Intern_J2470789) | St. Petersburg/Tampa, FL | 🎓 3.0+ GPA | Nov 9 |
 | Procter &amp; Gamble | [\[P&amp;G Leadership Camp\] May/June 2027 Start Date Information Technology Internship](https://pg.wd5.myworkdayjobs.com/1000/job/Taguig-City/XMLNAME--P-G-Leadership-Camp--May-June-2027-Start-Date-Information-Technology-Internship_R000162184) | Taguig City |  | Nov 9 |
 | Regal Rexnord | [Information Technology Summer Intern](https://regalrexnord.wd1.myworkdayjobs.com/Careers/job/Grafton-Wisconsin-United-States/Information-Technology-Summer-Intern_R26_04545-1) | Grafton, WI | 🎓 3.0+ GPA | Nov 9 |
 | Scout Motors | [Intern, IT](https://job-boards.greenhouse.io/scoutmotors/jobs/5287122007) | Charlotte, NC | ⚠ unverified | Nov 9 |
+| Booz Allen | [Systems Administrator - Summer Intern](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Annapolis-Junction-MD/Systems-Administrator---Summer-Intern_R0252406)<br><sub>“Ability to obtain a TS/SCI clearance with a polygraph”</sub> | Annapolis Junction, MD | 🔒 ts/sci + poly | Nov 6 |
 | Etched | [Infrastructure Engineering &amp; Projects Intern](https://jobs.ashbyhq.com/Etched/1a92048c-60e0-445b-a84e-8f008f1cf47b) | San Jose |  | Nov 6 |
 | Federal Reserve System | [2027 Information Technology Internship](https://rb.wd5.myworkdayjobs.com/FRS/job/St-Louis-MO/XMLNAME-2027-Information-Technology-Internship_R-0000034047) | St. Louis, MO | ⚠ unverified | Nov 6 |
 | Trimble Inc | [IS Help Desk Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/IS-Help-Desk-Intern_R58179) | US - CO, Westminster | ⚠ unverified | Nov 6 |
@@ -159,11 +164,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Venerable | [IT Internship - Summer 2027](https://venerable.wd5.myworkdayjobs.com/venerablecareers/job/PA-West-Chester---Dunwoody-Dr/IT-Internship---Summer-2027_REQ778) | PA-West Chester - Dunwoody Dr | 🎓 3.5+ GPA | Oct 29 |
 | Vestmark Internship Program | [Cloud Engineer Co-op](https://job-boards.greenhouse.io/internrecruiting/jobs/8310712) | Wakefield, MA \(Hybrid\) | 🔄 co-op | Oct 29 |
 | Federal Home Loan Bank of Indianapolis | [Network Engineer Intern](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Network-Engineer-Intern_R630) | Indianapolis |  | Oct 28 |
-| Mosaic Life Care | [Administrative Intern - IT](https://ibcjqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2632) | Saint Joseph, MO | ⚠ unverified | Oct 28 |
-| Mosaic Life Care | [Maryville Administrative Intern - IT](https://ibcjqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2634) | Maryville, MO | ⚠ unverified | Oct 28 |
-| Prologis | [AI and Automation \(IT\) Intern](https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers/job/Denver-Colorado/AI-and-Automation--IT--Intern_R6883) | Denver, CO |  | Oct 28 |
-| Prologis | [IT Customer Experience Technologies Intern](https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers/job/Denver-Colorado/IT-Customer-Experience-Technologies-Intern_R6829) | Denver, CO |  | Oct 28 |
-| Regeneron | [2027 Summer Intern IT &amp; Systems \(IOPS\)](https://regeneron.wd1.myworkdayjobs.com/US_Only_University_Relations_Career/job/RENSSELAER/XMLNAME-2027-Summer-Intern-IT---Systems--IOPS-_R51822-1) | RENSSELAER |  | Oct 28 |
 
 <div class="pager-bar" markdown="1" data-stem="track-it" data-page="1" data-total="3">
 

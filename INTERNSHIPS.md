@@ -1,10 +1,10 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1844 open · page 1 of 16 · updated 2026-12-27
+[⬅ Back to the main page](./) · 1989 open · page 1 of 17 · updated 2026-12-27
 
-<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="1" data-total="16">
+<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="1" data-total="17">
 
-**1** [2](INTERNSHIPS-2.md) [3](INTERNSHIPS-3.md) [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [16](INTERNSHIPS-16.md) [Next ›](INTERNSHIPS-2.md)
+**1** [2](INTERNSHIPS-2.md) [3](INTERNSHIPS-3.md) [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [17](INTERNSHIPS-17.md) [Next ›](INTERNSHIPS-2.md)
 
 </div>
 
@@ -38,6 +38,7 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Walmart | [Summer 2027 Corporate Intern: APD Automation Engineer](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170)<br><sub>“IMMIGRATION SPONSORSHIP IS NOT AVAILABLE FOR THIS ROLE”</sub> | \(USA\) Together Building AR Bentonville Home O… | 🛂❌ no sponsor | Dec 27 |
 | Bosch Group | [Digital Projects &amp; Analytics Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168893289-digital-projects-analytics-intern) | Beograd, RS |  | Dec 24 |
 | Cummins | [Information Technology Co-op Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444399) | Columbus, IN | 🎓 2.5+ GPA<br>🔄 co-op | Dec 24 |
 | Cummins | [Information Technology Summer Internship Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444402) | Columbus, IN | 🎓 2.5+ GPA | Dec 24 |
@@ -50,6 +51,7 @@
 | Adobe | [2027 Intern - GTM AI Engineer Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) | San Jose |  | Dec 23 |
 | ASML | [Internship- Chandler CS DUV / EUV](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Chandler-AZ-USA/Internship--Chandler-CS-DUV---EUV_J-00357416) | Chandler, AZ |  | Dec 23 |
 | Booz Allen | [Hardware Test Engineer Intern](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869)<br><sub>“Ability to obtain a Secret clearance”</sub> | Rome, NY | 🔒 secret | Dec 23 |
+| CACI International | [Configuration Control/Data Management Co-op - Spring &amp; Summer 2027](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005)<br><sub>“Must be legally authorized to work in the United States without the need for employer sponsorship, now or at any time in the future”</sub> | Danbury, CT | 🛂❌ no sponsor<br>🔄 co-op<br>🌱 spring | Dec 23 |
 | Micron Technology | [Intern - AI Hardware and Memory Systems](https://micron.wd1.myworkdayjobs.com/External/job/Folsom-CA/Intern---AI-Hardware-and-Memory-Systems_JR111017) | Folsom, CA |  | Dec 23 |
 | Midwest Heritage, A Hy-Vee Company | [Financial Data Analyst Internship Summer 2027](https://hyvee.wd1.myworkdayjobs.com/MidwestHeritageCareers/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755) | Midwest Heritage, Ep True Parkway, West Des M… | 🎓 3.0+ GPA | Dec 23 |
 | Motorola Solutions | [Data Scientist \(Summer 2027 Internship\)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914)<br><sub>“Employer work permit sponsorship is not available for this position.”</sub> | Schaumburg, IL | 🛂❌ no sponsor | Dec 23 |
@@ -156,12 +158,10 @@
 | Genentech | [2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering \(Operational Intelligence\)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Co-Op---AI-Evaluation-and-Test-Engineering--Operational-Intelligence-_202612-132329) | South San Francisco | 🔄 co-op | Dec 17 |
 | Hitachi | [Robotics Intern](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119) | Novi, MI |  | Dec 17 |
 | Idaho National Laboratory | [Linux System &amp; Cloud Administrator Intern- Spring 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2450) | Idaho Falls, ID | 🎓 3.0+ GPA<br>🌱 spring | Dec 17 |
-| ITW | [DevOps Summer Intern 2027](https://itw.wd5.myworkdayjobs.com/External/job/Remote-FL---Job-Posting-Location-Only/DevOps-Summer-Intern-2027_JR11780) | Remote FL - Job Posting Location Only | 🌐 remote | Dec 17 |
-| Mayo Clinic | [Intern - IT Supplier Management - Hybrid](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/398117) | Rochester, MN |  | Dec 17 |
 
-<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="1" data-total="16">
+<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="1" data-total="17">
 
-**1** [2](INTERNSHIPS-2.md) [3](INTERNSHIPS-3.md) [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [16](INTERNSHIPS-16.md) [Next ›](INTERNSHIPS-2.md)
+**1** [2](INTERNSHIPS-2.md) [3](INTERNSHIPS-3.md) [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [17](INTERNSHIPS-17.md) [Next ›](INTERNSHIPS-2.md)
 
 </div>
 

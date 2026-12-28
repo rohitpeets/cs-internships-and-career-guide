@@ -1,10 +1,10 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1844 open · page 3 of 16 · updated 2026-12-27
+[⬅ Back to the main page](./) · 1989 open · page 3 of 17 · updated 2026-12-27
 
-<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="3" data-total="16">
+<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="3" data-total="17">
 
-[‹ Prev](INTERNSHIPS-2.md) [1](INTERNSHIPS.md) [2](INTERNSHIPS-2.md) **3** [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [16](INTERNSHIPS-16.md) [Next ›](INTERNSHIPS-4.md)
+[‹ Prev](INTERNSHIPS-2.md) [1](INTERNSHIPS.md) [2](INTERNSHIPS-2.md) **3** [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [17](INTERNSHIPS-17.md) [Next ›](INTERNSHIPS-4.md)
 
 </div>
 
@@ -38,6 +38,9 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| ABB | [Computer Engineering Intern - Summer 2027](https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Greenville-South-Carolina-United-States-of-America/Computer-Engineering-Intern---Summer-2027_JR00048883) | Greenville, SC |  | Dec 10 |
+| Analog Devices | [Design Verification Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-NC-Durham/Design-Verification-Engineer-Intern_R269966) | US, NC, Durham |  | Dec 10 |
+| AstraZeneca | [Biologics Engineering Intern: Benchmarking AI-Guided Bispecific Antibody Design and Characterization](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Biologics-Engineering-Intern--Benchmarking-AI-Guided-Bispecific-Antibody-Design-and-Characterization_R-266326) | US - Gaithersburg - MD |  | Dec 10 |
 | AstraZeneca | [Process Development AI &amp; Data Science Engineering Intern](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331) | US – Santa Monica Colorado Avenue – CA |  | Dec 10 |
 | Bristol Myers Squibb | [Summer Intern – Scientific Data Platforms \(Oncology Omics\)](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing/Summer-Intern---Scientific-Data-Platforms--Oncology-Omics-_R1609477)<br><sub>“Candidates must have work authorization that does not require sponsorship now or in the future.”</sub> | Cambridge Crossing | 🛂❌ no sponsor | Dec 10 |
 | Bristol Myers Squibb | [Summer Intern, Data Science – Pharmacometric Programming](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303)<br><sub>“Candidates must have work authorization that does not require sponsorship now or in the future.”</sub> | Cambridge Crossing - MA - | 🛂❌ no sponsor | Dec 10 |
@@ -104,6 +107,7 @@
 | Bristol Myers Squibb | [Summer Intern – AI for Single-Cell &amp; Spatial Genomics in Neurodegeneration](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Seattle-400-Dexter---WA---US/Summer-Intern---AI-for-Single-Cell---Spatial-Genomics-in-Neurodegeneration_R1609308)<br><sub>“Candidates must have work authorization that does not require sponsorship now or in the future.”</sub> | Seattle 400 Dexter - WA - | 🛂❌ no sponsor | Dec 7 |
 | Bristol Myers Squibb | [Summer Intern, Computational Genomics &amp; Bioinformatics](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing---MA---US/Summer-Intern--Computational-Genomics---Bioinformatics_R1609292)<br><sub>“Candidates must have work authorization that does not require sponsorship now or in the future.”</sub> | Cambridge Crossing - MA - | 🛂❌ no sponsor | Dec 7 |
 | CACI International | [Embedded Software Engineering Co-op - Spring 2027](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Embedded-Software-Engineering-Co-op---Spring-2027_331368)<br><sub>“Must be legally authorized to work in the United States without the need for employer sponsorship, now or at any time in the future”</sub> | Danbury, CT | 🛂❌ no sponsor<br>🔒 secret<br>🔄 co-op<br>🌱 spring | Dec 7 |
+| CACI International | [Software Engineering Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/External/job/Sarasota-FL-US/Software-Engineering-Intern---Summer-2027_332618)<br><sub>“Must be legally authorized to work in the United States without the need for employer sponsorship, now or at any time in the future”</sub> | Sarasota, FL | 🛂❌ no sponsor<br>🔒 ts/sci | Dec 7 |
 | Huron | [IT Contact Support Intern, Pensacola, Florida - Onsite Opportunity](https://huron.wd1.myworkdayjobs.com/huroncareers/job/Pensacola---125-W-Romana/IT-Contact-Support-Intern--Pensacola--Florida---Onsite-Opportunity_JR-0016746) | Pensacola - 125 W Romana |  | Dec 7 |
 | KLA | [AI/ML Engineering Intern – Model Evaluation, Scalability &amp; Agentic AI](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389) | Milpitas, CA |  | Dec 7 |
 | Leidos | [IT COOP/Disaster Recovery Specialist](https://leidos.wd5.myworkdayjobs.com/External/job/Odenton-MD/IT-COOP-Disaster-Recovery-Specialist_R-00197776)<br><sub>“•Must have an active DoD Secret security clearance.”</sub> | Odenton, MD | 🔒 secret<br>🔄 co-op | Dec 7 |
@@ -145,6 +149,7 @@
 | Westfield | [Data Science Intern \(Summer 2027\)](https://fa-exdv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12079) | Westfield Center, OH |  | Dec 3 |
 | AbbVie | [2027 Biologics Analytical R&amp;D Intern - Data Science \(AI/ML\) Applications](https://jobs.smartrecruiters.com/AbbVie/3743990017189496-2027-biologics-analytical-r-d-intern-data-science-ai-ml-applications) | North Chicago, IL |  | Dec 2 |
 | Bloomberg Industry Group | [Engineering Intern - AI Enablement](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---AI-Enablement_145846) | Arlington, VA - 1801 S Bell \(INDG\) |  | Dec 2 |
+| Booz Allen | [Enterprise Cybersecurity Execution Intern](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Enterprise-Cybersecurity-Education-and-Execution-Intern_R0249071)<br><sub>“Due to the nature of work performed within this facility, U.S. citizenship is required.”</sub> | McLean, VA | 🗽 citizens | Dec 2 |
 | Bosch Group | [AI Research Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164843655-ai-research-intern) | Pittsburgh, PA |  | Dec 2 |
 | Charter Manufacturing | [IT Support Technician Intern \(Year-Round\)](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Dura-Bar---Woodstock-IL/IT-Support-Technician-Intern--Year-Round-_R07769) | Charter Dura-Bar - Woodstock, IL | 🎓 2.8+ GPA | Dec 2 |
 | City Utilities of Springfield | [IT Database Admin Intern](https://cityutilities.wd5.myworkdayjobs.com/Careers/job/Springfield-MO/IT-Database-Admin-Intern_R26_480) | Springfield, MO |  | Dec 2 |
@@ -153,15 +158,10 @@
 | Minitab | [DevOps Software Engineering Intern](https://job-boards.greenhouse.io/minitab/jobs/8222281003) | State College, PA |  | Dec 2 |
 | Motorola Solutions | [Cyber Security - 2027 Summer Internship \(Chicago Hybrid\)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Cyber-Security---2027-Summer-Internship--Chicago-Hybrid-_R71344)<br><sub>“Employer work permit sponsorship is not available for this position.”</sub> | Chicago, IL | 🛂❌ no sponsor | Dec 2 |
 | Rivian and Volkswagen Group Technologies | [Data Engineering Intern - AI &amp; Analytics \(May/June - December 2027\)](https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c) | Palo Alto, CA |  | Dec 2 |
-| Rivian and Volkswagen Group Technologies | [Software Engineering Intern - Applications, Infotainment &amp; Mobile \(May/June - December 2027\)](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4) | Irvine, CA |  | Dec 2 |
-| RTX | [Engineering Intern Summer 2027 – Agile Software Development - Onsite](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359)<br><sub>“U.S. Citizen, U.S. Person, or Immigration Status Requirements: U.S. citizenship is required, as only U.S. citizens are authorized to access…”</sub> | US-CT-EAST HARTFORD-ETC \~ 400 Main St \~ BLDG… | 🗽 citizens<br>🎓 3.0+ GPA | Dec 2 |
-| Samsung Research America | [2027 Summer Intern, AI Wireless Research](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002) | Berkeley Heights, NJ |  | Dec 2 |
-| Tapestry | [Data Analyst Intern](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950) | Jacksonville, Florida, USA \(Jacksonville\) |  | Dec 2 |
-| Trimble Inc | [Telecom Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Telecom-Intern_R58202-1) | US - CO, Westminster |  | Dec 2 |
 
-<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="3" data-total="16">
+<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="3" data-total="17">
 
-[‹ Prev](INTERNSHIPS-2.md) [1](INTERNSHIPS.md) [2](INTERNSHIPS-2.md) **3** [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [16](INTERNSHIPS-16.md) [Next ›](INTERNSHIPS-4.md)
+[‹ Prev](INTERNSHIPS-2.md) [1](INTERNSHIPS.md) [2](INTERNSHIPS-2.md) **3** [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [17](INTERNSHIPS-17.md) [Next ›](INTERNSHIPS-4.md)
 
 </div>
 
