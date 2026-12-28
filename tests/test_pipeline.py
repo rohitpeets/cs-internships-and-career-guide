@@ -8,6 +8,7 @@ import pytest
 
 import adapters
 import build_readme
+from common import today_date
 import check_links
 import classify
 import fetch_ats
@@ -94,7 +95,7 @@ def test_404_raises_board_gone():
 
 
 def test_uncertain_rows_expire_after_a_week(tmp_path, monkeypatch):
-    old = (date.today() - timedelta(days=8)).isoformat()
+    old = (today_date() - timedelta(days=8)).isoformat()
     rows = [{"id": "a", "url": "u", "source": "workday", "status": "uncertain", "uncertain_since": old},
             {"id": "b", "url": "u", "source": "workday", "status": "open"}]
     p, rm = tmp_path / "p.json", tmp_path / "r.json"
@@ -168,7 +169,7 @@ def test_board_dedupes():
 
 def test_new_this_week_always_lists_jobs():
     # a busy week (over 150 new rows) used to show no table at all
-    today = date.today().isoformat()
+    today = today_date().isoformat()
     new = [{"company": f"Co{i}", "title": "SWE Intern", "location": "Austin, TX", "url": f"https://x.com/{i}",
             "first_seen": today, "posted": today, "section": "internship"} for i in range(200)]
     out = build_readme.new_section(new)
@@ -388,7 +389,7 @@ def test_missing_robots_txt_means_allowed(monkeypatch):
 
 def _row(title, **tags):
     return {"company": "Acme", "title": title, "url": "https://x.com/1", "section": "internship", "tags": tags,
-            "first_seen": date.today().isoformat(), "status": "open"}
+            "first_seen": today_date().isoformat(), "status": "open"}
 
 
 def test_tag_str_shows_new_tags():

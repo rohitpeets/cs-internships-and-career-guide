@@ -25,7 +25,7 @@ def main():
     rows = {r["id"]: r for r in load_json(POSTINGS, [])}
     live = set()
     for m in items:
-        if m.get("expires") and str(m["expires"])[:10] < today():  # past its date: skipped here, so the cleanup below removes the row
+        if m.get("expires") and str(m["expires"])[:10] < today_date().isoformat():  # past its date: skipped here, so the cleanup below removes the row
             continue
         rid = url_key(m["url"])
         live.add(rid)

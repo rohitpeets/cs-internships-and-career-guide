@@ -15,6 +15,10 @@ python -m pytest -q
 
 **Add a posting by hand.** Students report a missing posting or a broken link by opening a GitHub issue. Add it to `data/manual.yaml` (the format is at the top of `scripts/load_manual.py`) and push. The `notes` field is never shown on the board or tagged, but this repo is public, so anything in it is readable on GitHub: don't put private details there. A quick run publishes it within a few minutes. Hand-added links are checked daily and drop off once they've been closed on two checks.
 
+**Renew hand-added postings.** Each one has an `expires` date and leaves the board after it. About once a month, on the laptop, run `python scripts/recheck_manual.py`, then commit `data/manual.yaml`. Postings still live get 30 more days, dead ones are removed, and any it can't read are left as they are (`--dry-run` only reports).
+
+**Turn on the visitor counter.** Create a free site at goatcounter.com and put its code in `goatcounter:` in `_config.yml`. It sends only the page path, with no cookies, and skips visitors who have Do Not Track or Global Privacy Control on.
+
 **Add a company.** Find its job board link and add one line to `data/companies.yaml`:
 
 | Job system | How to recognise the link | `ats` | `board` |
@@ -29,6 +33,8 @@ python -m pytest -q
 To check a guess before adding it, put it in `GUESSES` in `scripts/probe_sources.py` and run `python scripts/probe_sources.py`.
 
 **Fix a board the run log calls GONE.** The company renamed or moved its board. Its jobs show ⚠ and leave after 7 days. Find the new link and update the line in `companies.yaml`.
+
+**The laptop was off for a week or more.** Its postings age out after 7 days, which can trip the "refusing to publish" check below. Run `scripts/local/nightly.ps1` first, then re-run the daily Action.
 
 **The daily run failed with "refusing to publish".** Open postings fell below half of the recent high. Check the log first: a broken source should be fixed, not published. If the drop is intended (for example a stricter filter), commit with `[reset-baseline]` in the message.
 

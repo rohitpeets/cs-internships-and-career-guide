@@ -15,6 +15,7 @@ Short, practical guides for CS and CE students at any U.S. school — written fo
 - [Career tracks](tracks.md): embedded, security, IT, data, and more.
 - [GitHub](github.md): set up your account and make repos easy to check.
 - [LinkedIn](linkedin.md): a profile recruiters and alumni can find.
+- [International students](international.md): CPT, OPT, and how to read sponsorship wording on an F-1 visa.
 - [Resources](resources.md): communities, programs, free courses, and tools.
 - [Job board](../INTERNSHIPS.md): current internships; new-grad roles and early programs are on the main page.
 
@@ -65,7 +66,7 @@ That's 4 hours of blocks plus an hour of slack. If you skip a block, skip it. Do
 ---
 
 <details>
-<summary><strong>What the market looks like</strong> (so you can plan honestly)</summary>
+<summary id="what-the-market-looks-like-so-you-can-plan-honestly"><strong>What the market looks like</strong> (so you can plan honestly)</summary>
 
 Entry-level hiring is harder than it was a few years ago. Three numbers worth knowing:
 

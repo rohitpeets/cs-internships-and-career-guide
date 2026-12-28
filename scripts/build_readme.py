@@ -23,10 +23,10 @@ SECTIONS = [("internship", "Internships", "INTERNSHIPS.md"),
             ("early", "Early Programs (freshmen & sophomores)", "EARLY.md")]
 # Empty, fixed-size spot the site's filter bar fills in, so adding it never shifts the long table (GitHub shows nothing).
 FILTER_SLOT = '<div class="job-filter" id="job-filter"></div>'
-LEGEND = """<details markdown="1" open>
+LEGEND = """<details markdown="1">
 <summary>What the tags and dates mean</summary>
 
-**Tags.** Each tag comes from a sentence in the posting, shown in grey under the job title. A blank tag means the posting doesn't say.
+**Tags.** Each tag comes from the posting itself, and the sentence behind a visa, citizenship or clearance tag is quoted under the job title. No tag means the posting doesn't say. On the website, tags are the filters above the list, a red dot means no sponsorship, and an amber dot means unverified.
 
 - 🛂✅ **sponsors**: the posting says it sponsors visas
 - 🛂❌ **no sponsor**: it says it doesn't sponsor visas
@@ -69,6 +69,7 @@ def safe_url(u: str) -> str | None:
     return quote(u, safe=":/?#@!$&'*+,;=%~.-_")  # ( ) < > | " ` and spaces get encoded
 
 
+LAPTOP_SOURCES = {"workday", "oracle"}  # fetched by the laptop job, not the cloud run
 MAX_PAGE_BYTES = 480_000  # GitHub renders markdown files up to 512 KiB; leave headroom
 MAX_ROWS_PER_PAGE = 120  # a list page shows at most this many postings, then continues on the next page
 EMDASH = "\u2014"  # shown in the Posted column when the company site gives no date
@@ -205,15 +206,23 @@ def table(rows, early=False) -> tuple[str, int]:
 
 
 def section_nav(stem, idx, total):
+    """A numbered pager. The links are markdown links to the .md files, so they work on GitHub, and the site's
+    build turns them into .html links. site.css styles the div and site.js adds the 'jump to page' box."""
     name_of = (lambda i: f"{stem}.md" if i == 1 else f"{stem}-{i}.md")
-    label = stem.replace("_", " ").replace("-", " ")
-    bits = []
-    if idx > 1:
-        bits.append(f"[⬅ {label} page {idx - 1}]({name_of(idx - 1)})")
-    bits.append(f"page {idx} of {total}")
+    near = {1, total, idx - 1, idx, idx + 1}
+    if idx <= 4:
+        near |= {2, 3, 4, 5}
+    if idx >= total - 3:
+        near |= {total - 4, total - 3, total - 2, total - 1}
+    out, last = ([f"[‹ Prev]({name_of(idx - 1)})"] if idx > 1 else []), 0
+    for n in sorted(n for n in near if 1 <= n <= total):
+        if n - last > 1:
+            out.append("…")
+        out.append(f"**{n}**" if n == idx else f"[{n}]({name_of(n)})")
+        last = n
     if idx < total:
-        bits.append(f"[{label} page {idx + 1} ➡]({name_of(idx + 1)})")
-    return " · ".join(bits)
+        out.append(f"[Next ›]({name_of(idx + 1)})")
+    return f'<div class="pager-bar" markdown="1" data-stem="{stem}" data-page="{idx}" data-total="{total}">\n\n' + " ".join(out) + "\n\n</div>"
 
 
 TRACK_GUIDE = {"software": "guides/tracks.md#software", "embedded": "guides/tracks.md#embedded-and-firmware",
@@ -234,7 +243,7 @@ def track_rows(rows, slug):
     return [r for r in rows if track(r["title"]) == slug]
 
 
-def write_track_pages(rows) -> int:
+def write_track_pages(rows, checked=None) -> int:
     """One page per track: internships and new-grad roles, newest first. Early programs are listed with the internships.
     A government/defense row also stays on its main track's page; the gov page is the second way in.
     Like the internships list, a long track is split into numbered pages (track-software.md, track-software-2.md, ...)
@@ -263,7 +272,7 @@ def write_track_pages(rows) -> int:
                     blocks.append(f"## {title} ({len(whole)})\n\n" + (body if group else "_Nothing open in this track right now._"))
             nav = f"{section_nav(stem, idx, total)}\n\n" if total > 1 else ""
             (ROOT / (f"{stem}.md" if idx == 1 else f"{stem}-{idx}.md")).write_text(
-                f"# {name}\n\n[⬅ Back to the main page](./) · {len(part)} open" + (f" · page {idx} of {total}" if total > 1 else "") + f" · updated {today()}\n\n"
+                f"# {name}\n\n[⬅ Back to the main page](./) · {len(part)} open" + (f" · page {idx} of {total}" if total > 1 else "") + f" · updated {checked or today()}\n\n"
                 + nav
                 + f"{TRACK_BLURB[slug]} New to this track? Read the [{name} section of the Career tracks guide]({TRACK_GUIDE[slug]}).\n\n{why}"
                 f"**Click a job title to open the company's application page.**\n\n{LEGEND}\n\n{FILTER_SLOT}\n\n" + "\n\n".join(blocks)
@@ -283,6 +292,16 @@ def new_section(new) -> str:
     return shown + f"\n\n_{len(new)} postings were posted this week. This list shows up to 3 per company; the rest are in the [internships](INTERNSHIPS.md) and [new grad](NEW_GRAD.md) lists._"
 
 
+def feed_dates(rows) -> tuple[str, str]:
+    """When the company feeds were last read: (cloud boards, laptop boards). Not the build date: a build with no
+    fetch behind it must not make old listings look fresh. Falls back to today only for an empty or hand-added board."""
+    def newest(want_local):
+        return max((r.get("last_seen") or "" for r in rows
+                    if r.get("source") not in (None, "manual") and (r["source"] in LAPTOP_SOURCES) == want_local), default="")
+    cloud, laptop = newest(False), newest(True)
+    return cloud or laptop or today(), laptop
+
+
 def unverified_count(rows):
     """Rows the last run couldn't re-check (shown with the totals, so a reader isn't handed a
     headline count that quietly includes postings which may already have closed)."""
@@ -299,6 +318,7 @@ def main():
         if r["section"] == "early" and not (r.get("tag_evidence") or {}).get("early"):
             r["section"] = "internship"
     counts = Counter(r["section"] for r in rows)
+    checked, laptop_checked = feed_dates(rows)
     week_ago = (today_date() - timedelta(days=7)).isoformat()
     # "new" means the company posted it this week; a row without a posting date counts from when the board first saw it,
     # but only after the board's first week (otherwise every launch-week row would be "new")
@@ -344,7 +364,7 @@ def main():
         tail = (f"\n{not_yet('new grads' if key == 'new_grad' else 'CS interns')}\n" if key != "early" and missing else "")
 
         def render(chunk, idx, total):
-            head = f"# {name}\n\n[⬅ Back to the main page](./) · {len(part)} open" + (f" · page {idx} of {total}" if total > 1 else "") + f" · updated {today()}\n\n"
+            head = f"# {name}\n\n[⬅ Back to the main page](./) · {len(part)} open" + (f" · page {idx} of {total}" if total > 1 else "") + f" · updated {checked}\n\n"
             nav = f"{section_nav(stem, idx, total)}\n\n" if total > 1 else ""
             body, _ = table(chunk, early=(key == "early"))
             watchlist = early_watchlist if key == "early" and idx == total else ""
@@ -360,11 +380,11 @@ def main():
             (ROOT / (f"{stem}.md" if idx == 1 else f"{stem}-{idx}.md")).write_text(t, encoding="utf-8")
 
 
-    write_track_pages(rows)
+    write_track_pages(rows, checked)
 
     # postings from this week get their own page, so the landing page stays short
     (ROOT / "NEW_THIS_WEEK.md").write_text(
-        f"# 🆕 New this week\n\n[⬅ Back to the main page](./) · {len(new)} posted in the last 7 days · updated {today()}\n\n"
+        f"# 🆕 New this week\n\n[⬅ Back to the main page](./) · {len(new)} posted in the last 7 days · updated {checked}\n\n"
         f"**Click a job title to open the company's application page.**\n\n{LEGEND}\n\n{FILTER_SLOT}\n\n{new_section(new)}\n\n{DISCLAIMER}\n", encoding="utf-8")
 
     track_counts = {slug: len(track_rows(rows, slug)) for slug, _ in TRACKS}
@@ -384,7 +404,7 @@ A free starter kit for computer science and computer engineering students in the
 
 Search, filter, and browse everything in one place — easier than scrolling these files. **Start there.**
 
-Last updated **{today()}**.
+Last updated **{checked}**.
 
 ## 💼 Find jobs
 
@@ -419,6 +439,7 @@ Every row links straight to the company's application page. Postings are tagged 
 | 🗓️ **[4-year timeline](guides/timeline.md)** | You want to know what to do each semester |
 | 🐙 **[GitHub](guides/github.md)** | You need to set up GitHub or make your repos look good |
 | 💼 **[LinkedIn](guides/linkedin.md)** | You need a LinkedIn profile or want to reach alumni |
+| 🌍 **[International students](guides/international.md)** | You're on an F-1 visa: CPT, OPT, and how to read sponsorship answers |
 | 🧰 **[Resources](guides/resources.md)** | You want free courses, communities, scholarships, and tools |
 
 ## ℹ️ About
@@ -440,7 +461,7 @@ This board is provided as is, without warranty of any kind. Listings and tags ar
     (ROOT / "README.md").write_text(readme, encoding="utf-8")
     # numbers for the GitHub Pages home page (index.html reads them as site.data.stats)
     (ROOT / "_data").mkdir(exist_ok=True)
-    (ROOT / "_data" / "stats.json").write_text(json.dumps({"updated": today(), "internships": counts.get("internship", 0),
+    (ROOT / "_data" / "stats.json").write_text(json.dumps({"updated": checked, "laptop_updated": laptop_checked, "internships": counts.get("internship", 0),
         "new_grad": counts.get("new_grad", 0), "early": counts.get("early", 0), "new_week": len(new), "total": len(rows),
         "boards": boards, "tracks": track_counts, "terms": term_counts,
         "unverified": stale}, indent=2) + "\n", encoding="utf-8")  # the site shows this next to the counts

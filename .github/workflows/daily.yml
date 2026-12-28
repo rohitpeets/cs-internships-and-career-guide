@@ -50,7 +50,7 @@ jobs:
       # Parsers are tested against saved fixtures before anything is fetched or changed,
       # so a broken parser fails the run instead of publishing.
       - name: Run tests
-        run: python -m pytest -q
+        run: python -m pytest -q -m "not browser"
 
       # Cloud feeds: Greenhouse, Lever, Ashby, SmartRecruiters, Amazon, Eightfold.
       # Workday and Oracle come from the laptop's nightly run (data/local.json).

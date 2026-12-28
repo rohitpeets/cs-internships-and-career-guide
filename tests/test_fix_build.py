@@ -3,12 +3,13 @@ import json
 from datetime import date
 
 import build_readme
+from common import today_date
 
 
 def _post(i, title="Software Engineer Intern", section="internship", url=None, company="Acme"):
     return {"id": str(i), "company": company, "title": f"{title} {i}", "section": section, "location": "Austin, TX",
             "url": url if url is not None else f"https://x.com/jobs/{i}", "tags": {}, "status": "open",
-            "first_seen": date.today().isoformat(), "posted": date.today().isoformat()}
+            "first_seen": today_date().isoformat(), "posted": today_date().isoformat()}
 
 
 def _build(tmp_path, monkeypatch, rows, must=None, pages=None):
@@ -43,7 +44,7 @@ def test_track_pages_are_paginated_like_internships(tmp_path, monkeypatch):
     assert max(sizes) <= build_readme.MAX_ROWS_PER_PAGE and sum(sizes) == n + 3
     assert all(p.stat().st_size < build_readme.MAX_PAGE_BYTES for p in pages)
     first = pages[0].read_text(encoding="utf-8")
-    assert "page 1 of 3" in first and "(track-software-2.md)" in first
+    assert "page 1 of 3" in first and "(track-software-2.md)" in first  # .md links work on GitHub, and the site build turns them into .html
     assert f"## Internships ({n})" in first
     assert "## New grad (3)" in pages[2].read_text(encoding="utf-8") and "## New grad" not in first
     assert f"{n + 3} open" in first  # the header counts the whole track, not one page

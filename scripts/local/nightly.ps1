@@ -24,7 +24,13 @@ if (-not (Test-Path $py)) {
 # Only run on main: this job pushes with a plain `git push`, so it would otherwise commit to whatever
 # branch is checked out, and the daily Action (which reads main) would never see the data.
 $branch = (git branch --show-current)
-if ($branch -ne "main") { "not on main (on '$branch'), skipping tonight" >> $log; exit 6 }
+# Left on an old branch with nothing unsaved: go back to main instead of silently skipping every night.
+if ($branch -ne "main" -and -not (git status --porcelain)) {
+    "on '$branch' with no unsaved changes, switching to main" >> $log
+    git checkout main *>> $log
+    $branch = (git branch --show-current)
+}
+if ($branch -ne "main") { "not on main (on '$branch') and there are unsaved changes, skipping tonight" >> $log; exit 6 }
 
 git pull --rebase --autostash *>> $log
 if ($LASTEXITCODE -ne 0) { "git pull failed" >> $log; exit 3 }

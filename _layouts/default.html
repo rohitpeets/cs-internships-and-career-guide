@@ -10,9 +10,14 @@
     <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
     {%- comment -%} Preload the fonts used above the fold, so they're ready before first paint and nothing shifts. {%- endcomment %}
     <link rel="preload" href="{{ '/assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="{{ '/assets/fonts/kalam-latin-700-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{{ '/assets/fonts/newsreader-latin-600-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+    {%- comment -%} Set the theme before the stylesheet applies, so there's no flash of the wrong one. {%- endcomment %}
+    <script>(function(){document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark')t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
     <link rel="stylesheet" href="{{ '/assets/css/site.css?v=' | append: site.github.build_revision | relative_url }}">
     <script src="{{ '/assets/js/site.js?v=' | append: site.github.build_revision | relative_url }}" defer></script>
+    {%- if site.goatcounter and site.goatcounter != "" %}
+    <meta name="visit-counter" content="{{ site.goatcounter | escape }}">
+    {%- endif %}
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -22,23 +27,31 @@
         <a class="brand" href="{{ '/' | relative_url }}">
           <span class="mark">Things I Wish I Knew</span><span class="pill">CS Edition</span>
         </a>
-        <nav class="nav" aria-label="Main">
-          <a href="{{ '/where.html' | relative_url }}"{% if u == '/where.html' %} aria-current="page"{% endif %}>30-day plan</a>
-          <a href="{{ '/INTERNSHIPS.html' | relative_url }}"{% if u contains 'INTERNSHIPS' %} aria-current="page"{% endif %}>Internships</a>
-          <a href="{{ '/NEW_GRAD.html' | relative_url }}"{% if u contains 'NEW_GRAD' %} aria-current="page"{% endif %}>New grad</a>
-          <a href="{{ '/guides/' | relative_url }}"{% if u contains '/guides/' and u != '/guides/resources.html' %} aria-current="page"{% endif %}>Guides</a>
-          <a href="{{ '/guides/resources.html' | relative_url }}"{% if u == '/guides/resources.html' %} aria-current="page"{% endif %}>Resources</a>
-          <a href="https://github.com/rohitpeets/cs-internships-and-career-guide">GitHub</a>
-        </nav>
+        <div class="header-actions">
+          <nav class="nav" aria-label="Main">
+            <a href="{{ '/where.html' | relative_url }}"{% if u == '/where.html' %} aria-current="page"{% endif %}>30-day plan</a>
+            <a href="{{ '/INTERNSHIPS.html' | relative_url }}"{% if u contains 'INTERNSHIPS' %} aria-current="page"{% endif %}>Internships</a>
+            <a href="{{ '/NEW_GRAD.html' | relative_url }}"{% if u contains 'NEW_GRAD' %} aria-current="page"{% endif %}>New grad</a>
+            <a href="{{ '/guides/' | relative_url }}"{% if u contains '/guides/' and u != '/guides/resources.html' %} aria-current="page"{% endif %}>Guides</a>
+            <a href="{{ '/guides/resources.html' | relative_url }}"{% if u == '/guides/resources.html' %} aria-current="page"{% endif %}>Resources</a>
+            <a href="https://github.com/rohitpeets/cs-internships-and-career-guide">GitHub</a>
+          </nav>
+          <button class="theme-toggle" type="button" aria-label="Switch theme"></button>
+        </div>
       </div>
     </header>
 
+    {% assign is_board = false %}
+    {% if u contains 'INTERNSHIPS' or u contains 'NEW_GRAD' or u contains 'EARLY' or u contains 'NEW_THIS_WEEK' or u contains '/track-' %}{% assign is_board = true %}{% endif %}
+    {% if page.home or is_board %}
+    <p id="stale-notice" class="stale-notice" role="status" data-updated="{{ site.data.stats.updated }}" data-laptop="{{ site.data.stats.laptop_updated }}" hidden></p>
+    {% endif %}
     {% if page.home %}
       {{ content }}
     {% else %}
       {% assign is_table = false %}
-      {% if u contains 'INTERNSHIPS' or u contains 'NEW_GRAD' or u contains 'EARLY' or u contains 'NEW_THIS_WEEK' or u contains '/track-' or u == '/guides/' %}{% assign is_table = true %}{% endif %}
-      <main id="main" class="page prose{% if is_table %} wide{% endif %}">
+      {% if is_board or u == '/guides/' %}{% assign is_table = true %}{% endif %}
+      <main id="main" class="page prose{% if is_table %} wide{% endif %}{% if is_board %} board{% endif %}">
         {{ content }}
       </main>
     {% endif %}
@@ -46,6 +59,9 @@
     <footer class="site-footer">
       <div class="inner">
         <span>Free, non-commercial and open source. Listings come from employers' public postings and can be wrong or out of date; tags are not legal advice. Not affiliated with any employer or university.</span>
+        {%- if site.goatcounter and site.goatcounter != "" %}
+        <span>Page views are counted anonymously with GoatCounter: no cookies, and your searches are never sent.</span>
+        {%- endif %}
         <span>Found a mistake or a missing posting? <a href="https://github.com/rohitpeets/cs-internships-and-career-guide/issues">Open an issue on GitHub</a>.</span>
       </div>
     </footer>

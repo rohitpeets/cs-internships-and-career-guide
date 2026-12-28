@@ -1,6 +1,6 @@
 # Early Programs (freshmen & sophomores)
 
-[⬅ Back to the main page](./) · 5 open · updated 2026-11-30
+[⬅ Back to the main page](./) · 7 open · updated 2026-11-30
 
 Postings that say freshmen or sophomores can apply, or programs built for them. The grey line under each title is the sentence from the posting, so you can check it.
 
@@ -10,10 +10,10 @@ Only a few programs are open at a time. Freshmen and sophomores should also chec
 
 **Click a job title to open the company's application page.**
 
-<details markdown="1" open>
+<details markdown="1">
 <summary>What the tags and dates mean</summary>
 
-**Tags.** Each tag comes from a sentence in the posting, shown in grey under the job title. A blank tag means the posting doesn't say.
+**Tags.** Each tag comes from the posting itself, and the sentence behind a visa, citizenship or clearance tag is quoted under the job title. No tag means the posting doesn't say. On the website, tags are the filters above the list, a red dot means no sponsorship, and an amber dot means unverified.
 
 - 🛂✅ **sponsors**: the posting says it sponsors visas
 - 🛂❌ **no sponsor**: it says it doesn't sponsor visas
@@ -38,8 +38,10 @@ Only a few programs are open at a time. Freshmen and sophomores should also chec
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| CrowdStrike | [IT Launch Intern \(Summer 2027\)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31035)<br><sub>“The CrowdStrike Launch Internship Program is an exclusive early-career opportunity designed for exceptional freshmen and sophomore level stu…”</sub> | USA - Sunnyvale, CA |  | Dec 10 |
+| TruStage | [Information Technology - Application Development Internship \(hybrid\)](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Madison-WI/Enterprise-Information---Technology-Internship--Hybrid-_R-012155)<br><sub>“Most appropriate for freshmen and sophomores.”</sub> | Madison, WI |  | Nov 30 |
 | Microsoft | [Explore Microsoft Internship](https://careers.microsoft.com/students/us/en/ur-lp-united-states)<br><sub>“Created for first- and second-year college students, Explore Microsoft is a 12-week summer internship that lets you try out different softwa…”</sub> |  |  | — |
-| TruStage | [Information Technology - Development and Infrastructure Internship \(hybrid\)](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Wisconsin---Remote/Enterprise-Information---Technology-Internship--Hybrid-_R-012155)<br><sub>“Most appropriate for freshmen and sophomores.”</sub> | Wisconsin - Remote | 🌐 remote | Nov 23 |
+| TruStage | [Information Technology - Development and Infrastructure Internship \(hybrid\)](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Wisconsin---Remote/Enterprise-Information---Technology-Internship--Hybrid-_R-012155)<br><sub>“Most appropriate for freshmen and sophomores.”</sub> | Wisconsin - Remote | 🌐 remote<br>⚠ unverified | Nov 23 |
 | CrowdStrike | [AI Research Launch Intern](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/AI-Research-Launch-Intern_R30599)<br><sub>“The CrowdStrike Launch Internship Program is an exclusive early-career opportunity designed for exceptional freshmen and sophomore level stu…”</sub> | USA - Sunnyvale, CA | ⚠ unverified | Nov 17 |
 | AstraZeneca | [Commercial IT Intern, Undergraduate](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Wilmington---DE/Commercial-IT-Intern--Undergraduate_R-264455)<br><sub>“We are looking for Sophomore and Junior students majoring in Computer Science, Business Administration, IT, MIS, or a related field for a 12…”</sub> | US - Wilmington - DE | ⚠ unverified | Nov 16 |
 | AstraZeneca | [Finance AI &amp; Data Analytics Intern, Undergraduate - LIFT Program](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Wilmington---DE/Finance-AI---Data-Analytics-Intern--Undergraduate---LIFT-Program_R-264458)<br><sub>“We are seeking sophomore and junior undergraduate students interested in Finance, Artificial Intelligence, Data Analytics, and Digital Trans…”</sub> | US - Wilmington - DE | 🚫 no CPT/OPT<br>🎓 3.0+ GPA<br>⚠ unverified | Nov 16 |

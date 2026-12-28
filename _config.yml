@@ -3,6 +3,9 @@ description: "Free, daily-updated CS internships, new-grad jobs and early progra
 url: "https://rohitpeets.github.io"
 baseurl: "/cs-internships-and-career-guide"
 lang: en-US
+# Visitor counter. Create a free site at https://www.goatcounter.com, then put its code here
+# (the "mysite" in mysite.goatcounter.com). Empty means nothing is counted or sent.
+goatcounter: ""
 logo: /assets/icon-512.png
 twitter:
   card: summary_large_image
@@ -22,6 +25,7 @@ exclude:
   - scripts/
   - tests/
   - requirements.txt
+  - pytest.ini
   - .github/
   - docs/
   - "*.ps1"
@@ -72,6 +76,10 @@ defaults:
     values:
       title: "CS Career Tracks: Software, Embedded, Hardware, Security, IT, Data, Government"
       description: "Not sure software is your path? Classes, starter projects, certifications, contests and job titles for seven CS and CE tracks."
+  - scope: { path: "guides/international.md" }
+    values:
+      title: "CS Internships on an F-1 Visa: CPT, OPT and Sponsorship Questions"
+      description: "How F-1 students can work in the U.S., what to ask your DSO, how to read sponsorship wording in job postings, and what changed in 2026."
   - scope: { path: "guides/resources.md" }
     values:
       title: "Free Resources for CS Students"

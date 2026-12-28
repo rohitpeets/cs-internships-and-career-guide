@@ -25,7 +25,7 @@ seo:
   <section class="block" id="jobs" aria-labelledby="jobs-title">
     <h2 id="jobs-title"><span class="mark-h">The lists</span></h2>
     <p class="sub">Each list shows where a job is, when it was posted, and any rules the posting states (citizenship, clearance, sponsorship), quoted from the posting itself.</p>
-    {% if s.unverified and s.unverified > 0 %}<p class="sub">A row marked <strong>⚠</strong> is one the board couldn't re-check on its last run, so it may already have closed: {{ s.unverified }} of {{ s.total }} right now. Everything else was confirmed on the company's own feed today.</p>{% endif %}
+    {% if s.unverified and s.unverified > 0 %}<p class="sub">A row marked <strong>⚠</strong> is one the board couldn't re-check on its last run, so it may already have closed: {{ s.unverified }} of {{ s.total }} right now. Everything else was on the company's own feed or careers page at its last check.</p>{% endif %}
     <div class="grid jobs">
       <a class="card featured" href="{{ '/INTERNSHIPS.html' | relative_url }}">
         <h3>Internships</h3>
@@ -78,6 +78,7 @@ seo:
       <li><a href="{{ '/guides/tracks.html' | relative_url }}"><span class="t">Career tracks</span><span class="dots" aria-hidden="true"></span><span class="why">software isn't your only option</span></a></li>
       <li><a href="{{ '/guides/github.html' | relative_url }}"><span class="t">GitHub</span><span class="dots" aria-hidden="true"></span><span class="why">Git basics and a clean profile</span></a></li>
       <li><a href="{{ '/guides/linkedin.html' | relative_url }}"><span class="t">LinkedIn</span><span class="dots" aria-hidden="true"></span><span class="why">a simple profile and alumni</span></a></li>
+      <li><a href="{{ '/guides/international.html' | relative_url }}"><span class="t">International students</span><span class="dots" aria-hidden="true"></span><span class="why">CPT, OPT and sponsorship</span></a></li>
       <li><a href="{{ '/guides/resources.html' | relative_url }}"><span class="t">Resources</span><span class="dots" aria-hidden="true"></span><span class="why">free courses, clubs, scholarships</span></a></li>
     </ul>
   </section>
@@ -86,6 +87,6 @@ seo:
     <h2 id="about-title"><span class="mark-h">About this board</span></h2>
     <p class="sub">The board won't catch everything, so also check Handshake, LinkedIn and <a href="https://github.com/SimplifyJobs">Simplify's internship lists</a>. How the board works and how accurate it is: <a href="https://github.com/rohitpeets/cs-internships-and-career-guide/blob/main/docs/WRITEUP.md">the write-up</a>.</p>
     <p class="disclaimer"><strong>Disclaimer.</strong> This board is provided as is, without warranty of any kind. Listings and tags are generated automatically from employers' public job postings and can be wrong, incomplete or out of date. Always read the full posting on the employer's site. Sponsorship, CPT/OPT and citizenship tags are general information, not legal or immigration advice. This project is free, non-commercial, and not affiliated with or endorsed by any employer listed or any university.</p>
-    <p class="disclaimer"><strong>License.</strong> Code: <a href="https://github.com/rohitpeets/cs-internships-and-career-guide/blob/main/LICENSE">MIT</a>. Guides: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Job listings belong to the employers who posted them. Fonts: Kalam and Atkinson Hyperlegible, SIL Open Font License.</p>
+    <p class="disclaimer"><strong>License.</strong> Code: <a href="https://github.com/rohitpeets/cs-internships-and-career-guide/blob/main/LICENSE">MIT</a>. Guides: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Job listings belong to the employers who posted them. Fonts: Newsreader and Atkinson Hyperlegible, SIL Open Font License.</p>
   </section>
 </main>
