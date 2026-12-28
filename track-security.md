@@ -1,6 +1,6 @@
 # Security
 
-[⬅ Back to the main page](./) · 168 open · page 1 of 2 · updated 2026-12-27
+[⬅ Back to the main page](./) · 157 open · page 1 of 2 · updated 2026-12-28
 
 <div class="pager-bar" markdown="1" data-stem="track-security" data-page="1" data-total="2">
 
@@ -40,7 +40,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (159)
+## Internships (150)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
@@ -100,7 +100,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | ServiceNow | [AI Security Engineer Intern](https://jobs.smartrecruiters.com/ServiceNow/744000161548289-ai-security-engineer-intern) | San Diego, CA | ⚠ unverified | Nov 13 |
 | ServiceNow | [Information Security Analyst Intern](https://jobs.smartrecruiters.com/ServiceNow/744000161550869-information-security-analyst-intern) | San Diego, CA | ⚠ unverified | Nov 13 |
 | ServiceNow | [Security Engineer Intern](https://jobs.smartrecruiters.com/ServiceNow/744000161592679-security-engineer-intern) | Kirkland, WA | ⚠ unverified | Nov 13 |
-| Muon Space | [Security Engineering Intern \(Summer 2027\)](https://job-boards.greenhouse.io/muonspace/jobs/5294028007)<br><sub>“To conform to U.S. Government export regulations applicable to that information, applicant must either be \(A\) a U.S. person, defined as a \(i…”</sub> | Mountain View, CA | 🗽 citizens<br>⚠ unverified | Nov 12 |
 | ServiceNow | [Assoc AI Engineering \(Cloud Security Automation\) Intern](https://jobs.smartrecruiters.com/ServiceNow/744000161209600-assoc-ai-engineering-cloud-security-automation-intern) | Santa Clara, CA | ⚠ unverified | Nov 12 |
 | ServiceNow | [Assoc Information Security Engineer Intern](https://jobs.smartrecruiters.com/ServiceNow/744000161204235-assoc-information-security-engineer-intern) | San Diego, CA | ⚠ unverified | Nov 12 |
 | ServiceNow | [Assoc Security Engineering &amp; Automation Intern](https://jobs.smartrecruiters.com/ServiceNow/744000161209810-assoc-security-engineering-automation-intern-) | Santa Clara, CA | ⚠ unverified | Nov 12 |
@@ -108,7 +107,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Lightmatter | [IT and Security Intern – Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473539008?gh_jid=5473539008) | Boston, MA |  | Nov 11 |
 | REGENT | [Cybersecurity &amp; IT Operations Intern \(Summer\)](https://jobs.ashbyhq.com/REGENT/dfdbb28f-f289-45b9-a2e5-158d81b93524) | North Kingstown, RI |  | Nov 11 |
 | Minitab | [Cybersecurity Intern \(Summer 2027\)](https://job-boards.greenhouse.io/minitab/jobs/8200356003) | State College, PA |  | Nov 10 |
-| NBCUniversal | [Media Tech: Cybersecurity, Governance &amp; Security Engineering Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000160654878-media-tech-cybersecurity-governance-security-engineering-internships-summer-2027)<br><sub>“For further clarification, candidates currently on any student or exchange visa \(e.g. F-1 CPT, F-1 OPT, J-1, M-1\) are not eligible to apply…”</sub> | New York, NY | 🛂❌ no sponsor<br>🚫 no CPT/OPT<br>🎓 3.0+ GPA<br>⚠ unverified | Nov 9 |
 | PayPal | [Cybersecurity Intern - Summer 2027](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/San-Jose-California-United-States-of-America/Cybersecurity-Intern---Summer-2027_R0138587)<br><sub>“Must be legally authorized to work in the U.S. without sponsorship.”</sub> | San Jose, CA | 🛂❌ no sponsor<br>⚠ unverified | Nov 5 |
 | LLNL | [Critical Infrastructure Analysis Undergraduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990016610426-critical-infrastructure-analysis-undergraduate-intern-cyber-and-critical-infrastructure-summer-institute-summer-2027)<br><sub>“However, this position involves U.S. Export Control; this work must be performed by a U.S. person \(U.S. citizen, U.S. lawful permanent resid…”</sub> | Livermore, CA | 🗽 citizens<br>🔒 clearance<br>🎓 3.0+ GPA | Nov 4 |
 | LLNL | [Power Systems Undergraduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990016610446-power-systems-undergraduate-intern-cyber-and-critical-infrastructure-summer-institute-summer-2027)<br><sub>“However, this position involves U.S. Export Control; this work must be performed by a U.S. person \(U.S. citizen, U.S. lawful permanent resid…”</sub> | Livermore, CA | 🗽 citizens<br>🔒 clearance<br>🎓 3.0+ GPA | Nov 4 |
@@ -129,13 +127,11 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Tevora | [Cybersecurity Internship Summer 2027 - Threat](https://jobs.lever.co/tevora/5acd8859-ba7f-4996-9503-13a231376758) | Irvine, CA |  | Oct 31 |
 | Tevora | [Cybersecurity Internship Summer2027 - Federal](https://jobs.lever.co/tevora/2ad5ba33-3c2a-4e51-a5ab-e5632adb0e0d) | Fairfax, VA | 🏛 gov | Oct 31 |
 | Carnegie Mellon University | [Cyber Range Development Intern](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Cyber-Range-Development-Intern_2025291)<br><sub>“You will be subject to a background check and must be eligible to work in the United States without Visa sponsorship.”</sub> | Pittsburgh, PA | 🛂❌ no sponsor | Oct 30 |
-| GCM Grosvenor | [2027 Cybersecurity Summer Intern](https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8035929003)<br><sub>“Applicants requiring future sponsorship for continued work authorization \(for example, following F-1 OPT/CPT, or J-1 status\) are not eligibl…”</sub> | Chicago, IL | 🛂❌ no sponsor<br>🚫 no CPT/OPT<br>🎓 3.5+ GPA<br>⚠ unverified | Oct 30 |
 | Salesforce | [Summer 2027 Intern - Software Engineer \(Security/Government\)](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1)<br><sub>“\*\*This candidate must be a U.S. citizen \(U.S. born or naturalized\) operating on U.S. Soil who does not hold dual citizenship and has the abi…”</sub> | California - San Francisco | 🗽 citizens<br>🔒 public trust | Oct 30 |
 | Software Engineering Institute / Carnegie Mellon University | [Cyber Range Development Intern](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Cyber-Range-Development-Intern_2025291-1)<br><sub>“You will be subject to a background check and must be eligible to work in the United States without Visa sponsorship.”</sub> | Pittsburgh, PA | 🛂❌ no sponsor | Oct 30 |
 | Health Care Service Corporation | [Early Careers - Cybersecurity Operations Intern](https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/IL---Chicago/Early-Careers---Cybersecurity-Operations-Intern_R0059508)<br><sub>“Unrestricted authorization to work in the United States; sponsorship is not available for this role.”</sub> | IL - Chicago | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>⚠ unverified | Oct 29 |
-| HP | [Software Product Security Intern - HP IQ](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Software-Product-Security-Intern---HP-IQ_UNI4810-2) | San Francisco, CA |  | Oct 28 |
-| Regeneron | [2027 Summer Intern IT, Digital Enablement &amp; Information Security](https://regeneron.wd1.myworkdayjobs.com/US_Only_University_Relations_Career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-IT--Digital-Enablement---Information-Security_R52561) | TARRYTOWN |  | Oct 28 |
-| The Nuclear Company | [Spring 2027 Security Engineer Intern](https://job-boards.greenhouse.io/thenuclearcompany/jobs/5466153008)<br><sub>“U.S. Person status \(U.S. citizen or lawful permanent resident\) is required , and the Company does not sponsor visas for this role.”</sub> | Washington, DC | 🛂❌ no sponsor<br>🗽 citizens<br>🌱 spring<br>⚠ unverified | Oct 28 |
+| HP | [Software Product Security Intern - HP IQ](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Software-Product-Security-Intern---HP-IQ_UNI4810-2) | San Francisco, CA | ⏳ 60+ days | Oct 28 |
+| Regeneron | [2027 Summer Intern IT, Digital Enablement &amp; Information Security](https://regeneron.wd1.myworkdayjobs.com/US_Only_University_Relations_Career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-IT--Digital-Enablement---Information-Security_R52561) | TARRYTOWN | ⏳ 60+ days | Oct 28 |
 | Highmark Health | [Summer 2027 Cyber Risk Management Analyst Undergraduate Intern](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Camp-Hill-PA-17011-Center-Street-Building-1B/Summer-2027-Cyber-Risk-Management-Analyst-Undergraduate-Intern_J286841)<br><sub>“At this time, we do not offer visa sponsorship for this role.”</sub> | Camp Hill PA, 17011, Center Street Building 1… | 🛂❌ no sponsor<br>⏳ 60+ days | Oct 26 |
 | C.H. Robinson | [Cyber Security Internship 2027](https://chrobinson.wd5.myworkdayjobs.com/CHRobinson/job/Eden-Prairie-MN-United-States-of-America/Security-Internship-2027_R49322) | Eden Prairie, MN | ⚠ unverified<br>⏳ 60+ days | Oct 22 |
 | Langan Engineering &amp; Environmental Services | [Intern/Co-op - Cyber Security \(Spring &amp; Summer 2027\)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4451342009) | Parsippany, NJ | 🎓 3.0+ GPA<br>🔄 co-op<br>🌱 spring<br>⏳ 60+ days | Oct 22 |
@@ -164,6 +160,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | GM Financial | [Intern - Cybersecurity](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260805)<br><sub>“GM Financial does not provide sponsorship for a work visa status for this position.”</sub> | Irving, TX | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>⏳ 60+ days | Sep 28 |
 | Marvell Technology | [Security Verification/Validation Engineer Intern, BS - Summer 2027](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Chandler-AZ/Security-Verification-Validation-Engineer-Intern--BS---Summer-2027_2604148-1) | Chandler, AZ | ⏳ 60+ days | Sep 23 |
 | Amazon | [Security Engineer Internship – 2027 \(US\)](https://www.amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us) | Seattle, WA | ⏳ 60+ days | Sep 22 |
+| Bracco Medical Technologies | [Product Security Engineering Intern](https://bracco.wd103.myworkdayjobs.com/BraccoCareers/job/USA-Eden-Prairie-Minnesota-55344/Product-Security-Engineering-Intern_JR100318) | USA, Eden Prairie, Minnesota, 55344 | ⏳ 60+ days | Sep 22 |
+| Idaho National Laboratory | [Computer Security Research Intern - Summer 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2092) | Idaho Falls, ID | 🎓 3.0+ GPA<br>⏳ 60+ days | Sep 22 |
+| Idaho National Laboratory | [Cyber Security Research Intern - Summer 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2093) | Idaho Falls, ID | 🎓 3.0+ GPA<br>⏳ 60+ days | Sep 22 |
+| Tanium | [Security Engineering Intern](https://job-boards.greenhouse.io/tanium/jobs/8176398) | Durham, NC \(Hybrid\) | 🎓 3.5+ GPA<br>⏳ 60+ days | Sep 22 |
 
 <div class="pager-bar" markdown="1" data-stem="track-security" data-page="1" data-total="2">
 

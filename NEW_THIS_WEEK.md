@@ -1,6 +1,6 @@
 # 🆕 New this week
 
-[⬅ Back to the main page](./) · 93 posted in the last 7 days · updated 2026-12-27
+[⬅ Back to the main page](./) · 92 posted in the last 7 days · updated 2026-12-28
 
 **Click a job title to open the company's application page.**
 
@@ -39,7 +39,7 @@
 | Cummins | [Technical Information Systems - Co-Op Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444436) | Columbus, IN | 🎓 2.5+ GPA<br>🔄 co-op | Dec 24 |
 | Fox Corporation | [Summer 2027 FOX Technology Internship Program - Los Angeles, CA](https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Summer-2027-FOX-Technology-Internship-Program---Los-Angeles--CA_R50033966) | Los Angeles, CA |  | Dec 24 |
 | General Dynamics Information Technology | [Summer 2027 Cloud Services Internship](https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Chantilly/Summer-2027-Cloud-Services-Internship_RQ233855-1)<br><sub>“Sponsorship is not available for this role.”</sub> | USA VA Chantilly | 🛂❌ no sponsor<br>🗽 citizens | Dec 24 |
-| Intuitive | [AI Research Intern](https://jobs.smartrecruiters.com/Intuitive/744000168821019-ai-research-intern) | Sunnyvale, CA |  | Dec 24 |
+| Intuitive | [AI Research Intern](https://jobs.smartrecruiters.com/Intuitive/744000168821019-ai-research-intern) | Sunnyvale, CA | ⚠ unverified | Dec 24 |
 | JLL | [Data Center Engineering &amp; Project Management Summer 2027 Internship - Bear, DE](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Bear-DE/Data-Center-Engineering---Project-Management-Summer-2027-Internship---Bear--DE_REQ556266-1)<br><sub>“This position does not provide visa sponsorship.”</sub> | Bear, DE | 🛂❌ no sponsor | Dec 24 |
 | Adobe | [2027 Intern - GTM AI Engineer Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) | San Jose |  | Dec 23 |
 | ASML | [Internship- Chandler CS DUV / EUV](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Chandler-AZ-USA/Internship--Chandler-CS-DUV---EUV_J-00357416) | Chandler, AZ |  | Dec 23 |
@@ -108,6 +108,6 @@
 | Nissan Motor Corporation | [Customer Loyalty Data Analytics Intern - Franklin, TN - Summer 2027](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433) | Franklin, Tennessee - | 🎓 3.0+ GPA | Dec 21 |
 | Signify | [Digitalization, Data &amp; AI Intern – Quality &amp; Operations](https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Valladolid/Digitalization--Data---AI-Intern---Quality---Operations_367255) | Valladolid |  | Dec 21 |
 
-_93 postings were posted this week. This list shows up to 3 per company; the rest are in the [internships](INTERNSHIPS.md) and [new grad](NEW_GRAD.md) lists._
+_92 postings were posted this week. This list shows up to 3 per company; the rest are in the [internships](INTERNSHIPS.md) and [new grad](NEW_GRAD.md) lists._
 
 _Listings and tags are generated automatically from employers' postings and can be wrong or out of date. Always read the full posting._

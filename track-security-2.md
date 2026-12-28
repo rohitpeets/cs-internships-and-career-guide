@@ -1,6 +1,6 @@
 # Security
 
-[⬅ Back to the main page](./) · 168 open · page 2 of 2 · updated 2026-12-27
+[⬅ Back to the main page](./) · 157 open · page 2 of 2 · updated 2026-12-28
 
 <div class="pager-bar" markdown="1" data-stem="track-security" data-page="2" data-total="2">
 
@@ -40,20 +40,12 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (159)
+## Internships (150)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Bracco Medical Technologies | [Product Security Engineering Intern](https://bracco.wd103.myworkdayjobs.com/BraccoCareers/job/USA-Eden-Prairie-Minnesota-55344/Product-Security-Engineering-Intern_JR100318) | USA, Eden Prairie, Minnesota, 55344 | ⏳ 60+ days | Sep 22 |
-| Idaho National Laboratory | [Computer Security Research Intern - Summer 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2092) | Idaho Falls, ID | 🎓 3.0+ GPA<br>⏳ 60+ days | Sep 22 |
-| Idaho National Laboratory | [Cyber Security Research Intern - Summer 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2093) | Idaho Falls, ID | 🎓 3.0+ GPA<br>⏳ 60+ days | Sep 22 |
-| Tanium | [Security Engineering Intern](https://job-boards.greenhouse.io/tanium/jobs/8176398) | Durham, NC \(Hybrid\) | 🎓 3.5+ GPA<br>⏳ 60+ days | Sep 22 |
 | OCC | [Year-Round Intern - Application Security](https://theocc.wd5.myworkdayjobs.com/careers/job/Dallas-TX/Year-Round-Intern---Application-Security_REQ-4838) | Dallas, TX | ⚠ unverified<br>⏳ 60+ days | Sep 18 |
 | Bass Pro Shops | [Cybersecurity Intern Summer 2027](https://basspro.wd1.myworkdayjobs.com/careers/job/Springfield-MO-Bass-Pro-Shops-Base-Camp/Cybersecurity-Intern-Summer-2027_R267444) | Springfield, MO \(Bass Pro Shops Base Camp\) | 🎓 3.0+ GPA<br>⏳ 60+ days | Sep 16 |
-| Rocket Lab USA | [Security Analyst Intern Spring 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7986954003)<br><sub>“FOR CANDIDATES SEEKING TO WORK IN US OFFICES ONLY: To conform to U.S. Government space technology export regulations, including the Internat…”</sub> | Long Beach, CA | 🗽 citizens<br>🎓 3.5+ GPA<br>🌱 spring<br>⚠ unverified<br>⏳ 60+ days | Sep 16 |
-| Rocket Lab USA | [Security Analyst Intern Spring 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7986872003)<br><sub>“FOR CANDIDATES SEEKING TO WORK IN US OFFICES ONLY: To conform to U.S. Government space technology export regulations, including the Internat…”</sub> | Albuquerque, NM | 🗽 citizens<br>🎓 3.5+ GPA<br>🌱 spring<br>⚠ unverified<br>⏳ 60+ days | Sep 16 |
-| Rocket Lab USA | [Security Analyst Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7986874003)<br><sub>“FOR CANDIDATES SEEKING TO WORK IN US OFFICES ONLY: To conform to U.S. Government space technology export regulations, including the Internat…”</sub> | Albuquerque, NM | 🗽 citizens<br>🎓 3.5+ GPA<br>⚠ unverified<br>⏳ 60+ days | Sep 16 |
-| Rocket Lab USA | [Security Analyst Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7986963003)<br><sub>“FOR CANDIDATES SEEKING TO WORK IN US OFFICES ONLY: To conform to U.S. Government space technology export regulations, including the Internat…”</sub> | Middle River, MD | 🗽 citizens<br>🎓 3.5+ GPA<br>⚠ unverified<br>⏳ 60+ days | Sep 16 |
 | Inmar Intelligence | [Information Security Internships, Summer 2027](https://inmar.wd1.myworkdayjobs.com/inmarcareers/job/Headquarters-Winston-Salem-NC/Information-Security-Internships--Summer-2027_JY2627635)<br><sub>“Candidates must have authorization to work in the U.S. without the need for employer sponsorship now or in the future.”</sub> | Headquarters, Winston Salem, NC | 🛂❌ no sponsor<br>⚠ unverified<br>⏳ 60+ days | Sep 15 |
 | Navy Federal | [Summer Associate Internship \(Product Security Engineer\)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32619) | Vienna, VA | ⏳ 60+ days | Sep 15 |
 | Navy Federal Credit Union | [Summer Associate Internship \(Product Security Engineer\)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32619) | Vienna, VA | ⏳ 60+ days | Sep 15 |
@@ -68,7 +60,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Navy Federal Credit Union | [Summer Associate Internship \(Information Security Analyst\)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32378) | Vienna, VA | ⏳ 60+ days | Sep 9 |
 | Navy Federal Credit Union | [Summer Associate Internship \(Zero Trust Information Security Analyst\)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32304) | Vienna, VA | ⚠ unverified<br>⏳ 60+ days | Sep 9 |
 | Auto-Owners Insurance | [IT Security Engineer Internship - Summer 2027](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/IT-Security-Engineer-Internship---Summer-2027_R_14477)<br><sub>“\*Please note that the ability to work in the U.S. without current or future sponsorship is a requirement.”</sub> | Lansing, MI | 🛂❌ no sponsor<br>⏳ 60+ days | Sep 8 |
-| Qube Research &amp; Technologies | [2027 Internship – Security Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777760002) | London, Paris, NY | ⚠ unverified<br>⏳ 60+ days | Sep 8 |
 | HP | [Software Product Security Engineer Intern](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Software-Product-Security-Engineer-Intern_UNI4740-1)<br><sub>“This opportunity is intended for conversion to a full-time role that will not offer work authorization sponsorship in the future \(full-time…”</sub> | Spring, TX | 🛂❌ no sponsor<br>⏳ 60+ days | Sep 7 |
 | Schonfeld | [2027 Cybersecurity Operations Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171696) | New York, NY | ⏳ 60+ days | Sep 4 |
 | Genuine Parts Company | [GRC/Cybersecurity Analyst Intern](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/GRC-Cybersecurity-Analyst-Intern_R26_0000029137) | Birmingham, AL | ⏳ 60+ days | Sep 1 |
@@ -84,12 +75,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Octaura | [Intern, Security Engineering](https://job-boards.greenhouse.io/octaura/jobs/4960463007) | NY | ⏳ 60+ days | Jan 5 |
 | Palantir Technologies | [Information Security Engineer, Internship](https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb)<br><sub>“Eligibility and willingness to obtain a US Security clearance.”</sub> | New York, NY | 🔒 clearance<br>⏳ 60+ days | Aug 3 |
 
-## New grad (9)
+## New grad (7)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Anduril Industries | [2027 New Grad Information Security Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5270839007?gh_jid=5270839007)<br><sub>“Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required…”</sub> | Costa Mesa, CA | 🗽 citizens<br>⚠ unverified | Nov 10 |
-| Brain Co | [AI Security Engineer, 2027 New Grad](https://jobs.ashbyhq.com/brainco/32c4e1c9-ccd1-4dca-a68b-31ad1b868030) | San Francisco Bay Area | ⚠ unverified<br>⏳ 60+ days | Oct 1 |
 | SpaceX | [New Graduate Engineer, Security Software \(Starshield\)](https://boards.greenhouse.io/spacex/jobs/8802897002?gh_jid=8802897002)<br><sub>“ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a \(i\) U.S. citizen or national, \(ii\) U.S. lawful, per…”</sub> | Washington, DC | 📜 ITAR<br>🔒 top secret<br>⏳ 60+ days | Sep 11 |
 | SpaceX | [New Graduate Engineer, Security Software \(Starshield\)](https://boards.greenhouse.io/spacex/jobs/8802882002?gh_jid=8802882002)<br><sub>“ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a \(i\) U.S. citizen or national, \(ii\) U.S. lawful, per…”</sub> | Hawthorne, CA | 📜 ITAR<br>🔒 top secret<br>⏳ 60+ days | Sep 11 |
 | SpaceX | [New Graduate Engineer, Software Security - '26/'27 \(Starlink\)](https://boards.greenhouse.io/spacex/jobs/8724316002?gh_jid=8724316002)<br><sub>“ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a \(i\) U.S. citizen or national, \(ii\) U.S. lawful, per…”</sub> | Hawthorne, CA | 📜 ITAR<br>⏳ 60+ days | Aug 19 |

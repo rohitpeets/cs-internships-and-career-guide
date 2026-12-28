@@ -1,10 +1,10 @@
 # Data and ML
 
-[⬅ Back to the main page](./) · 629 open · page 2 of 6 · updated 2026-12-27
+[⬅ Back to the main page](./) · 583 open · page 2 of 5 · updated 2026-12-28
 
-<div class="pager-bar" markdown="1" data-stem="track-data" data-page="2" data-total="6">
+<div class="pager-bar" markdown="1" data-stem="track-data" data-page="2" data-total="5">
 
-[‹ Prev](track-data.md) [1](track-data.md) **2** [3](track-data-3.md) [4](track-data-4.md) [5](track-data-5.md) [6](track-data-6.md) [Next ›](track-data-3.md)
+[‹ Prev](track-data.md) [1](track-data.md) **2** [3](track-data-3.md) [4](track-data-4.md) [5](track-data-5.md) [Next ›](track-data-3.md)
 
 </div>
 
@@ -40,7 +40,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (616)
+## Internships (574)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
@@ -80,7 +80,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Bosch Group | [Video Production Intern - AI &amp; Automation - Summer 2027 - Diablo Tools](https://jobs.smartrecruiters.com/BoschGroup/744000164350259-video-production-intern-ai-automation-summer-2027-diablo-tools) | Atlanta, GA | ⚠ unverified | Nov 30 |
 | DraftKings Inc | [Data Engineer Intern \(Summer 2027\)](https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Data-Engineer-Intern--Summer-2027-_JR15464) | Boston, MA |  | Nov 30 |
 | Hewlett Packard Enterprise | [HPC/AI System Admin HW/SW Service Engineer Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/All-Tennessee-United-States-of-America/HPC-AI-System-Admin-HW-SW-Service-Engineer-Intern_1213404) | All, TN |  | Nov 30 |
-| Intuitive | [AI/ML Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000164381059-ai-ml-engineer-intern) | Sunnyvale, CA | ⚠ unverified | Nov 30 |
 | KLA | [Engineering AI Analytics for Robotics Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387) | Milpitas, CA |  | Nov 30 |
 | Live Nation Entertainment | [Strategy and Analytics Intern](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/Strategy-and-Analytics-Intern_JR-94525) | Beverly Hills, CA |  | Nov 30 |
 | Texas Instruments | [Systems Engineering Intern - Edge AI](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332) | Dallas, TX | 🎓 3.0+ GPA | Nov 30 |
@@ -116,7 +115,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Great American Insurance Group | [Predictive Analytics Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Predictive-Analytics-Intern---Summer-2027_R9904)<br><sub>“Applicants must be authorized to work in the United States without the need for current or future sponsorship.”</sub> | Cincinnati, OH \(USA\) | 🛂❌ no sponsor | Nov 23 |
 | Molina Healthcare | [Healthcare Quality Analytics Internship \(Michigan Health Plan\) – Summer 2027 \(Undergraduate\)](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2040141) | MI | 🎓 3.0+ GPA | Nov 23 |
 | Samsung Research America | [2027 Spring/Summer Intern, Computer Vision](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955802002) | 665 Clyde Avenue, Mountain View, CA | 🌱 spring | Nov 23 |
-| SAP IT Business Systeme | [SAP iXp Intern - Strategic AI Initiatives](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000163268054-sap-ixp-intern-strategic-ai-initiatives) | New York – Hudson Yards, NY | ⚠ unverified | Nov 23 |
 | Stantec | [Data Scientist Intern - Water \(Summer 2027\)](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009005) | San Diego, CA | ⚠ unverified | Nov 23 |
 | The Toro Company | [Data Science Intern - The Toro Company](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Data-Science-Intern---The-Toro-Company_JR17932)<br><sub>“We are unable to sponsor or take over sponsorship of a school/employment or any other visa, regardless of expiration date, now or in the fut…”</sub> | Bloomington, MN | 🛂❌ no sponsor | Nov 23 |
 | ASML | [Internship - Contract Management and AI](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Diego-CA-USA/Internship---Contract-Management-and-AI_J-00357971) | San Diego, CA | ⚠ unverified | Nov 20 |
@@ -142,13 +140,11 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Great American Insurance Group | [Data Engineer Developer Intern – Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Data-Engineer-Developer-Intern---Summer-2027_R9919) | Cincinnati, OH \(USA\) |  | Nov 18 |
 | Marsh McLennan | [Data Science Intern](https://mmc.wd1.myworkdayjobs.com/careers/job/Raleigh---Sugar-Bush/Data-Science-Intern_R_373306)<br><sub>“Legal work authorization to work in the U.S. on a permanent and ongoing basis without the need for sponsorship now or in the future”</sub> | Raleigh - Sugar Bush | 🛂❌ no sponsor | Nov 18 |
 | Samsung Semiconductor | [Intern, Architecture Research Engineer \(Agentic AI Workload Characterization\)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003) | San Jose, CA |  | Nov 18 |
-| Samsung Semiconductor | [Intern, LLM Inference Acceleration Architecture \(Distributed Memory-Centric Accelerators\)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208641003) | San Jose, CA | ⚠ unverified | Nov 18 |
 | State Street | [AI Engineering Intern - Full-time Internship \(Jan - June 2027\)](https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273) | Cambridge, MA | ⚠ unverified | Nov 18 |
 | State Street | [Data Engineering &amp; Product, Technology Intern - Full-time Internship \(Jan - June 2027\)](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801274)<br><sub>“Authorized to work in the United States without current or future visa sponsorship.”</sub> | Boston, MA | 🛂❌ no sponsor<br>⚠ unverified | Nov 18 |
 | Zillow | [Applied Scientist \(Economics\) Intern](https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/Applied-Scientist--Economics--Intern_P751642-1) | Seattle-WA-2nd Ave | ⚠ unverified | Nov 18 |
 | Zillow | [Data Science Intern](https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/Data-Science-Intern_P751677-1) | Seattle-WA-2nd Ave | ⚠ unverified | Nov 18 |
 | Anduril Industries | [2027 Machine Learning Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5274037007?gh_jid=5274037007)<br><sub>“Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required…”</sub> | Santa Ana, CA | 🗽 citizens | Nov 17 |
-| Anduril Industries | [2027 Product Data Quality Co-op](https://boards.greenhouse.io/andurilindustries/jobs/5273039007?gh_jid=5273039007)<br><sub>“Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required…”</sub> | Santa Ana, CA | 🗽 citizens<br>🔄 co-op<br>⚠ unverified | Nov 17 |
 | Bose Corporation | [Data Science Co-Op \(NLP &amp; GenAI\)](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Data-Science-Co-Op--NLP---GenAI-_R29251) | US, MA - Framingham | 🔄 co-op | Nov 17 |
 | Hewlett Packard Enterprise | [HPE Labs - AI Enablement Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---AI-Enablement-Intern_1217939) | Milpitas, CA |  | Nov 17 |
 | Nelnet | [Intern - Data Analytics](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Intern---Data-Analytics_R23367) | Lincoln, NE |  | Nov 17 |
@@ -164,10 +160,14 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Constellation Brands | [Intern, Data and AI Enablement](https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers/job/Rochester-New-York/Intern--Data-and-AI-Enablement_R-41721) | Rochester, NY |  | Nov 16 |
 | Constellation Brands | [Intern, Data Science](https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers/job/Rochester-New-York/Intern--Data-Science_R-41527) | Rochester, NY |  | Nov 16 |
 | Corning | [Engineering Data Analyst Intern - Summer 2027](https://corningjobs.corning.com/job/Keller-Engineering-Data-Analyst-Intern-Summer-2027-TX-76248/1437049900/) | Keller, TX |  | — |
+| KLA | [Computer Vision/Machine Learning Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Computer-Vision-Machine-Learning-Intern_2641921) | Milpitas, CA |  | Nov 16 |
+| Meta | [Data Engineer Intern, Product Analytics \(Summer 2027\)](https://www.metacareers.com/profile/job_details/1373603594867455/) | Menlo Park, CA |  | — |
+| Meta | [Data Scientist Intern, Product Analytics \(Summer 2027\)](https://www.metacareers.com/profile/job_details/1633096478817942/) | Menlo Park, CA |  | — |
+| Meta | [Research Scientist Intern, Robotics](https://www.metacareers.com/profile/job_details/1471718241508516/) | Burlingame, CA |  | — |
 
-<div class="pager-bar" markdown="1" data-stem="track-data" data-page="2" data-total="6">
+<div class="pager-bar" markdown="1" data-stem="track-data" data-page="2" data-total="5">
 
-[‹ Prev](track-data.md) [1](track-data.md) **2** [3](track-data-3.md) [4](track-data-4.md) [5](track-data-5.md) [6](track-data-6.md) [Next ›](track-data-3.md)
+[‹ Prev](track-data.md) [1](track-data.md) **2** [3](track-data-3.md) [4](track-data-4.md) [5](track-data-5.md) [Next ›](track-data-3.md)
 
 </div>
 

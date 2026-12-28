@@ -1,10 +1,10 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1989 open · page 1 of 17 · updated 2026-12-27
+[⬅ Back to the main page](./) · 1844 open · page 1 of 16 · updated 2026-12-28
 
-<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="1" data-total="17">
+<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="1" data-total="16">
 
-**1** [2](INTERNSHIPS-2.md) [3](INTERNSHIPS-3.md) [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [17](INTERNSHIPS-17.md) [Next ›](INTERNSHIPS-2.md)
+**1** [2](INTERNSHIPS-2.md) [3](INTERNSHIPS-3.md) [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [16](INTERNSHIPS-16.md) [Next ›](INTERNSHIPS-2.md)
 
 </div>
 
@@ -46,7 +46,7 @@
 | Cummins | [Technical Information Systems Summer Internship Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444488) | Columbus, IN | 🎓 2.5+ GPA | Dec 24 |
 | Fox Corporation | [Summer 2027 FOX Technology Internship Program - Los Angeles, CA](https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Summer-2027-FOX-Technology-Internship-Program---Los-Angeles--CA_R50033966) | Los Angeles, CA |  | Dec 24 |
 | General Dynamics Information Technology | [Summer 2027 Cloud Services Internship](https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Chantilly/Summer-2027-Cloud-Services-Internship_RQ233855-1)<br><sub>“Sponsorship is not available for this role.”</sub> | USA VA Chantilly | 🛂❌ no sponsor<br>🗽 citizens | Dec 24 |
-| Intuitive | [AI Research Intern](https://jobs.smartrecruiters.com/Intuitive/744000168821019-ai-research-intern) | Sunnyvale, CA |  | Dec 24 |
+| Intuitive | [AI Research Intern](https://jobs.smartrecruiters.com/Intuitive/744000168821019-ai-research-intern) | Sunnyvale, CA | ⚠ unverified | Dec 24 |
 | JLL | [Data Center Engineering &amp; Project Management Summer 2027 Internship - Bear, DE](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Bear-DE/Data-Center-Engineering---Project-Management-Summer-2027-Internship---Bear--DE_REQ556266-1)<br><sub>“This position does not provide visa sponsorship.”</sub> | Bear, DE | 🛂❌ no sponsor | Dec 24 |
 | Adobe | [2027 Intern - GTM AI Engineer Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) | San Jose |  | Dec 23 |
 | ASML | [Internship- Chandler CS DUV / EUV](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Chandler-AZ-USA/Internship--Chandler-CS-DUV---EUV_J-00357416) | Chandler, AZ |  | Dec 23 |
@@ -159,9 +159,9 @@
 | Hitachi | [Robotics Intern](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119) | Novi, MI |  | Dec 17 |
 | Idaho National Laboratory | [Linux System &amp; Cloud Administrator Intern- Spring 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2450) | Idaho Falls, ID | 🎓 3.0+ GPA<br>🌱 spring | Dec 17 |
 
-<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="1" data-total="17">
+<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="1" data-total="16">
 
-**1** [2](INTERNSHIPS-2.md) [3](INTERNSHIPS-3.md) [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [17](INTERNSHIPS-17.md) [Next ›](INTERNSHIPS-2.md)
+**1** [2](INTERNSHIPS-2.md) [3](INTERNSHIPS-3.md) [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [16](INTERNSHIPS-16.md) [Next ›](INTERNSHIPS-2.md)
 
 </div>
 

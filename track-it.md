@@ -1,6 +1,6 @@
 # IT and networking
 
-[⬅ Back to the main page](./) · 278 open · page 1 of 3 · updated 2026-12-27
+[⬅ Back to the main page](./) · 266 open · page 1 of 3 · updated 2026-12-28
 
 <div class="pager-bar" markdown="1" data-stem="track-it" data-page="1" data-total="3">
 
@@ -40,7 +40,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (276)
+## Internships (264)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
@@ -107,7 +107,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Corning | [Science &amp; Technology - HPC DevOps Engineer Intern - Summer 2027](https://corningjobs.corning.com/job/Corning-Science-&-Technology-HPC-DevOps-Engineer-Intern-Summer-2027-NY-14831/1448743700/) | City of Corning, NY |  | — |
 | Eaton | [Early Career Internship Program: Information Technology](https://eaton.eightfold.ai/careers/job/687239381332-early-career-internship-program-information-technology-raleigh-north-carolina-usa-27615) | Raleigh, NC |  | — |
 | Huntington Ingalls Industries | [SPRING 2027 IT CO-OP](https://careers.huntingtoningalls.com/job/Newport-News-SPRING-2027-IT-CO-OP-Virg/1434270100/) | Newport News, VA | 🔄 co-op<br>🌱 spring | — |
-| NBCUniversal | [Universal Film Production IT Support Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000161876175-universal-film-production-it-support-internships-summer-2027)<br><sub>“For further clarification, candidates currently on any student or exchange visa \(e.g. F-1 CPT, F-1 OPT, J-1, M-1\) are not eligible to apply…”</sub> | Universal City, CA | 🛂❌ no sponsor<br>🚫 no CPT/OPT<br>🎓 3.0+ GPA<br>⚠ unverified | Nov 16 |
 | Red Hat | [Cloud Services Intern](https://redhat.wd5.myworkdayjobs.com/Jobs/job/Santiago/Cloud-Services-Intern_R-059108)<br><sub>“Red Hat will not be providing visa sponsorship for this position.”</sub> | Santiago | 🛂❌ no sponsor | Nov 16 |
 | Tucson Electric Power | [Student Intern, IT Energy Systems](https://tep.wd1.myworkdayjobs.com/TEP/job/Tucson-AZ---Irvington/Student-Intern--IT-Energy-Systems_JR450) | Tucson, AZ - Irvington |  | Nov 16 |
 | Amazon | [Data Center Infrastructure Engineer Intern, Summer 2027 - East](https://www.amazon.jobs/en/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east) | Herndon, VA |  | Nov 14 |
@@ -126,7 +125,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Jabil | [Finance &amp; IT Controls Intern](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Finance---IT-Controls-Intern_J2470789) | St. Petersburg/Tampa, FL | 🎓 3.0+ GPA | Nov 9 |
 | Procter &amp; Gamble | [\[P&amp;G Leadership Camp\] May/June 2027 Start Date Information Technology Internship](https://pg.wd5.myworkdayjobs.com/1000/job/Taguig-City/XMLNAME--P-G-Leadership-Camp--May-June-2027-Start-Date-Information-Technology-Internship_R000162184) | Taguig City |  | Nov 9 |
 | Regal Rexnord | [Information Technology Summer Intern](https://regalrexnord.wd1.myworkdayjobs.com/Careers/job/Grafton-Wisconsin-United-States/Information-Technology-Summer-Intern_R26_04545-1) | Grafton, WI | 🎓 3.0+ GPA | Nov 9 |
-| Scout Motors | [Intern, IT](https://job-boards.greenhouse.io/scoutmotors/jobs/5287122007) | Charlotte, NC | ⚠ unverified | Nov 9 |
 | Booz Allen | [Systems Administrator - Summer Intern](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Annapolis-Junction-MD/Systems-Administrator---Summer-Intern_R0252406)<br><sub>“Ability to obtain a TS/SCI clearance with a polygraph”</sub> | Annapolis Junction, MD | 🔒 ts/sci + poly | Nov 6 |
 | Etched | [Infrastructure Engineering &amp; Projects Intern](https://jobs.ashbyhq.com/Etched/1a92048c-60e0-445b-a84e-8f008f1cf47b) | San Jose |  | Nov 6 |
 | Federal Reserve System | [2027 Information Technology Internship](https://rb.wd5.myworkdayjobs.com/FRS/job/St-Louis-MO/XMLNAME-2027-Information-Technology-Internship_R-0000034047) | St. Louis, MO | ⚠ unverified | Nov 6 |
@@ -151,7 +149,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Zoox | [Information Technology &amp; Applications Intern \[Summer 2027\]](https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558) | Foster City, CA |  | Nov 2 |
 | Splish Splash Water Park | [Adventureland Park - IT Support Intern](https://hfecorp.wd503.myworkdayjobs.com/palace_jobs/job/Adventureland-3200-Adventureland-drive-Altoona--IA-50009-United-States-of-America/Adventureland-Park---IT-Support-Intern_JR107889) | Adventureland, 3200 Adventureland drive, Alto… |  | Nov 1 |
 | Garda Capital Partners | [Infrastructure Engineer Intern](https://job-boards.greenhouse.io/gardacp/jobs/6239821004) | Wayzata, MN |  | Oct 30 |
-| GCM Grosvenor | [2027 IT Operations Summer Intern](https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8035967003)<br><sub>“Applicants requiring future sponsorship for continued work authorization \(for example, following F-1 OPT/CPT, or J-1 status\) are not eligibl…”</sub> | Chicago, IL | 🛂❌ no sponsor<br>🚫 no CPT/OPT<br>⚠ unverified | Oct 30 |
 | Great American Insurance Group | [IT Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/IT-Intern---Summer-2027_R9816-1) | Cincinnati, OH \(USA\) | 🎓 3.2+ GPA | Oct 30 |
 | Hunt | [IT Business Analyst Intern - Summer 2027](https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1100) | Dallas, TX | 🎓 3.0+ GPA | Oct 30 |
 | Life Fitness | [IT Intern](https://lifefitness.wd1.myworkdayjobs.com/searchLFN/job/Rosemont-IL/IT-Intern_JR-025323) | Rosemont, IL | 🎓 3.2+ GPA<br>⚠ unverified | Oct 30 |
@@ -163,7 +160,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Procter &amp; Gamble | [IT Internship \(m/f/d\)](https://pg.wd5.myworkdayjobs.com/1000/job/Schwalbach-Am-Taunus/IT-Internship--m-f-d-_R000157342) | Schwalbach Am Taun | 🧪 OA | Oct 29 |
 | Venerable | [IT Internship - Summer 2027](https://venerable.wd5.myworkdayjobs.com/venerablecareers/job/PA-West-Chester---Dunwoody-Dr/IT-Internship---Summer-2027_REQ778) | PA-West Chester - Dunwoody Dr | 🎓 3.5+ GPA | Oct 29 |
 | Vestmark Internship Program | [Cloud Engineer Co-op](https://job-boards.greenhouse.io/internrecruiting/jobs/8310712) | Wakefield, MA \(Hybrid\) | 🔄 co-op | Oct 29 |
-| Federal Home Loan Bank of Indianapolis | [Network Engineer Intern](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Network-Engineer-Intern_R630) | Indianapolis |  | Oct 28 |
+| Federal Home Loan Bank of Indianapolis | [Network Engineer Intern](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Network-Engineer-Intern_R630) | Indianapolis | ⏳ 60+ days | Oct 28 |
+| Mosaic Life Care | [Administrative Intern - IT](https://ibcjqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2632) | Saint Joseph, MO | ⚠ unverified<br>⏳ 60+ days | Oct 28 |
+| Mosaic Life Care | [Maryville Administrative Intern - IT](https://ibcjqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2634) | Maryville, MO | ⚠ unverified<br>⏳ 60+ days | Oct 28 |
+| Prologis | [AI and Automation \(IT\) Intern](https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers/job/Denver-Colorado/AI-and-Automation--IT--Intern_R6883) | Denver, CO | ⏳ 60+ days | Oct 28 |
 
 <div class="pager-bar" markdown="1" data-stem="track-it" data-page="1" data-total="3">
 

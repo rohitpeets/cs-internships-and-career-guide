@@ -1,10 +1,10 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1989 open · page 3 of 17 · updated 2026-12-27
+[⬅ Back to the main page](./) · 1844 open · page 3 of 16 · updated 2026-12-28
 
-<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="3" data-total="17">
+<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="3" data-total="16">
 
-[‹ Prev](INTERNSHIPS-2.md) [1](INTERNSHIPS.md) [2](INTERNSHIPS-2.md) **3** [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [17](INTERNSHIPS-17.md) [Next ›](INTERNSHIPS-4.md)
+[‹ Prev](INTERNSHIPS-2.md) [1](INTERNSHIPS.md) [2](INTERNSHIPS-2.md) **3** [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [16](INTERNSHIPS-16.md) [Next ›](INTERNSHIPS-4.md)
 
 </div>
 
@@ -159,9 +159,9 @@
 | Motorola Solutions | [Cyber Security - 2027 Summer Internship \(Chicago Hybrid\)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Cyber-Security---2027-Summer-Internship--Chicago-Hybrid-_R71344)<br><sub>“Employer work permit sponsorship is not available for this position.”</sub> | Chicago, IL | 🛂❌ no sponsor | Dec 2 |
 | Rivian and Volkswagen Group Technologies | [Data Engineering Intern - AI &amp; Analytics \(May/June - December 2027\)](https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c) | Palo Alto, CA |  | Dec 2 |
 
-<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="3" data-total="17">
+<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="3" data-total="16">
 
-[‹ Prev](INTERNSHIPS-2.md) [1](INTERNSHIPS.md) [2](INTERNSHIPS-2.md) **3** [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [17](INTERNSHIPS-17.md) [Next ›](INTERNSHIPS-4.md)
+[‹ Prev](INTERNSHIPS-2.md) [1](INTERNSHIPS.md) [2](INTERNSHIPS-2.md) **3** [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [16](INTERNSHIPS-16.md) [Next ›](INTERNSHIPS-4.md)
 
 </div>
 

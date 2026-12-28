@@ -1,6 +1,6 @@
 # IT and networking
 
-[⬅ Back to the main page](./) · 278 open · page 2 of 3 · updated 2026-12-27
+[⬅ Back to the main page](./) · 266 open · page 2 of 3 · updated 2026-12-28
 
 <div class="pager-bar" markdown="1" data-stem="track-it" data-page="2" data-total="3">
 
@@ -40,21 +40,17 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (276)
+## Internships (264)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Mosaic Life Care | [Administrative Intern - IT](https://ibcjqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2632) | Saint Joseph, MO | ⚠ unverified | Oct 28 |
-| Mosaic Life Care | [Maryville Administrative Intern - IT](https://ibcjqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2634) | Maryville, MO | ⚠ unverified | Oct 28 |
-| Prologis | [AI and Automation \(IT\) Intern](https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers/job/Denver-Colorado/AI-and-Automation--IT--Intern_R6883) | Denver, CO |  | Oct 28 |
-| Prologis | [IT Customer Experience Technologies Intern](https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers/job/Denver-Colorado/IT-Customer-Experience-Technologies-Intern_R6829) | Denver, CO |  | Oct 28 |
-| Regeneron | [2027 Summer Intern IT &amp; Systems \(IOPS\)](https://regeneron.wd1.myworkdayjobs.com/US_Only_University_Relations_Career/job/RENSSELAER/XMLNAME-2027-Summer-Intern-IT---Systems--IOPS-_R51822-1) | RENSSELAER |  | Oct 28 |
-| Sierra Nevada Corporation | [Network Engineer Intern \(Summer 2027\)](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Hagerstown-MD/Network-Engineer-Intern--Summer-2027-_R0031232)<br><sub>“IMPORTANT NOTICE: To conform to U.S. Government international trade regulations, applicant must be a U.S. Citizen, lawful permanent resident…”</sub> | Hagerstown, MD | 🗽 citizens<br>🔒 clearance<br>⚠ unverified | Oct 28 |
-| Standard Aero | [Co-op, IT Analyst: Spring](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10255) | Cincinnati, OH | 🔄 co-op<br>🌱 spring | Oct 28 |
-| Standard Aero | [Intern, IT Analyst: Summer](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10479) | Cincinnati, OH |  | Oct 28 |
-| Strada Education Foundation | [Strada Education Foundation: Information Technology Intern](https://jobs.lever.co/stradaeducation/d9d6301a-3fac-4389-b820-3115dfe20a13) | Indianapolis, IN |  | Oct 28 |
-| Victaulic | [2027 Summer Internship – Information Technology](https://victaulic.wd1.myworkdayjobs.com/victaulic_careers/job/Easton-Pennsylvania/XMLNAME-2027-Summer-Internship---Information-Technology_R0005962)<br><sub>“Victaulic does not provide immigration sponsorship \(e.g., H-1B, TN, or other work visa sponsorship\) for this position.”</sub> | Easton, PA | 🛂❌ no sponsor | Oct 28 |
-| Commonwealth Fusion Systems | [Intern - I&amp;C and Network Engineer - Spring or Summer 2027](https://jobs.lever.co/cfsenergy/cbf90690-2518-4c81-ace4-530e3b158545) | Devens, MA | 🌱 spring<br>⚠ unverified<br>⏳ 60+ days | Oct 27 |
+| Prologis | [IT Customer Experience Technologies Intern](https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers/job/Denver-Colorado/IT-Customer-Experience-Technologies-Intern_R6829) | Denver, CO | ⏳ 60+ days | Oct 28 |
+| Regeneron | [2027 Summer Intern IT &amp; Systems \(IOPS\)](https://regeneron.wd1.myworkdayjobs.com/US_Only_University_Relations_Career/job/RENSSELAER/XMLNAME-2027-Summer-Intern-IT---Systems--IOPS-_R51822-1) | RENSSELAER | ⏳ 60+ days | Oct 28 |
+| Sierra Nevada Corporation | [Network Engineer Intern \(Summer 2027\)](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Hagerstown-MD/Network-Engineer-Intern--Summer-2027-_R0031232)<br><sub>“IMPORTANT NOTICE: To conform to U.S. Government international trade regulations, applicant must be a U.S. Citizen, lawful permanent resident…”</sub> | Hagerstown, MD | 🗽 citizens<br>🔒 clearance<br>⚠ unverified<br>⏳ 60+ days | Oct 28 |
+| Standard Aero | [Co-op, IT Analyst: Spring](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10255) | Cincinnati, OH | 🔄 co-op<br>🌱 spring<br>⏳ 60+ days | Oct 28 |
+| Standard Aero | [Intern, IT Analyst: Summer](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10479) | Cincinnati, OH | ⏳ 60+ days | Oct 28 |
+| Strada Education Foundation | [Strada Education Foundation: Information Technology Intern](https://jobs.lever.co/stradaeducation/d9d6301a-3fac-4389-b820-3115dfe20a13) | Indianapolis, IN | ⏳ 60+ days | Oct 28 |
+| Victaulic | [2027 Summer Internship – Information Technology](https://victaulic.wd1.myworkdayjobs.com/victaulic_careers/job/Easton-Pennsylvania/XMLNAME-2027-Summer-Internship---Information-Technology_R0005962)<br><sub>“Victaulic does not provide immigration sponsorship \(e.g., H-1B, TN, or other work visa sponsorship\) for this position.”</sub> | Easton, PA | 🛂❌ no sponsor<br>⏳ 60+ days | Oct 28 |
 | Nissan Motor Corporation | [IT Collaboration Tools Intern - Summer 2027 - Franklin, TN](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/IT-Collaboration-Tools-Intern---Summer-2027---Franklin--TN_R00214213) | Franklin, Tennessee - | 🎓 3.0+ GPA<br>⏳ 60+ days | Oct 27 |
 | Sierra Nevada Corporation | [IT Service Desk Intern \(Summer 2027\)](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Lone-Tree-CO/IT-Support-Technician-Intern--Summer-2027-_R0030762)<br><sub>“U.S. Citizenship status is required as this position needs an active U.S. Security Clearance for employment.”</sub> | Lone Tree, CO | 🗽 citizens<br>🔒 secret<br>⚠ unverified<br>⏳ 60+ days | Oct 27 |
 | Trace3 | [Cloud FinOps Consulting Intern](https://job-boards.greenhouse.io/trace3/jobs/8329225?gh_jid=8329225) | Remote | 🎓 3.0+ GPA<br>🌐 remote<br>⏳ 60+ days | Oct 27 |
@@ -68,7 +64,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Heidelberg Materials | [IT Intern](https://heidelbergmaterials.wd3.myworkdayjobs.com/Global_HM_Career_Site/job/Irving-TX/IT-Intern_JR10019234) | Irving, TX | ⏳ 60+ days | Oct 20 |
 | Hunkemöller | [Internship IT - Technology Enablement](https://hkm.wd3.myworkdayjobs.com/Hunkemoller_External_Career_Site/job/Headquarters-International/Internship-IT---Technology-Enablement_JR78662) | Headquarters International | ⚠ unverified<br>⏳ 60+ days | Oct 20 |
 | The Hartford | [2027 Summer Intern - Rotational \(IT, Operations, Risk, and Fund Treasury\)](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Wayne-PA/XMLNAME-2027-Summer-Intern---Rotational--IT--Operations--Risk--and-Fund-Treasury-_R2627500) | Wayne, PA | ⚠ unverified<br>⏳ 60+ days | Oct 20 |
-| Amplify | [Summer 2027: IT Services Intern](https://jobs.ashbyhq.com/amplify/ae648c1a-0973-440e-902d-cc41dc60f52f) | Remote - | 🌐 remote<br>⚠ unverified<br>⏳ 60+ days | Oct 19 |
 | Cambridge Investment Research, Inc | [IT Operations Intern - Service Desk, Infrastructure, Prod Support](https://cir.wd108.myworkdayjobs.com/CIR_External_Career_Site/job/Fairfield-IA/IT-Operations-Intern---Service-Desk--Infrastructure--Prod-Support_R-2025-235) | Fairfield, IA | ⏳ 60+ days | Oct 19 |
 | Elkay Manufacturing | [IT Business Systems Intern \(Summer 2027\)](https://elkay.wd1.myworkdayjobs.com/Elkay_External/job/Milwaukee-WI/IT-Business-Systems-Intern--Summer-2027-_REQ-020154) | Milwaukee, WI | ⚠ unverified<br>⏳ 60+ days | Oct 19 |
 | Reflect Orbital | [IT Support Specialist Intern](https://jobs.ashbyhq.com/reflect-orbital/8f4f8e74-b386-41b4-8154-7e5e50a34205) | Hawthorne, CA | ⏳ 60+ days | Oct 19 |
@@ -132,12 +127,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Tencent | [Cloud Media Services Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Cloud-Media-Services-Intern_R107794) | US-California-Palo Alto | ⏳ 60+ days | Sep 25 |
 | Adient | [IT Intern](https://adient.wd3.myworkdayjobs.com/External/job/Plymouth-MI/IT-Intern_R-29354) | Plymouth, MI | 🎓 3.0+ GPA<br>⏳ 60+ days | Sep 24 |
 | Insulet Corporation | [Intern, DevOps Engineer: June-August 2027 \(Onsite\)](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/San-Diego-California/Intern--DevOps-Engineer--June-August-2027--Onsite-_REQ-2026-18202)<br><sub>“Candidates must have authorization to work in the U.S. without current or future sponsorship needs.”</sub> | San Diego, CA | 🛂❌ no sponsor<br>⏳ 60+ days | Sep 23 |
-| Muon Space | [Junior Help Desk Intern \(Summer 2027\)](https://job-boards.greenhouse.io/muonspace/jobs/5247733007)<br><sub>“To conform to U.S. Government export regulations applicable to that information, applicant must either be \(A\) a U.S. person, defined as a \(i…”</sub> | Mountain View, CA | 🗽 citizens<br>⚠ unverified<br>⏳ 60+ days | Sep 23 |
 | Gordon Food Service | [Identity Analyst IT Internship](https://gfs.wd5.myworkdayjobs.com/usjobs-gen-gfs/job/Wyoming-Michigan/Identity-Analyst-IT-Internship_R-57499-1) | Wyoming, MI | 🎓 3.0+ GPA<br>⚠ unverified<br>⏳ 60+ days | Sep 22 |
 | Tencent | [IT Operations Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/IT-Operations-Intern_R108176-2) | US-California-Palo Alto | ⏳ 60+ days | Sep 22 |
 | AutoZone | [AutoZone 2027 Summer Internship – Information Technology](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155451) | Memphis, TN | ⚠ unverified<br>⏳ 60+ days | Sep 21 |
 | Insulet Corporation | [Co-op, DevOps Engineer: January - June 2027 \(Hybrid\)](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Acton-Massachusetts/Co-op--DevOps-Engineer--January---June-2027--Hybrid-_REQ-2026-18027)<br><sub>“Candidates must have authorization to work in the U.S. without current or future sponsorship needs.”</sub> | Acton, MA | 🛂❌ no sponsor<br>🔄 co-op<br>⚠ unverified<br>⏳ 60+ days | Sep 21 |
-| Protective | [2027 Summer IT Internship Program](https://jobs.lever.co/protective/32a8a257-c5d4-4b77-bf0b-d08dbb93b752) | Birmingham, AL | ⚠ unverified<br>⏳ 60+ days | Sep 21 |
 | Westfield | [2027 Summer Intern Program- IT Intern, Berkeley Heights, NJ](https://fa-exdv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12007) | Berkeley Heights, NJ | 🎓 3.2+ GPA<br>⏳ 60+ days | Sep 21 |
 | Westfield | [2027 Summer Intern Program- IT Intern, Chicago](https://fa-exdv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12006) | Chicago, IL | 🎓 3.2+ GPA<br>⏳ 60+ days | Sep 21 |
 | Honeywell | [Future IT Leaders - Summer 2027 Intern](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/157978)<br><sub>“Candidates must be authorized to legally work in the United States without current or future sponsorship requirements.”</sub> |  | 🛂❌ no sponsor<br>⏳ 60+ days | Sep 18 |
@@ -156,14 +149,21 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Baird | [Internship – IT AI &amp; Automation \(Year-Round\)](https://wd1.myworkdaysite.com/recruiting/baird/Careers/job/WI-Milwaukee/Internship---IT-Operations-Automation---AI--Year-Round-_R2026986-1) | WI-Milwaukee | ⏳ 60+ days | Sep 14 |
 | Baird | [Internship – IT Business Analyst \(Year-Round\)](https://wd1.myworkdaysite.com/recruiting/baird/Careers/job/WI-Milwaukee/Internship---IT-Business-Analyst--Year-Round-_R20261022-2) | WI-Milwaukee | ⏳ 60+ days | Sep 14 |
 | Campbell's | [Information Technology Internship Program - Summer 2027](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---NJ---Camden/Information-Technology-Internship-Program---Summer-2027_Req-68193) | USA - NJ - Camden | 🎓 3.0+ GPA<br>⏳ 60+ days | Sep 14 |
-| National Life Group - Interns | [IT Application Development Intern \(Inforce\) – Summer 2027](https://job-boards.greenhouse.io/nlginterns/jobs/4402185009)<br><sub>“Please note that we do not offer visa sponsorship for this position.”</sub> | Addison, TX; Montpelier, VT | 🛂❌ no sponsor<br>⚠ unverified<br>⏳ 60+ days | Sep 14 |
-| National Life Insurance Company | [IT Application Development Intern \(Inforce\) – Summer 2027](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4402184009)<br><sub>“Please note that we do not offer visa sponsorship for this position.”</sub> | Addison, TX; Montpelier, VT | 🛂❌ no sponsor<br>⚠ unverified<br>⏳ 60+ days | Sep 14 |
 | Baird | [Internship – IT Service Desk \(Year-Round\)](https://wd1.myworkdaysite.com/recruiting/baird/Careers/job/WI-Milwaukee/Internship---IT-Service-Desk--Year-Round-_R20261014-1) | WI-Milwaukee | ⏳ 60+ days | Sep 11 |
 | Faith Technologies | [IT Internships -Summer 2027](https://faithtechnologies.wd1.myworkdayjobs.com/FTI/job/WI---Menasha/IT-Internship-Summer-2027_R12062-1) | WI - Menasha | ⚠ unverified<br>⏳ 60+ days | Sep 11 |
 | Faith Technologies Incorporated \(FTI\) | [IT Internships -Summer 2027](https://faithtechnologies.wd1.myworkdayjobs.com/FTI_Intern/job/WI---Menasha/IT-Internship-Summer-2027_R12062) | WI - Menasha | ⚠ unverified<br>⏳ 60+ days | Sep 11 |
-| Bedrock Robotics Inc | [2027 Internship Onboard Infrastructure Engineer, ML Inference](https://jobs.ashbyhq.com/bedrock-robotics/0331551e-c18e-428a-8e91-e6cb25c9c2e8) | San Francisco, CA | ⚠ unverified<br>⏳ 60+ days | Sep 10 |
 | National Information Solutions Cooperative | [Intern - Technical \(IT\) Services](https://job-boards.greenhouse.io/testnisc/jobs/8192033) | Lake Saint Louis, MO | ⏳ 60+ days | Sep 10 |
 | National Information Solutions Cooperative | [Intern - Technical \(IT\) Services](https://job-boards.greenhouse.io/testnisc/jobs/8192097) | Cedar Rapids, IA | ⏳ 60+ days | Sep 10 |
+| National Information Solutions Cooperative \(NISC\) | [Intern - Technical \(IT\) Services](https://job-boards.greenhouse.io/nisc/jobs/8191366) | Any NISC Location | ⏳ 60+ days | Sep 10 |
+| Vertiv | [IT Oracle CPQ Intern \(Summer 2027\)](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279229) | Westerville, OH | ⏳ 60+ days | Sep 10 |
+| Auto-Owners Insurance | [IT Document Automation Developer Internship - Summer 2027](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/IT-Document-Automation-Developer-Internship---Summer-2027_R_14471)<br><sub>“\*Please note that the ability to work in the U.S. without current or future sponsorship is a requirement.”</sub> | Lansing, MI | 🛂❌ no sponsor<br>⏳ 60+ days | Sep 9 |
+| Pilot Company | [Program Intern, Network Operations](https://jobs.smartrecruiters.com/PilotCompany/744000148572860-program-intern-network-operations) | Knoxville, TN | ⚠ unverified<br>⏳ 60+ days | Sep 9 |
+| Saronic Technologies | [Information Technology Intern \(Summer 2027\)](https://jobs.ashbyhq.com/saronic/0fa1ca8f-0dca-43cc-a5fa-59c40840986f)<br><sub>“If this role is based in the United States, it requires access to export-controlled information or items that require “U.S. Person” status.”</sub> | Austin, TX | 🗽 citizens<br>⏳ 60+ days | Sep 9 |
+| AtkinsRéalis | [Water Infrastructure Engineering Intern - Summer 2027](https://slihrms.wd3.myworkdayjobs.com/Careers/job/USGAAtlanta2018-Powers-Ferry-Rd/Water-Infrastructure-Engineering-Intern---Summer-2027_R-163480-1) | US.GA.Atlanta.2018 Powers Ferry Rd | ⏳ 60+ days | Sep 8 |
+| SWBC | [DevOps Intern](https://swbc.wd1.myworkdayjobs.com/CollegeInternships/job/San-Antonio-TX/DevOps-Intern_R0015484-1) | San Antonio, TX | ⏳ 60+ days | Sep 8 |
+| Swivel | [DevOps Intern](https://swbc.wd1.myworkdayjobs.com/Swivel/job/San-Antonio-TX/DevOps-Intern_R0015484) | San Antonio, TX | ⏳ 60+ days | Sep 8 |
+| Verkada | [Technical Support Engineering Intern - Spring 2027](https://job-boards.greenhouse.io/verkada/jobs/5056164007)<br><sub>“We do sponsor and take over sponsorship of employment visas for this role.”</sub> | San Mateo, CA | 🛂✅ sponsors<br>🌱 spring<br>⏳ 60+ days | Sep 8 |
+| Hewlett Packard Enterprise | [HPC AI Systems Administrator Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bloomington-Minnesota-United-States-of-America/HPC-AI-Systems-Administrator-Intern_1213396) | Bloomington, MN | ⏳ 60+ days | Sep 6 |
 
 <div class="pager-bar" markdown="1" data-stem="track-it" data-page="2" data-total="3">
 

@@ -1,10 +1,10 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1989 open · page 2 of 17 · updated 2026-12-27
+[⬅ Back to the main page](./) · 1844 open · page 2 of 16 · updated 2026-12-28
 
-<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="2" data-total="17">
+<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="2" data-total="16">
 
-[‹ Prev](INTERNSHIPS.md) [1](INTERNSHIPS.md) **2** [3](INTERNSHIPS-3.md) [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [17](INTERNSHIPS-17.md) [Next ›](INTERNSHIPS-3.md)
+[‹ Prev](INTERNSHIPS.md) [1](INTERNSHIPS.md) **2** [3](INTERNSHIPS-3.md) [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [16](INTERNSHIPS-16.md) [Next ›](INTERNSHIPS-3.md)
 
 </div>
 
@@ -159,9 +159,9 @@
 | Thornton Tomasetti | [AI &amp; Computer Vision Intern](https://tt.wd503.myworkdayjobs.com/ThorntonTomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675) | New York, NY |  | Dec 11 |
 | Toyota Research Institute | [Human-Centered AI Research Intern, Human Computer Interaction](https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e) | Los Altos, CA |  | Dec 11 |
 
-<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="2" data-total="17">
+<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="2" data-total="16">
 
-[‹ Prev](INTERNSHIPS.md) [1](INTERNSHIPS.md) **2** [3](INTERNSHIPS-3.md) [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [17](INTERNSHIPS-17.md) [Next ›](INTERNSHIPS-3.md)
+[‹ Prev](INTERNSHIPS.md) [1](INTERNSHIPS.md) **2** [3](INTERNSHIPS-3.md) [4](INTERNSHIPS-4.md) [5](INTERNSHIPS-5.md) … [16](INTERNSHIPS-16.md) [Next ›](INTERNSHIPS-3.md)
 
 </div>
 

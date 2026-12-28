@@ -1,10 +1,10 @@
 # Government and defense
 
-[⬅ Back to the main page](./) · 241 open · page 1 of 3 · updated 2026-12-27
+[⬅ Back to the main page](./) · 219 open · page 1 of 2 · updated 2026-12-28
 
-<div class="pager-bar" markdown="1" data-stem="track-gov" data-page="1" data-total="3">
+<div class="pager-bar" markdown="1" data-stem="track-gov" data-page="1" data-total="2">
 
-**1** [2](track-gov-2.md) [3](track-gov-3.md) [Next ›](track-gov-2.md)
+**1** [2](track-gov-2.md) [Next ›](track-gov-2.md)
 
 </div>
 
@@ -40,7 +40,7 @@ A posting is on this page if its title names government, a national lab or defen
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (211)
+## Internships (190)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
@@ -115,7 +115,6 @@ A posting is on this page if its title names government, a national lab or defen
 | Ralliant | [System Level Verification Engineer Intern \(Summer 2027\)](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11168)<br><sub>“US citizenship is not required for most positions.”</sub> |  | 🗽 citizens | Nov 19 |
 | The Aerospace Corporation | [2027 Software Tools and Assurance Grad Intern](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Grad-Intern_R017260)<br><sub>“U.S. citizenship is required to obtain a security clearance”</sub> | El Segundo, CA | 🗽 citizens<br>🔒 clearance<br>🎓 3.5+ GPA | Nov 18 |
 | Anduril Industries | [2027 Machine Learning Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5274037007?gh_jid=5274037007)<br><sub>“Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required…”</sub> | Santa Ana, CA | 🗽 citizens | Nov 17 |
-| Anduril Industries | [2027 Product Data Quality Co-op](https://boards.greenhouse.io/andurilindustries/jobs/5273039007?gh_jid=5273039007)<br><sub>“Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required…”</sub> | Santa Ana, CA | 🗽 citizens<br>🔄 co-op<br>⚠ unverified | Nov 17 |
 | Motorola Solutions | [Software System Technologist Intern \(Summer 2027 Internship\)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70839)<br><sub>“Employer work permit sponsorship is not available for this position.”</sub> | Chicago, IL | 🛂❌ no sponsor<br>🔒 clearance | Nov 17 |
 | Parsons Corporation | [Software Engineer Co-Op - TS/SCI](https://parsons.wd5.myworkdayjobs.com/Search/job/US---VA-Centreville/Software-Engineer-Co-Op---TS-SCI_R187147)<br><sub>“Required Qualifications: Active TS/SCI clearance”</sub> | US - VA, Centreville | 🔒 ts/sci<br>🔄 co-op | Nov 17 |
 | The Aerospace Corporation | [2027 Defensive Cyber Operations Grad Intern](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Defensive-Cyber-Operations-Grad-Intern_R017106)<br><sub>“U.S citizenship is required to obtain a security clearance.”</sub> | El Segundo, CA | 🗽 citizens<br>🔒 clearance<br>🎓 3.0+ GPA | Nov 17 |
@@ -126,7 +125,6 @@ A posting is on this page if its title names government, a national lab or defen
 | The Aerospace Corporation | [2027 Software Engineering Grad Intern](https://aero.wd5.myworkdayjobs.com/External/job/Chantilly-VA/XMLNAME-2027-Software-Engineering-Grad-Intern_R016759)<br><sub>“U.S. citizenship is required to obtain a security clearance.”</sub> | Chantilly, VA | 🗽 citizens<br>🔒 ts/sci<br>🎓 3.5+ GPA<br>⚠ unverified | Nov 16 |
 | The Aerospace Corporation | [2027 Software Engineering Grad Intern](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Software-Engineering-Grad-Intern_R017101)<br><sub>“US Citizenship is required to obtain a clearance”</sub> | El Segundo, CA | 🗽 citizens<br>🔒 clearance<br>🎓 3.5+ GPA | Nov 16 |
 | The Aerospace Corporation | [2027 Software Tools and Assurance Engineering Grad Intern](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Engineering-Grad-Intern_R016753)<br><sub>“U.S. citizenship is required to obtain a security clearance”</sub> | El Segundo, CA | 🗽 citizens<br>🔒 clearance<br>🎓 3.5+ GPA | Nov 16 |
-| Muon Space | [Security Engineering Intern \(Summer 2027\)](https://job-boards.greenhouse.io/muonspace/jobs/5294028007)<br><sub>“To conform to U.S. Government export regulations applicable to that information, applicant must either be \(A\) a U.S. person, defined as a \(i…”</sub> | Mountain View, CA | 🗽 citizens<br>⚠ unverified | Nov 12 |
 | Muon Space | [Software Engineering Intern-Information Systems \(Summer 2027\)](https://job-boards.greenhouse.io/muonspace/jobs/5293973007)<br><sub>“U.S. Citizenship required”</sub> | San Jose, CA | 🗽 citizens | Nov 12 |
 | Astranis | [Embedded Software Developer, Network/Payload Intern \(Summer 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4704569006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco | 🗽 citizens | Nov 10 |
 | Motorola Solutions | [Software System Technologist Intern \(Summer 2027 Internship\)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Software-System-Technologist-Intern--Summer-2027-Internship-_R70511)<br><sub>“Employer work permit sponsorship is not available for this position.”</sub> | Allen, TX \(TX139\) | 🛂❌ no sponsor<br>🔒 clearance | Nov 10 |
@@ -146,9 +144,8 @@ A posting is on this page if its title names government, a national lab or defen
 | Tevora | [Cybersecurity Internship Summer2027 - Federal](https://jobs.lever.co/tevora/2ad5ba33-3c2a-4e51-a5ab-e5632adb0e0d) | Fairfax, VA | 🏛 gov | Oct 31 |
 | Salesforce | [Summer 2027 Intern - Software Engineer \(Security/Government\)](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1)<br><sub>“\*\*This candidate must be a U.S. citizen \(U.S. born or naturalized\) operating on U.S. Soil who does not hold dual citizenship and has the abi…”</sub> | California - San Francisco | 🗽 citizens<br>🔒 public trust | Oct 30 |
 | Schweitzer Engineering Laboratories \(SEL\) | [Automation Engineering Intern](https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Moscow/Automation-Engineering-Intern_2026-24217)<br><sub>“US Citizenship Required”</sub> | Idaho - Moscow | 🗽 citizens<br>⚠ unverified | Oct 30 |
-| Two Six Technologies | [Systems Software Engineering Intern](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004)<br><sub>“US Citizenship is required due to the nature of our work.”</sub> | Arlington, VA | 🗽 citizens | Oct 29 |
-| Sierra Nevada Corporation | [Network Engineer Intern \(Summer 2027\)](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Hagerstown-MD/Network-Engineer-Intern--Summer-2027-_R0031232)<br><sub>“IMPORTANT NOTICE: To conform to U.S. Government international trade regulations, applicant must be a U.S. Citizen, lawful permanent resident…”</sub> | Hagerstown, MD | 🗽 citizens<br>🔒 clearance<br>⚠ unverified | Oct 28 |
-| The Nuclear Company | [Spring 2027 Security Engineer Intern](https://job-boards.greenhouse.io/thenuclearcompany/jobs/5466153008)<br><sub>“U.S. Person status \(U.S. citizen or lawful permanent resident\) is required , and the Company does not sponsor visas for this role.”</sub> | Washington, DC | 🛂❌ no sponsor<br>🗽 citizens<br>🌱 spring<br>⚠ unverified | Oct 28 |
+| Two Six Technologies | [Systems Software Engineering Intern](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004)<br><sub>“US Citizenship is required due to the nature of our work.”</sub> | Arlington, VA | 🗽 citizens<br>⚠ unverified | Oct 29 |
+| Sierra Nevada Corporation | [Network Engineer Intern \(Summer 2027\)](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Hagerstown-MD/Network-Engineer-Intern--Summer-2027-_R0031232)<br><sub>“IMPORTANT NOTICE: To conform to U.S. Government international trade regulations, applicant must be a U.S. Citizen, lawful permanent resident…”</sub> | Hagerstown, MD | 🗽 citizens<br>🔒 clearance<br>⚠ unverified<br>⏳ 60+ days | Oct 28 |
 | Protagonist | [Software Engineering Intern](https://job-boards.greenhouse.io/protagonist/jobs/6236620004)<br><sub>“Must meet applicable U.S. Government contract eligibility requirements, including any citizenship or security clearance requirements associa…”</sub> | Washington DC | 🔒 clearance<br>⏳ 60+ days | Oct 27 |
 | Sierra Nevada Corporation | [IT Service Desk Intern \(Summer 2027\)](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Lone-Tree-CO/IT-Support-Technician-Intern--Summer-2027-_R0030762)<br><sub>“U.S. Citizenship status is required as this position needs an active U.S. Security Clearance for employment.”</sub> | Lone Tree, CO | 🗽 citizens<br>🔒 secret<br>⚠ unverified<br>⏳ 60+ days | Oct 27 |
 | Teledyne Technologies Incorporated | [EADSIM Software Engineering Intern \(Summer 2027\)](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/EADSIM-Software-Engineering-Intern--Summer-2027-_REQ36667)<br><sub>“Citizenship Requirements: Due to classified work at the facility and related access restrictions, successful applicants must be U.S. citizen…”</sub> | US - Huntsville, AL | 🗽 citizens<br>⏳ 60+ days | Oct 26 |
@@ -158,16 +155,19 @@ A posting is on this page if its title names government, a national lab or defen
 | Oshkosh Corporation | [Digital Technology Intern](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Spartanburg-South-Carolina-United-States/Digital-Technology-Intern_R51072)<br><sub>“Applicants for these positions may need to be "U.S. Persons," as defined in these regulations.”</sub> | Spartanburg, SC | 🗽 citizens<br>🎓 3.0+ GPA<br>⏳ 60+ days | Oct 22 |
 | Palantir Technologies | [Forward Deployed Software Engineer, Internship - Warp Speed](https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb)<br><sub>“What We Require: U.S. Person Required”</sub> | New York, NY | 🗽 citizens<br>⏳ 60+ days | Oct 22 |
 | AeroVironment | [Software Engineering Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Minneapolis-MN/Software-Engineering-Intern_8940)<br><sub>“U.S. Citizenship required.”</sub> | Minneapolis, MN | 🗽 citizens<br>🔒 clearance<br>🎓 3.0+ GPA<br>⚠ unverified<br>⏳ 60+ days | Oct 20 |
-| Inversion Space | [AI &amp; Internal Tools Software Engineer - Summer Internship 2027](https://job-boards.greenhouse.io/inversionspace/jobs/4745076005)<br><sub>“ITAR Compliance: To conform to U.S. Government space technology export regulations, including the International Traffic in Arms Regulations…”</sub> | Playa Vista, CA | 🗽 citizens<br>⚠ unverified<br>⏳ 60+ days | Oct 19 |
 | Inversion Space | [Vehicle Software Engineer - Summer Internship 2027](https://job-boards.greenhouse.io/inversionspace/jobs/4745083005)<br><sub>“ITAR Compliance: To conform to U.S. Government space technology export regulations, including the International Traffic in Arms Regulations…”</sub> | Playa Vista, CA | 🗽 citizens<br>⏳ 60+ days | Oct 19 |
 | Inversion Space | [Avionics Embedded Software Engineer - Summer Internship 2027](https://job-boards.greenhouse.io/inversionspace/jobs/4744391005)<br><sub>“ITAR Compliance: To conform to U.S. Government space technology export regulations, including the International Traffic in Arms Regulations…”</sub> | Playa Vista, CA | 🗽 citizens<br>🎓 3.0+ GPA<br>⏳ 60+ days | Oct 15 |
 | Anduril Industries | [2027 Firmware Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5265158007?gh_jid=5265158007)<br><sub>“Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required…”</sub> | Costa Mesa, CA | 🗽 citizens<br>⏳ 60+ days | Oct 13 |
 | Blue Origin | [Summer 2027 Avionics Software Internship - Graduate](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Summer-2027-Avionics-Software-Internship---Graduate_R71423)<br><sub>“Basic Qualifications: Must be a U.S. citizen or national, U.S. permanent resident \(current Green Card holder\), or lawfully admitted into the…”</sub> | Greater Seattle Area | 🗽 citizens<br>⏳ 60+ days | Oct 13 |
 | Blue Origin | [Summer 2027 Avionics Software Internship - Undergraduate](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Summer-2027-Avionics-Software-Internship---Undergraduate_R71424)<br><sub>“Basic Qualifications: Must be a U.S. citizen or national, U.S. permanent resident \(current Green Card holder\), or lawfully admitted into the…”</sub> | Greater Seattle Area | 🗽 citizens<br>⏳ 60+ days | Oct 13 |
+| Blue Origin | [Summer 2027 Software Developer Internship - Graduate](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Summer-2027-Software-Developer-Internship---Graduate_R71434)<br><sub>“Basic Qualifications: Must be a U.S. citizen or national, U.S. permanent resident \(current Green Card holder\), or lawfully admitted into the…”</sub> | Greater Seattle Area | 🗽 citizens<br>⏳ 60+ days | Oct 13 |
+| Blue Origin | [Summer 2027 Software Developer Internship - Undergraduate](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Summer-2027-Software-Developer-Internship---Undergraduate_R71425)<br><sub>“Basic Qualifications: Must be a U.S. citizen or national, U.S. permanent resident \(current Green Card holder\), or lawfully admitted into the…”</sub> | Greater Seattle Area | 🗽 citizens<br>⏳ 60+ days | Oct 13 |
+| Oceaneering | [Azure AKS DevOps Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11636)<br><sub>“Ability to obtain and maintain a security clearance if required.”</sub> | Houston, TX | 🔒 clearance<br>🎓 3.0+ GPA<br>⏳ 60+ days | Oct 8 |
+| Amazon | [Software Development Engineer \(Embedded Systems\) Intern, Amazon Leo - Summer 2027 \(USA\)](https://www.amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa)<br><sub>“Export Control Requirement: Due to applicable export control laws and regulations, candidates must be a U.S. citizen or national, U.S. perma…”</sub> | Redmond, WA | 🗽 citizens<br>⏳ 60+ days | Oct 7 |
 
-<div class="pager-bar" markdown="1" data-stem="track-gov" data-page="1" data-total="3">
+<div class="pager-bar" markdown="1" data-stem="track-gov" data-page="1" data-total="2">
 
-**1** [2](track-gov-2.md) [3](track-gov-3.md) [Next ›](track-gov-2.md)
+**1** [2](track-gov-2.md) [Next ›](track-gov-2.md)
 
 </div>
 

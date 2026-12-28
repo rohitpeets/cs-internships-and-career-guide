@@ -1,10 +1,10 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1989 open · page 5 of 17 · updated 2026-12-27
+[⬅ Back to the main page](./) · 1844 open · page 5 of 16 · updated 2026-12-28
 
-<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="5" data-total="17">
+<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="5" data-total="16">
 
-[‹ Prev](INTERNSHIPS-4.md) [1](INTERNSHIPS.md) … [4](INTERNSHIPS-4.md) **5** [6](INTERNSHIPS-6.md) … [17](INTERNSHIPS-17.md) [Next ›](INTERNSHIPS-6.md)
+[‹ Prev](INTERNSHIPS-4.md) [1](INTERNSHIPS.md) … [4](INTERNSHIPS-4.md) **5** [6](INTERNSHIPS-6.md) … [16](INTERNSHIPS-16.md) [Next ›](INTERNSHIPS-6.md)
 
 </div>
 
@@ -38,10 +38,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Federal Home Loan Bank of Indianapolis | [Data Platform Engineer Intern](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Data-Platform-Engineer-Intern_R646) | Indianapolis |  | Nov 23 |
-| FormFactor Inc | [AI/ML Engineering Intern](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/AI-ML-Engineering-Intern_JR101434) | Livermore, CA | ⚠ unverified | Nov 23 |
-| Genentech | [2027 Summer Intern - AI for Drug Discovery](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery_202611-129909) | South San Francisco | ⚠ unverified | Nov 23 |
-| Genentech | [2027 Summer Intern - Software Engineer \(Robotics\) - Lab Automation](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Software-Engineer--Robotics----Lab-Automation_202611-129832) | South San Francisco | ⚠ unverified | Nov 23 |
 | GrayMatter Robotics | [Robotics Engineering Intern: Systems &amp; Applications - Winter '27 - January Start](https://jobs.ashbyhq.com/graymatter-robotics/347cbb66-c542-4c41-bdfc-3f9fa242b20b) | Los Angeles - HQ |  | Nov 23 |
 | Great American Insurance Group | [Predictive Analytics Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Predictive-Analytics-Intern---Summer-2027_R9904)<br><sub>“Applicants must be authorized to work in the United States without the need for current or future sponsorship.”</sub> | Cincinnati, OH \(USA\) | 🛂❌ no sponsor | Nov 23 |
 | HP | [Software Internship Roles - HP Solutions \(HPS\)](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Software-Internship-Roles---HP-Solutions--HPS-_3167906-1)<br><sub>“This opportunity is intended for conversion to a full-time role that will not offer work authorization sponsorship in the future \(full-time…”</sub> | Spring, TX | 🛂❌ no sponsor<br>⚠ unverified | Nov 23 |
@@ -54,7 +50,6 @@
 | Procter &amp; Gamble | [IT Internship - January 2027](https://pg.wd5.myworkdayjobs.com/1000/job/Santiago/IT-Internship---January-2027_R000163293) | Santiago | ⚠ unverified | Nov 23 |
 | Rockwell Automation | [Intern, Software Engineer](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-1)<br><sub>“We will not sponsor individuals for employment visas, now or in the future.”</sub> | Milwaukee, WI | 🛂❌ no sponsor | Nov 23 |
 | Samsung Research America | [2027 Spring/Summer Intern, Computer Vision](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955802002) | 665 Clyde Avenue, Mountain View, CA | 🌱 spring | Nov 23 |
-| SAP IT Business Systeme | [SAP iXp Intern - Strategic AI Initiatives](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000163268054-sap-ixp-intern-strategic-ai-initiatives) | New York – Hudson Yards, NY | ⚠ unverified | Nov 23 |
 | SharkNinja | [Summer 2027: Firmware Engineering Intern, Advanced Development \(May to August\)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721682006) | Needham, MA |  | Nov 23 |
 | SharkNinja | [Summer 2027: Software Development Test Engineering Co-op\(May to August\)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725867006) | Needham, MA | 🔄 co-op | Nov 23 |
 | Stantec | [Data Scientist Intern - Water \(Summer 2027\)](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009005) | San Diego, CA | ⚠ unverified | Nov 23 |
@@ -89,7 +84,6 @@
 | Genentech | [2027 Summer Intern - AI for Drug Discovery \(AIDD\)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-129550-1) | New York City | ⚠ unverified | Nov 19 |
 | Hewlett Packard Enterprise | [HPE Labs – Business Analyst Intern – AI and Data Science](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Business-Analyst-Intern---AI-and-Data-Science_1217924) | Milpitas, CA |  | Nov 19 |
 | Idaho National Laboratory | [Software Engineering Intern - Summer 2027 — Java/API Development for Neutronics Code](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2260) | Idaho Falls, ID | 🎓 3.0+ GPA<br>⚠ unverified | Nov 19 |
-| Lightmatter | [Silicon Validation &amp; Test Automation, Intern Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5473832008?gh_jid=5473832008) | Mountain View, CA | ⚠ unverified | Nov 19 |
 | LLNL | [Cybersecurity Undergraduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990016984696-cybersecurity-undergraduate-intern-cyber-and-critical-infrastructure-summer-institute-summer-2027)<br><sub>“However, this position involves U.S. Export Control; this work must be performed by a U.S. person \(U.S. citizen, U.S. lawful permanent resid…”</sub> | Livermore, CA | 🗽 citizens<br>🔒 clearance<br>🎓 3.0+ GPA | Nov 19 |
 | LLNL | [Livermore Center for Quantum Science \(LCQS\) Undergraduate Internship - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990016983456-livermore-center-for-quantum-science-lcqs-undergraduate-internship-summer-2027)<br><sub>“Security Clearance”</sub> | Livermore, CA | 🔒 clearance<br>🎓 3.0+ GPA | Nov 19 |
 | Minitab | [Data Privacy Intern \(Summer 2027\)](https://job-boards.greenhouse.io/minitab/jobs/8200490003) | State College, PA |  | Nov 19 |
@@ -104,7 +98,6 @@
 | Texas Instruments | [Systems Engineering Intern \(Robotics and AI\) at Kilby Labs](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016336) | Dallas, TX | 🎓 3.0+ GPA | Nov 19 |
 | Trimble Inc | [Workplace Experience Data and Automation Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Workplace-Experience-Data-and-Automation-Intern_R58488-1) | US - CO, Westminster | ⚠ unverified | Nov 19 |
 | Vertiv | [AI Intern \(Summer 2027\)](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286620) | Huntsville, AL |  | Nov 19 |
-| Airbnb | [Software Engineering Intern \(BS/MS\)](https://careers.airbnb.com/positions/8360478?gh_jid=8360478) | San Francisco, CA | ⚠ unverified | Nov 18 |
 | Analog Devices | [Digital Design Engineering Intern - Summer 2027](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-TX-Austin-Plaza-on-the-Lake/Digital-Design-Engineering-Intern---Summer-2027_R268548) | US, TX, Austin, Plaza on the Lake | ⚠ unverified | Nov 18 |
 | Analog Devices | [Embedded Software Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-TX-Austin-Plaza-on-the-Lake/Embedded-Software-Engineer-Intern_R269548) | US, TX, Austin, Plaza on the Lake |  | Nov 18 |
 | Analog Devices | [Information Technology Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Information-Technology-Intern_R269552) | US, MA, Wilmington |  | Nov 18 |
@@ -116,9 +109,7 @@
 | HP | [Software and Engineering Intern Roles - Imaging and Print](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1)<br><sub>“This opportunity is intended for conversion to a full-time role that will not offer work authorization sponsorship in the future \(full-time…”</sub> | Corvallis, OR | 🛂❌ no sponsor<br>⚠ unverified | Nov 18 |
 | KLA | [Software Applications Engineering Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337) | Milpitas, CA |  | Nov 18 |
 | Marsh McLennan | [Data Science Intern](https://mmc.wd1.myworkdayjobs.com/careers/job/Raleigh---Sugar-Bush/Data-Science-Intern_R_373306)<br><sub>“Legal work authorization to work in the U.S. on a permanent and ongoing basis without the need for sponsorship now or in the future”</sub> | Raleigh - Sugar Bush | 🛂❌ no sponsor | Nov 18 |
-| NBCUniversal | [NBC Sports Programming Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000162407064-nbc-sports-programming-internships-summer-2027)<br><sub>“For further clarification, candidates currently on any student or exchange visa \(e.g. F-1 CPT, F-1 OPT, J-1, M-1\) are not eligible to apply…”</sub> | Stamford, CT | 🛂❌ no sponsor<br>🚫 no CPT/OPT<br>🎓 3.0+ GPA<br>⚠ unverified | Nov 18 |
 | Samsung Semiconductor | [Intern, Architecture Research Engineer \(Agentic AI Workload Characterization\)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003) | San Jose, CA |  | Nov 18 |
-| Samsung Semiconductor | [Intern, LLM Inference Acceleration Architecture \(Distributed Memory-Centric Accelerators\)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208641003) | San Jose, CA | ⚠ unverified | Nov 18 |
 | Samsung Semiconductor | [Intern, SSD Firmware Engineer](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003) | San Jose, CA |  | Nov 18 |
 | State Street | [AI Engineering Intern - Full-time Internship \(Jan - June 2027\)](https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273) | Cambridge, MA | ⚠ unverified | Nov 18 |
 | State Street | [AI Security &amp; Cybersecurity, Technology Intern - Full-time Internship \(Jan -June 2027\)](https://statestreet.wd1.myworkdayjobs.com/Global/job/Austin-Texas/AI-Security---Cybersecurity--Technology-Intern---Full-time-Internship--Jan--June-2027-_R-801284) | Austin, TX | ⚠ unverified | Nov 18 |
@@ -129,10 +120,8 @@
 | Toyota Research Institute | [Robotics Intern, Program Management and Operations](https://jobs.lever.co/tri/b2bed6be-16bd-48ee-ba71-215307fa2ab8) | Cambridge, MA |  | Nov 18 |
 | Zillow | [Applied Scientist \(Economics\) Intern](https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/Applied-Scientist--Economics--Intern_P751642-1) | Seattle-WA-2nd Ave | ⚠ unverified | Nov 18 |
 | Zillow | [Data Science Intern](https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/Data-Science-Intern_P751677-1) | Seattle-WA-2nd Ave | ⚠ unverified | Nov 18 |
-| Amazon | [Software Development Engineer Intern - Artificial General Intelligence \(Summer 2027\)](https://www.amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027) | Sunnyvale, CA | ⚠ unverified | Nov 17 |
 | Amgen | [Grad Intern - Quantitative Pharmacology \(Summer 2027\)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Grad-Intern---Quantitative-Pharmacology--Summer-2027-_R-261804) | US - California - South San Francisco |  | Nov 17 |
 | Anduril Industries | [2027 Machine Learning Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5274037007?gh_jid=5274037007)<br><sub>“Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required…”</sub> | Santa Ana, CA | 🗽 citizens | Nov 17 |
-| Anduril Industries | [2027 Product Data Quality Co-op](https://boards.greenhouse.io/andurilindustries/jobs/5273039007?gh_jid=5273039007)<br><sub>“Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required…”</sub> | Santa Ana, CA | 🗽 citizens<br>🔄 co-op<br>⚠ unverified | Nov 17 |
 | Bose Corporation | [Data Science Co-Op \(NLP &amp; GenAI\)](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Data-Science-Co-Op--NLP---GenAI-_R29251) | US, MA - Framingham | 🔄 co-op | Nov 17 |
 | Fermilab | [Quantum Computing Internship for Physics Undergraduates Program \(QCIPU\) - Summer 2027](https://fermilab.wd5.myworkdayjobs.com/FermilabCareers/job/Batavia/Quantum-Computing-Internship-for-Physics-Undergraduates-Program--QCIPU----Summer-2027_R_010003) | Batavia |  | Nov 17 |
 | Hewlett Packard Enterprise | [HPE Labs - AI Enablement Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---AI-Enablement-Intern_1217939) | Milpitas, CA |  | Nov 17 |
@@ -158,10 +147,21 @@
 | BorgWarner | [Software Test Intern](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Software-Test-Intern_R2026-4385-1) | Auburn Hills - Michigan - | ⚠ unverified | Nov 16 |
 | Burns Engineering | [Software Engineering Intern - Summer 2027](https://www.burns-group.com/careers/current-openings/?gh_jid=4467848009) | Pittsburgh, PA |  | — |
 | CACI | [Software Engineering Co-op/Intern - Summer 2027](https://searchcareers.caci.com/careers/job/1443154261084-software-engineering-co-op-intern-summer-2027-rochester-ny-us) | Rochester, NY | 🔄 co-op | — |
+| Carnegie Mellon University | [AI Engineer Intern - Mission Innovation Lab \(Summer 2027\)](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364)<br><sub>“· You will be subject to a background check and must be eligible to work in the United States without Visa sponsorship.”</sub> | Pittsburgh, PA | 🛂❌ no sponsor | Nov 16 |
+| Cirrus Logic | [2027 Internship - Design Verification Engineer](https://jobs.eu.lever.co/cirrus/c71a6365-31c7-4ba1-bdc4-9f2df1fc483e) | Chandler, AZ |  | — |
+| Cirrus Logic | [2027 Internship - Digital Design Engineer](https://jobs.eu.lever.co/cirrus/0310fbd1-a2a8-4c0f-a842-86e05ae7d98e) | Chandler, AZ |  | — |
+| Cirrus Logic | [2027 Internship - Embedded Software Test Engineer](https://jobs.eu.lever.co/cirrus/db51b041-8f20-48e0-af08-be71201a8175) | Austin, TX |  | — |
+| Cirrus Logic | [2027 Internship - Formal Verification Engineer](https://jobs.eu.lever.co/cirrus/533c9938-3d35-48a6-b08b-1dd1675d2bdf) | Austin, TX |  | — |
+| Cirrus Logic | [2027 Internship - Validation Engineer](https://jobs.eu.lever.co/cirrus/89813bb2-94fb-42f6-aec2-03154cfde027) | Austin, TX |  | — |
+| Constellation Brands | [Intern, Data and AI Enablement](https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers/job/Rochester-New-York/Intern--Data-and-AI-Enablement_R-41721) | Rochester, NY |  | Nov 16 |
+| Constellation Brands | [Intern, Data Science](https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers/job/Rochester-New-York/Intern--Data-Science_R-41527) | Rochester, NY |  | Nov 16 |
+| Corning | [Engineering Data Analyst Intern - Summer 2027](https://corningjobs.corning.com/job/Keller-Engineering-Data-Analyst-Intern-Summer-2027-TX-76248/1437049900/) | Keller, TX |  | — |
+| Corning | [Science &amp; Technology - HPC DevOps Engineer Intern - Summer 2027](https://corningjobs.corning.com/job/Corning-Science-&-Technology-HPC-DevOps-Engineer-Intern-Summer-2027-NY-14831/1448743700/) | City of Corning, NY |  | — |
+| Direct Supply | [Software Engineer Intern](https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/Software-Engineer-Intern_REQ-2026-2559) | Milwaukee, WI |  | Nov 16 |
 
-<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="5" data-total="17">
+<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="5" data-total="16">
 
-[‹ Prev](INTERNSHIPS-4.md) [1](INTERNSHIPS.md) … [4](INTERNSHIPS-4.md) **5** [6](INTERNSHIPS-6.md) … [17](INTERNSHIPS-17.md) [Next ›](INTERNSHIPS-6.md)
+[‹ Prev](INTERNSHIPS-4.md) [1](INTERNSHIPS.md) … [4](INTERNSHIPS-4.md) **5** [6](INTERNSHIPS-6.md) … [16](INTERNSHIPS-16.md) [Next ›](INTERNSHIPS-6.md)
 
 </div>
 
