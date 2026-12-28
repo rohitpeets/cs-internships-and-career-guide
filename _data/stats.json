@@ -1,26 +1,26 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-27",
   "laptop_updated": "2026-12-27",
-  "internships": 2311,
-  "new_grad": 117,
-  "early": 7,
-  "new_week": 82,
-  "total": 2435,
+  "internships": 1844,
+  "new_grad": 103,
+  "early": 4,
+  "new_week": 91,
+  "total": 1951,
   "boards": 1083,
   "tracks": {
-    "software": 925,
-    "embedded": 86,
-    "hardware": 152,
-    "security": 197,
-    "it": 321,
-    "data": 754,
-    "gov": 343
+    "software": 765,
+    "embedded": 78,
+    "hardware": 103,
+    "security": 159,
+    "it": 262,
+    "data": 584,
+    "gov": 220
   },
   "terms": {
-    "co_op": 136,
-    "fall": 8,
-    "spring": 90,
+    "co_op": 103,
+    "fall": 4,
+    "spring": 72,
     "part_time": 2
   },
-  "unverified": 667
+  "unverified": 153
 }
