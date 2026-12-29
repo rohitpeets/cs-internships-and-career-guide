@@ -1,6 +1,6 @@
 # Software
 
-[⬅ Back to the main page](./) · 737 open · page 6 of 7 · updated 2026-12-28
+[⬅ Back to the main page](./) · 736 open · page 6 of 7 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="6" data-total="7">
 
@@ -40,11 +40,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (666)
+## Internships (665)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| PIMCO | [2027 Summer Intern - Technology Analyst, Software Engineering](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Austin-TX-USA/XMLNAME-2027-Summer-Intern---Technology-Analyst--Software-Engineering_R106745) | Austin, TX | 🧪 OA<br>🎓 3.5+ GPA<br>⏳ 60+ days | Aug 18 |
 | ITW | [Software Engineering Intern - PWS](https://itw.wd5.myworkdayjobs.com/External/job/Appleton-822-Comm/Software-Engineering-Intern---PWS_JR9516) | Appleton-822 Comm | ⚠ unverified<br>⏳ 60+ days | Aug 17 |
 | Freeform | [Software Engineering Intern \(Summer 2027\)](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7872198003) | Los Angeles, CA \(On-site\) | ⏳ 60+ days | Aug 14 |
 | Amazon | [Automation Engineer Intern, \(Nationwide\) - Summer 2027](https://www.amazon.jobs/en/jobs/10501526/automation-engineer-intern-nationwide-summer-2027)<br><sub>“Please note we are not able to provide sponsorship now or in the future for these positions.”</sub> | Mt Juliet, TN | 🛂❌ no sponsor<br>⏳ 60+ days | Aug 13 |
@@ -169,6 +168,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Palantir Technologies | [Software Engineer, New Grad - Privacy &amp; Civil Liberties Engineering](https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90) | New York, NY | ⏳ 60+ days | Jun 25 |
 | Palantir Technologies | [Forward Deployed Software Engineer, New Grad - Intel, US Government](https://jobs.lever.co/palantir/fbca0358-083a-4222-bdbb-3bd729b48382)<br><sub>“What We Require: Active Full Scope Poly level US security clearance.”</sub> | Washington, D.C. | 🔒 clearance<br>⏳ 60+ days | Jun 15 |
 | Anduril Industries | [2027 Early Career Software Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5162263007?gh_jid=5162263007)<br><sub>“Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required…”</sub> | Atlanta, Georgia, United States; Boston, Mass… | 🗽 citizens<br>⏳ 60+ days | Jun 11 |
+| Quantiq | [Software Developer- New Graduate](https://job-boards.greenhouse.io/quantiq/jobs/4280650009) | Austin, TX | ⏳ 60+ days | Jun 11 |
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="6" data-total="7">
 

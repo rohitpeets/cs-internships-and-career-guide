@@ -1,6 +1,6 @@
 # Hardware and chips
 
-[⬅ Back to the main page](./) · 128 open · page 1 of 2 · updated 2026-12-28
+[⬅ Back to the main page](./) · 129 open · page 1 of 2 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="track-hardware" data-page="1" data-total="2">
 
@@ -40,10 +40,11 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (124)
+## Internships (125)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Renesas Electronics | [Intern Verification Engineer](https://jobs.smartrecruiters.com/RenesasElectronics/744000169204869-intern-verification-engineer) | Lviv, UA |  | Dec 29 |
 | Booz Allen | [Hardware Test Engineer Intern](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869)<br><sub>“Ability to obtain a Secret clearance”</sub> | Rome, NY | 🔒 secret | Dec 23 |
 | Micron Technology | [Intern - AI Hardware and Memory Systems](https://micron.wd1.myworkdayjobs.com/External/job/Folsom-CA/Intern---AI-Hardware-and-Memory-Systems_JR111017) | Folsom, CA |  | Dec 23 |
 | Analog Devices | [Design Verification Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Design-Verification-Engineering-Intern_R267990-1) | US, AZ, Chandler, East Elliot |  | Dec 22 |
@@ -163,7 +164,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Base Power Company | [Hardware Technical Program Management Intern](https://jobs.ashbyhq.com/base-power/c6228333-5f84-4363-9a3a-fd1dfb8ad1a2) | Austin, TX | ⏳ 60+ days | Aug 25 |
 | Analog Devices | [Digital Design Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-NC-Durham/Digital-Design-Engineer-Intern_R265298) | US, NC, Durham | ⚠ unverified<br>⏳ 60+ days | Aug 24 |
 | SpaceX | [Spring 2027 Silicon Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8636134002?gh_jid=8636134002)<br><sub>“ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a \(i\) U.S. citizen or national, \(ii\) U.S. lawful, per…”</sub> | Flexible - Any SpaceX Site | 📜 ITAR<br>🎓 3.5+ GPA<br>🔄 co-op<br>🌱 spring<br>⏳ 60+ days | Aug 3 |
-| SpaceX | [Summer 2027 Silicon Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621763002?gh_jid=8621763002)<br><sub>“ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a \(i\) U.S. citizen or national, \(ii\) U.S. lawful, per…”</sub> | Flexible - Any SpaceX Site | 📜 ITAR<br>🎓 3.5+ GPA<br>🔄 co-op<br>⏳ 60+ days | Aug 3 |
 
 <div class="pager-bar" markdown="1" data-stem="track-hardware" data-page="1" data-total="2">
 

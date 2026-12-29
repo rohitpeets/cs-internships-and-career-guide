@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1844 open · page 1 of 16 · updated 2026-12-28
+[⬅ Back to the main page](./) · 1843 open · page 1 of 16 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="1" data-total="16">
 
@@ -38,6 +38,7 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Renesas Electronics | [Intern Verification Engineer](https://jobs.smartrecruiters.com/RenesasElectronics/744000169204869-intern-verification-engineer) | Lviv, UA |  | Dec 29 |
 | Walmart | [Summer 2027 Corporate Intern: APD Automation Engineer](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170)<br><sub>“IMMIGRATION SPONSORSHIP IS NOT AVAILABLE FOR THIS ROLE”</sub> | \(USA\) Together Building AR Bentonville Home O… | 🛂❌ no sponsor | Dec 27 |
 | Bosch Group | [Digital Projects &amp; Analytics Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168893289-digital-projects-analytics-intern) | Beograd, RS |  | Dec 24 |
 | Cummins | [Information Technology Co-op Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444399) | Columbus, IN | 🎓 2.5+ GPA<br>🔄 co-op | Dec 24 |
@@ -46,7 +47,6 @@
 | Cummins | [Technical Information Systems Summer Internship Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444488) | Columbus, IN | 🎓 2.5+ GPA | Dec 24 |
 | Fox Corporation | [Summer 2027 FOX Technology Internship Program - Los Angeles, CA](https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Summer-2027-FOX-Technology-Internship-Program---Los-Angeles--CA_R50033966) | Los Angeles, CA |  | Dec 24 |
 | General Dynamics Information Technology | [Summer 2027 Cloud Services Internship](https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Chantilly/Summer-2027-Cloud-Services-Internship_RQ233855-1)<br><sub>“Sponsorship is not available for this role.”</sub> | USA VA Chantilly | 🛂❌ no sponsor<br>🗽 citizens | Dec 24 |
-| Intuitive | [AI Research Intern](https://jobs.smartrecruiters.com/Intuitive/744000168821019-ai-research-intern) | Sunnyvale, CA | ⚠ unverified | Dec 24 |
 | JLL | [Data Center Engineering &amp; Project Management Summer 2027 Internship - Bear, DE](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Bear-DE/Data-Center-Engineering---Project-Management-Summer-2027-Internship---Bear--DE_REQ556266-1)<br><sub>“This position does not provide visa sponsorship.”</sub> | Bear, DE | 🛂❌ no sponsor | Dec 24 |
 | Adobe | [2027 Intern - GTM AI Engineer Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) | San Jose |  | Dec 23 |
 | ASML | [Internship- Chandler CS DUV / EUV](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Chandler-AZ-USA/Internship--Chandler-CS-DUV---EUV_J-00357416) | Chandler, AZ |  | Dec 23 |

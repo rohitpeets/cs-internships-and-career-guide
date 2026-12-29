@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1844 open · page 13 of 16 · updated 2026-12-28
+[⬅ Back to the main page](./) · 1843 open · page 13 of 16 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="13" data-total="16">
 
@@ -38,7 +38,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| KLA | [Algorithm Engineering Intern \(AI, Computer Vision &amp; Software Engineering\)](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Algorithm-Engineering-Intern--AI--Computer-Vision---Software-Engineering-_2641392-2) | Milpitas, CA | ⏳ 60+ days | Sep 22 |
 | KLA | [Software Engineering Intern \(C++, Unix\)](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325-1) | Milpitas, CA | ⏳ 60+ days | Sep 22 |
 | Tanium | [Security Engineering Intern](https://job-boards.greenhouse.io/tanium/jobs/8176398) | Durham, NC \(Hybrid\) | 🎓 3.5+ GPA<br>⏳ 60+ days | Sep 22 |
 | Tencent | [IT Operations Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/IT-Operations-Intern_R108176-2) | US-California-Palo Alto | ⏳ 60+ days | Sep 22 |
@@ -158,6 +157,7 @@
 | Hearst | [Software Engineering Intern](https://eevd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2027455) | Indianapolis, IN | 🎓 3.4+ GPA<br>⏳ 60+ days | Sep 10 |
 | Ketjen | [Ketjen Summer 2027 Data Science Internship](https://albemarle.wd5.myworkdayjobs.com/KetjenExternal/job/Houston-Texas-United-States-of-America/Ketjen-Summer-2027-Data-Science-Internship_REQ-31411) | Houston, TX | 🎓 3.0+ GPA<br>⚠ unverified<br>⏳ 60+ days | Sep 10 |
 | National Information Solutions Cooperative | [Intern - Technical \(IT\) Services](https://job-boards.greenhouse.io/testnisc/jobs/8192033) | Lake Saint Louis, MO | ⏳ 60+ days | Sep 10 |
+| National Information Solutions Cooperative | [Intern - Technical \(IT\) Services](https://job-boards.greenhouse.io/testnisc/jobs/8192097) | Cedar Rapids, IA | ⏳ 60+ days | Sep 10 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="13" data-total="16">
 

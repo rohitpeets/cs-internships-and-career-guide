@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1844 open · page 2 of 16 · updated 2026-12-28
+[⬅ Back to the main page](./) · 1843 open · page 2 of 16 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="2" data-total="16">
 
@@ -97,7 +97,7 @@
 | ASML | [Internship - Diagnostics and Data Intelligence](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Austin-TX-USA/Internship---Diagnostics-and-Data-Intelligence_J-00361195) | Austin, TX |  | Dec 15 |
 | Blattner | [IT Help Desk Intern](https://blattner.wd5.myworkdayjobs.com/BlattnerCompany/job/Avon-MN/IT-Help-Desk-Intern_R9125)<br><sub>“Blattner is not able to sponsor H-1B visas or permanent residency for this or any position.”</sub> | Avon, MN | 🛂❌ no sponsor | Dec 15 |
 | CACI International | [Application Developer Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/External/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149)<br><sub>“Minimum Clearance Required to Start: Secret”</sub> | King George, VA | 🔒 secret | Dec 15 |
-| City of New York | [IT Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017447536-it-intern) | New York City, NY |  | Dec 15 |
+| City of New York | [IT Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017447536-it-intern) | New York City, NY | ⚠ unverified | Dec 15 |
 | CVS Health | [Analytics Consulting Services Corporate Internship – Summer 2027 \(Undergraduate\)](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Northbrook/Analytics-Consulting-Services-Corporate-Internship---Summer-2027--Undergraduate-_R1110959)<br><sub>“Work visa sponsorship is not available for this role.”</sub> | IL - Northbrook | 🛂❌ no sponsor | Dec 15 |
 | CVS Health | [Innovation &amp; Technology Internship-Software Engineering:Platform &amp; Applications-Summer2027 Undergrad](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AZ---Scottsdale/Innovation-Technology-Internship-Software-Engineering--Platform---Applications-Summer-2027-Undergrad_R1081193)<br><sub>“Work visa sponsorship is not available for this role.”</sub> | AZ - Scottsdale | 🛂❌ no sponsor | Dec 15 |
 | CVS Health | [Medicare Business Analytics Corporate Internship – Summer 2027 \(Undergraduate\)](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Medicare-Business-Analytics-Corporate-Internship---Summer-2027--Undergraduate-_R1052378)<br><sub>“Work visa sponsorship is not available for this role.”</sub> | CT - Hartford | 🛂❌ no sponsor | Dec 15 |

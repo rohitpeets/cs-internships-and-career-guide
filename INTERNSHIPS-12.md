@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1844 open · page 12 of 16 · updated 2026-12-28
+[⬅ Back to the main page](./) · 1843 open · page 12 of 16 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="12" data-total="16">
 
@@ -38,7 +38,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Federal Reserve System | [Summer 2027 Intern-Computer Science and Software Engineering](https://rb.wd5.myworkdayjobs.com/FRS/job/Chicago-IL/Summer-2027-Intern-Computer-Science-and-Software-Engineering_R-0000033637)<br><sub>“Applicants must be currently authorized to work in the United States without the need for visa sponsorship now or in the future.”</sub> | Chicago, IL | 🛂❌ no sponsor<br>⏳ 60+ days | Oct 1 |
 | Federal Reserve System | [Summer 2027 Intern-Cybersecurity and Information Security](https://rb.wd5.myworkdayjobs.com/FRS/job/Chicago-IL/Summer-2027-Intern-Cybersecurity-and-Information-Security_R-0000033612-1)<br><sub>“Applicants must be currently authorized to work in the United States without the need for visa sponsorship now or in the future.”</sub> | Chicago, IL | 🛂❌ no sponsor<br>⏳ 60+ days | Oct 1 |
 | Federal Reserve System | [Summer 2027 Intern-Data Science and Business Analytics](https://rb.wd5.myworkdayjobs.com/FRS/job/Chicago-IL/Summer-2027-Intern-Data-Science-and-Business-Analytics_R-0000033609)<br><sub>“Applicants must be currently authorized to work in the United States without the need for visa sponsorship now or in the future.”</sub> | Chicago, IL | 🛂❌ no sponsor<br>⏳ 60+ days | Oct 1 |
 | Federal Reserve System | [Summer 2027 Intern-Networking and Computer Engineering](https://rb.wd5.myworkdayjobs.com/FRS/job/Chicago-IL/Summer-2027-Intern-Networking-and-Computer-Engineering_R-0000033610)<br><sub>“Applicants must be currently authorized to work in the United States without the need for visa sponsorship now or in the future.”</sub> | Chicago, IL | 🛂❌ no sponsor<br>⏳ 60+ days | Oct 1 |
@@ -158,6 +157,7 @@
 | Gordon Food Service | [Identity Analyst IT Internship](https://gfs.wd5.myworkdayjobs.com/usjobs-gen-gfs/job/Wyoming-Michigan/Identity-Analyst-IT-Internship_R-57499-1) | Wyoming, MI | 🎓 3.0+ GPA<br>⚠ unverified<br>⏳ 60+ days | Sep 22 |
 | Idaho National Laboratory | [Computer Security Research Intern - Summer 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2092) | Idaho Falls, ID | 🎓 3.0+ GPA<br>⏳ 60+ days | Sep 22 |
 | Idaho National Laboratory | [Cyber Security Research Intern - Summer 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2093) | Idaho Falls, ID | 🎓 3.0+ GPA<br>⏳ 60+ days | Sep 22 |
+| KLA | [Algorithm Engineering Intern \(AI, Computer Vision &amp; Software Engineering\)](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Algorithm-Engineering-Intern--AI--Computer-Vision---Software-Engineering-_2641392-2) | Milpitas, CA | ⏳ 60+ days | Sep 22 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="12" data-total="16">
 

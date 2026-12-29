@@ -1,6 +1,6 @@
 # Software
 
-[⬅ Back to the main page](./) · 737 open · page 7 of 7 · updated 2026-12-28
+[⬅ Back to the main page](./) · 736 open · page 7 of 7 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="7" data-total="7">
 
@@ -44,7 +44,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Quantiq | [Software Developer- New Graduate](https://job-boards.greenhouse.io/quantiq/jobs/4280650009) | Austin, TX | ⏳ 60+ days | Jun 11 |
 | Sigma Computing | [Software Engineer \(New Grad Program\)](https://job-boards.greenhouse.io/sigmacomputing/jobs/7690411003)<br><sub>“Visa sponsorship is not available for our new grad positions”</sub> | San Francisco, CA and New York City, NY | 🛂❌ no sponsor<br>⏳ 60+ days | Apr 6 |
 | Aquatic Capital Management | [Quantitative Researcher, Early Career](https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489150002) | Chicago; NY | ⏳ 60+ days | Apr 1 |
 | Palantir Technologies | [Software Engineer, New Grad - Infrastructure](https://jobs.lever.co/palantir/7d75bed5-45d8-4876-840a-2d92ea79c98d)<br><sub>“Active US Security clearance, or eligibility and willingness to obtain a US Security clearance.”</sub> | Palo Alto, CA | 🔒 clearance<br>⏳ 60+ days | Aug 19 |

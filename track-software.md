@@ -1,6 +1,6 @@
 # Software
 
-[⬅ Back to the main page](./) · 737 open · page 1 of 7 · updated 2026-12-28
+[⬅ Back to the main page](./) · 736 open · page 1 of 7 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="1" data-total="7">
 
@@ -40,7 +40,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (666)
+## Internships (665)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|

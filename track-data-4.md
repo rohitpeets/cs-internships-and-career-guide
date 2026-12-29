@@ -1,6 +1,6 @@
 # Data and ML
 
-[⬅ Back to the main page](./) · 583 open · page 4 of 5 · updated 2026-12-28
+[⬅ Back to the main page](./) · 582 open · page 4 of 5 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="4" data-total="5">
 
@@ -40,11 +40,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (574)
+## Internships (573)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Hive Financial Systems | [Analytics Internship 2027](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5277475007) | Atlanta, GA | ⏳ 60+ days | Oct 27 |
 | Mercor | [Research Engineer Intern - Environments, Data and Post-Training](https://jobs.ashbyhq.com/mercor/049bd532-6fb7-4ae6-85a1-788dd31a14ca) | San Francisco | ⏳ 60+ days | Oct 27 |
 | Nissan Motor Corporation | [AI Intern - Summer 2027 - Dallas, TX or Franklin, TN](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Irving-Texas---United-States-of-America/AI-Intern---Summer-2027---Dallas--TX-or-Franklin--TN_R00214219) | Irving, Texas - | 🎓 3.0+ GPA<br>⏳ 60+ days | Oct 27 |
 | Procter &amp; Gamble | [Analytics &amp; Insights Internship \(m/f/d\)](https://pg.wd5.myworkdayjobs.com/1000/job/Schwalbach-Am-Taunus/Analytics---Insights-Internship--m-f-d-_R000150319) | Schwalbach Am Taun | 🧪 OA<br>⚠ unverified<br>⏳ 60+ days | Oct 27 |
@@ -107,7 +106,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Nissan Motor Corporation | [Machine Learning Research Perception Intern - Spring 2027 - Santa Clara, CA](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Santa-Clara-California---United-States-of-America/Machine-Learning-Research-Perception-Intern---Spring-2027---Santa-Clara--CA_R00215332) | Santa Clara, California - | 🎓 3.0+ GPA<br>🌱 spring<br>⏳ 60+ days | Oct 14 |
 | Nissan Motor Corporation | [Machine Learning Research Prediction and Planning Intern - Spring 2027 - Santa Clara, CA](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Santa-Clara-California---United-States-of-America/Machine-Learning-Research-Prediction-and-Planning-Intern---Spring-2027---Santa-Clara--CA_R00214262) | Santa Clara, California - | 🎓 3.0+ GPA<br>🌱 spring<br>⚠ unverified<br>⏳ 60+ days | Oct 14 |
 | Simbe Robotics | [Computer Vision / Applied AI Intern — Summer 2027](https://jobs.lever.co/SimbeRobotics/d8e862ca-212d-4a88-af74-de400b0c6bf8) | San Francisco Bay Area | ⏳ 60+ days | Oct 14 |
-| Simbe Robotics | [Data Analytics &amp; Data Science Intern — Spring &amp; Summer 2027](https://jobs.lever.co/SimbeRobotics/96ee45fb-f094-4751-a43d-3e376f32667f) | San Francisco Bay Area | 🌱 spring<br>⏳ 60+ days | Oct 14 |
+| Simbe Robotics | [Data Analytics &amp; Data Science Intern — Summer 2027](https://jobs.lever.co/SimbeRobotics/96ee45fb-f094-4751-a43d-3e376f32667f) | San Francisco Bay Area | ⏳ 60+ days | Oct 14 |
 | Bose Corporation | [Audio Machine Learning Co-op](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Co-op_R29274) | US, MA - Framingham | 🔄 co-op<br>⏳ 60+ days | Oct 13 |
 | FieldAI | [Robotics Research, Embodied AI Intern \(Spring &amp; Summer 2027\)](https://jobs.lever.co/field-ai/ef35c537-b864-479f-9dbe-b30429ac7704) | Irvine, CA | 🌱 spring<br>⏳ 60+ days | Oct 13 |
 | ServiceNow | [AI Engineering - Assoc Software Engineer Internships - Summer 2027 \(Bachelors\)](https://jobs.smartrecruiters.com/ServiceNow/744000155345889-ai-engineering-assoc-software-engineer-internships-summer-2027-bachelors-) | Santa Clara, CA | ⚠ unverified<br>⏳ 60+ days | Oct 13 |
@@ -164,6 +163,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Pacific Life | [Summer 2027 Data Engineering Internship](https://pacificlife.wd1.myworkdayjobs.com/PacificLifeCareers/job/Newport-Beach-CA-700/Summer-2027-Data-Engineering-Internship_R17828) | Newport Beach CA-700 | ⏳ 60+ days | Sep 25 |
 | Clearwater Analytics | [Data Management &amp; Reporting Intern](https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Data-Management---Reporting-Intern_R12095) | Office - NY | ⏳ 60+ days | Sep 23 |
 | KLA | [Algorithm Engineering Intern \(AI, Computer Vision &amp; Software Engineering\)](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Algorithm-Engineering-Intern--AI--Computer-Vision---Software-Engineering-_2641392-2) | Milpitas, CA | ⏳ 60+ days | Sep 22 |
+| Tencent | [Site Reliability Engineer \(SRE\) Intern — AI Infrastructure](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Site-Reliability-Engineer--SRE--Intern---AI-Infrastructure_R108158-1) | US-California-Palo Alto | ⚠ unverified<br>⏳ 60+ days | Sep 22 |
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="4" data-total="5">
 

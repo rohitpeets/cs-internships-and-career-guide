@@ -1,6 +1,6 @@
 # Software
 
-[⬅ Back to the main page](./) · 737 open · page 2 of 7 · updated 2026-12-28
+[⬅ Back to the main page](./) · 736 open · page 2 of 7 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="2" data-total="7">
 
@@ -40,7 +40,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (666)
+## Internships (665)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
@@ -132,7 +132,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Direct Supply | [Software Engineer Intern](https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/Software-Engineer-Intern_REQ-2026-2559) | Milwaukee, WI |  | Nov 16 |
 | DwyerOmega | [Software Engineering Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4640548) | Westerville, OH |  | — |
 | Eaton | [Internship Program: Digital Integrated Solutions Engineer](https://eaton.eightfold.ai/careers/job/687238085352-internship-program-digital-integrated-solutions-engineer-moon-township-pennsylvania-usa-15108) | Littleton, CO |  | — |
-| Huntington Ingalls Industries | [Software Engineer Intern \(Multiple Levels\) - 30069](https://jobs.hii-tsd.com/job/Columbia%2C-MD-Software-Engineer-Intern-%28Multiple-Levels%29-30069-Mary/1425423000/) | Columbia, MD |  | — |
+| Huntington Ingalls Industries | [Software Engineer Intern \(Multiple Levels\) - 30069](https://jobs.hii-tsd.com/job/Columbia%2C-MD-Software-Engineer-Intern-%28Multiple-Levels%29-30069-Mary/1425423000/) | Columbia, MD | ⚠ unverified | — |
 | Infleqtion | [Summer 2027 Internship - Quantum Software \(QSW\)](https://jobs.workable.com/view/dYzgxY7wmFJihiibcmCfAB/summer-2027-internship---quantum-software-%28qsw%29-in-chicago-at-infleqtion) | Chicago, IL |  | — |
 | Meta | [Software Engineering Intern](https://www.metacareers.com/profile/job_details/1952991802037374/) | Menlo Park, CA |  | — |
 | MetLife | [2027 METx Global Technology Internship Program](https://www.metlifecareers.com/en_US/ml/JobDetail/2027-METx-Global-Technology-Internship-Program/20701) | Tampa, FL |  | — |

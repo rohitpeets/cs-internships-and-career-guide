@@ -1,6 +1,6 @@
 # Software
 
-[⬅ Back to the main page](./) · 737 open · page 3 of 7 · updated 2026-12-28
+[⬅ Back to the main page](./) · 736 open · page 3 of 7 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="3" data-total="7">
 
@@ -40,7 +40,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (666)
+## Internships (665)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
@@ -103,14 +103,13 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Software Engineering Institute / Carnegie Mellon University | [Full-Stack Software Development Intern](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Full-Stack-Software-Development-Intern_2025287-2)<br><sub>“You will be subject to a background check and must be eligible to work in the United States without Visa sponsorship.”</sub> | Pittsburgh, PA | 🛂❌ no sponsor | Oct 30 |
 | Zoox | [Software Engineer Intern, Software Platforms &amp; Product \[Summer 2027\]](https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520) | Foster City, CA |  | Oct 30 |
 | Zoox | [Software Engineer Intern, Software Systems \[Summer 2027\]](https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20) | Foster City, CA |  | Oct 30 |
-| Chatham Financial | [2027 Software Engineering Intern](https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Kennett-Square/XMLNAME-2027-Software-Engineering-Intern_R-100348) | Kennett Square |  | Oct 29 |
-| Emerson | [Software Engineering Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010840)<br><sub>“Authorized to work in the United States without sponsorship now or in the future.”</sub> | Austin, TX | 🛂❌ no sponsor<br>⚠ unverified | Oct 29 |
-| Great American Insurance Group | [Extreme Programming Engineer Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Extreme-Programming-Engineer-Intern---Summer-2027_R9821) | Cincinnati, OH \(USA\) |  | Oct 29 |
-| Interco | [Paid Internship -- Software Development -- React](https://jobs.smartrecruiters.com/Interco/744000158581114-paid-internship-software-development-react-)<br><sub>“As a matter of company policy, Interco does not sponsor employment visas or hire from outside of the USA, nor does the company sponsor candi…”</sub> | St. Louis, MO | 🛂❌ no sponsor<br>⚠ unverified | Oct 29 |
-| KLA | [Software Engineer Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineer-Intern_2642721) | Milpitas, CA | ⚠ unverified | Oct 29 |
-| Toyota Research Institute | [Human Interactive Driving Research Intern, Perception for Driving at the Limits](https://jobs.lever.co/tri/33c33641-756d-4cd1-8238-0100af2224b8) | Los Altos, CA |  | Oct 29 |
-| Toyota Research Institute | [Robotics Intern, Human-Machine Interaction Research](https://jobs.lever.co/tri/16336213-1880-482f-87d0-b15fa4141047) | Los Altos, CA |  | Oct 29 |
-| Two Six Technologies | [Systems Software Engineering Intern](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004)<br><sub>“US Citizenship is required due to the nature of our work.”</sub> | Arlington, VA | 🗽 citizens<br>⚠ unverified | Oct 29 |
+| Chatham Financial | [2027 Software Engineering Intern](https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Kennett-Square/XMLNAME-2027-Software-Engineering-Intern_R-100348) | Kennett Square | ⏳ 60+ days | Oct 29 |
+| Emerson | [Software Engineering Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010840)<br><sub>“Authorized to work in the United States without sponsorship now or in the future.”</sub> | Austin, TX | 🛂❌ no sponsor<br>⚠ unverified<br>⏳ 60+ days | Oct 29 |
+| Great American Insurance Group | [Extreme Programming Engineer Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Extreme-Programming-Engineer-Intern---Summer-2027_R9821) | Cincinnati, OH \(USA\) | ⏳ 60+ days | Oct 29 |
+| Interco | [Paid Internship -- Software Development -- React](https://jobs.smartrecruiters.com/Interco/744000158581114-paid-internship-software-development-react-)<br><sub>“As a matter of company policy, Interco does not sponsor employment visas or hire from outside of the USA, nor does the company sponsor candi…”</sub> | St. Louis, MO | 🛂❌ no sponsor<br>⚠ unverified<br>⏳ 60+ days | Oct 29 |
+| KLA | [Software Engineer Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineer-Intern_2642721) | Milpitas, CA | ⚠ unverified<br>⏳ 60+ days | Oct 29 |
+| Toyota Research Institute | [Human Interactive Driving Research Intern, Perception for Driving at the Limits](https://jobs.lever.co/tri/33c33641-756d-4cd1-8238-0100af2224b8) | Los Altos, CA | ⏳ 60+ days | Oct 29 |
+| Toyota Research Institute | [Robotics Intern, Human-Machine Interaction Research](https://jobs.lever.co/tri/16336213-1880-482f-87d0-b15fa4141047) | Los Altos, CA | ⏳ 60+ days | Oct 29 |
 | Allegion | [Summer Intern - Software Systems Engineering](https://allegion.wd5.myworkdayjobs.com/careers/job/Golden-CO/Summer-Intern---Software-Systems-Engineering_JR37395-1)<br><sub>“The company does not intend to provide sponsorship for employment visa status \(e.g., H-1B, TN, etc.\) for this employment position.”</sub> | Golden, CO | 🛂❌ no sponsor<br>⏳ 60+ days | Oct 28 |
 | Allegion | [Summer Intern – Software Engineering – Quality Assurance](https://allegion.wd5.myworkdayjobs.com/careers/job/Golden-CO/Summer-Intern---Software-Engineering---Quality-Assurance_JR37472-1)<br><sub>“The company does not intend to provide sponsorship for employment visa status \(e.g., H-1B, TN, etc.\) for this employment position.”</sub> | Golden, CO | 🛂❌ no sponsor<br>⏳ 60+ days | Oct 28 |
 | Garda Capital Partners | [Software Engineer Intern \(C\#\)](https://job-boards.greenhouse.io/gardacp/jobs/6238021004) | Wayzata, MN | ⏳ 60+ days | Oct 28 |
@@ -164,6 +163,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Assurant | [Summer 2027 Intern: Software Engineering Intern](https://assurant.wd1.myworkdayjobs.com/Assurant_Careers/job/Atlanta-GA/Summer-2027-Intern--Software-Engineering-Intern_R-115727-1) | Atlanta, GA | ⏳ 60+ days | Oct 20 |
 | Buildertrend | [Enterprise Technology Intern](https://buildertrend.wd108.myworkdayjobs.com/External_Careers/job/Omaha-NE/Enterprise-Technology-Intern_JR-000491) | Omaha, NE | ⚠ unverified<br>⏳ 60+ days | Oct 20 |
 | Greystone | [Salesforce Developer Intern - Summer 2027](https://greyco.wd108.myworkdayjobs.com/GTI/job/New-York-NY/Summer-2027---Salesforce-Developer-Intern_JR0000144) | New York, NY | ⏳ 60+ days | Oct 20 |
+| onsemi | [Spring 2027 - Top Drain TFET for HV AND GPU enabled atomistic simulations Internship](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2503967) | Gresham, OR | 🌱 spring<br>⚠ unverified<br>⏳ 60+ days | Oct 20 |
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="3" data-total="7">
 

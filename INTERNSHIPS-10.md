@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1844 open · page 10 of 16 · updated 2026-12-28
+[⬅ Back to the main page](./) · 1843 open · page 10 of 16 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="10" data-total="16">
 
@@ -38,7 +38,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Hewlett Packard Enterprise | [Embedded Software Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Roseville-California-United-States-of-America/Embedded-Software-Engineering-Intern_1214088) | Roseville, CA | ⏳ 60+ days | Oct 20 |
 | Humble Robotics | [Embedded Software Engineer, 2027 Internship](https://jobs.lever.co/humble-robotics/8d1fb5d7-9b07-4fac-8c39-e395dca7f2b3) | San Francisco | ⏳ 60+ days | Oct 20 |
 | Hunkemöller | [Internship IT - Analytics Engineering](https://hkm.wd3.myworkdayjobs.com/Hunkemoller_External_Career_Site/job/Headquarters-International/Internship-IT---Analytics-Engineering_JR78659) | Headquarters International | ⚠ unverified<br>⏳ 60+ days | Oct 20 |
 | Hunkemöller | [Internship IT - Technology Enablement](https://hkm.wd3.myworkdayjobs.com/Hunkemoller_External_Career_Site/job/Headquarters-International/Internship-IT---Technology-Enablement_JR78662) | Headquarters International | ⚠ unverified<br>⏳ 60+ days | Oct 20 |
@@ -112,7 +111,7 @@
 | Rockwell Automation | [Co-op, Hardware Development Engineer \(Jan - July 2027\)](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mayfield-Heights-Ohio-United-States/Co-op--Hardware-Development-Engineer--Jan---July-2027-_R26-6638)<br><sub>“We will not sponsor individuals for employment visas for this internship.”</sub> | Mayfield Heights, OH | 🛂❌ no sponsor<br>🔄 co-op<br>⏳ 60+ days | Oct 14 |
 | Rockwell Automation | [Co-op, Hardware Development Engineer \(June - Dec 2027\)](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mayfield-Heights-Ohio-United-States/Co-op--Hardware-Development-Engineer--June---Dec-2027-_R26-6891)<br><sub>“We will not sponsor individuals for employment visas for this internship.”</sub> | Mayfield Heights, OH | 🛂❌ no sponsor<br>🔄 co-op<br>⏳ 60+ days | Oct 14 |
 | Simbe Robotics | [Computer Vision / Applied AI Intern — Summer 2027](https://jobs.lever.co/SimbeRobotics/d8e862ca-212d-4a88-af74-de400b0c6bf8) | San Francisco Bay Area | ⏳ 60+ days | Oct 14 |
-| Simbe Robotics | [Data Analytics &amp; Data Science Intern — Spring &amp; Summer 2027](https://jobs.lever.co/SimbeRobotics/96ee45fb-f094-4751-a43d-3e376f32667f) | San Francisco Bay Area | 🌱 spring<br>⏳ 60+ days | Oct 14 |
+| Simbe Robotics | [Data Analytics &amp; Data Science Intern — Summer 2027](https://jobs.lever.co/SimbeRobotics/96ee45fb-f094-4751-a43d-3e376f32667f) | San Francisco Bay Area | ⏳ 60+ days | Oct 14 |
 | Tenstorrent University Jobs | [Systems Intern - Validation, Software, Design, Architecture &amp; Packaging \(USA\)](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5264424007) | Austin, Texas, United States; Santa Clara, CA | ⏳ 60+ days | Oct 14 |
 | 7-Eleven | [IT Field Manager Intern](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/IT-Field-Manager-Intern_R26_5975) | SSC Irving TX | ⏳ 60+ days | Oct 13 |
 | AeroVironment | [Summer 2027 Autonomy &amp; Robotics Engineering Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Summer-2027-Autonomy---Robotics-Engineering-Intern_8556)<br><sub>“ITAR Requirement: This position requires access to information that is subject to compliance with the International Traffic Arms Regulations…”</sub> | Simi Valley, CA | 📜 ITAR<br>🎓 3.0+ GPA<br>⚠ unverified<br>⏳ 60+ days | Oct 13 |
@@ -139,7 +138,7 @@
 | Phelps Health | [IT Technical Support Intern](https://phelpshealth.wd5.myworkdayjobs.com/Phelps/job/Phelps-Health-Hospital/IT-Technical-Support-Intern_JR103836) | Phelps Health Hospital | ⏳ 60+ days | Oct 13 |
 | Schweitzer Engineering Laboratories \(SEL\) | [Software Engineer Intern](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Spokane-Valley/Software-Engineer-Intern_2026-21231) | Washington - Spokane Valley | ⏳ 60+ days | Oct 13 |
 | ServiceNow | [AI Engineering - Assoc Software Engineer Internships - Summer 2027 \(Bachelors\)](https://jobs.smartrecruiters.com/ServiceNow/744000155345889-ai-engineering-assoc-software-engineer-internships-summer-2027-bachelors-) | Santa Clara, CA | ⚠ unverified<br>⏳ 60+ days | Oct 13 |
-| Simbe Robotics | [Robot Software Engineer Intern — Spring &amp; Summer 2027](https://jobs.lever.co/SimbeRobotics/d91f42b9-50b8-4b5f-8daf-00281d7dd61c) | San Francisco Bay Area | 🌱 spring<br>⏳ 60+ days | Oct 13 |
+| Simbe Robotics | [Robot Software Engineer Intern — Summer 2027](https://jobs.lever.co/SimbeRobotics/d91f42b9-50b8-4b5f-8daf-00281d7dd61c) | San Francisco Bay Area | ⏳ 60+ days | Oct 13 |
 | Skydio | [Software Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/79fdda46-4ff5-42c7-b208-55f2084cdb8c) | San Mateo, CA | ⏳ 60+ days | Oct 13 |
 | The Toro Company | [IBP ISC Data Management Intern - The Toro Company](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/IBP-ISC-Data-Management-Intern---The-Toro-Company_JR17609)<br><sub>“We are unable to sponsor or take over sponsorship of a school/employment or any other visa, regardless of expiration date, now or in the fut…”</sub> | Bloomington, MN | 🛂❌ no sponsor<br>⚠ unverified<br>⏳ 60+ days | Oct 13 |
 | The Toro Company | [IT Business Analyst Intern - Ditch Witch](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Perry-OK/IT-Business-Analyst-Intern---Ditch-Witch_JR17608)<br><sub>“We are unable to sponsor or take over sponsorship of a school/employment or any other visa, regardless of expiration date, now or in the fut…”</sub> | Perry, OK | 🛂❌ no sponsor<br>⚠ unverified<br>⏳ 60+ days | Oct 13 |
@@ -158,6 +157,7 @@
 | Hewlett Packard Enterprise | [Product software development - Internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Product-software-development---Internship_1213045) | Aguadilla, Puerto Rico, Puerto Rico | ⏳ 60+ days | Oct 12 |
 | Hewlett Packard Enterprise | [VLSI Design Verification Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/VLSI-Design-Verification-Intern_1213399) | Ft. Collins, CO | ⏳ 60+ days | Oct 12 |
 | Hewlett Packard Enterprise | [VLSI Logic Design Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/VLSI-Logic-Design-Intern_1213411) | Chippewa Falls, WI | ⏳ 60+ days | Oct 12 |
+| Hewlett Packard Enterprise | [VLSI Logic Design Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/VLSI-Logic-Design-Intern_1213412) | Ft. Collins, CO | ⏳ 60+ days | Oct 12 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="10" data-total="16">
 

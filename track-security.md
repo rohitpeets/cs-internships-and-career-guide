@@ -1,6 +1,6 @@
 # Security
 
-[⬅ Back to the main page](./) · 157 open · page 1 of 2 · updated 2026-12-28
+[⬅ Back to the main page](./) · 157 open · page 1 of 2 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="track-security" data-page="1" data-total="2">
 
@@ -129,7 +129,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Carnegie Mellon University | [Cyber Range Development Intern](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Cyber-Range-Development-Intern_2025291)<br><sub>“You will be subject to a background check and must be eligible to work in the United States without Visa sponsorship.”</sub> | Pittsburgh, PA | 🛂❌ no sponsor | Oct 30 |
 | Salesforce | [Summer 2027 Intern - Software Engineer \(Security/Government\)](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1)<br><sub>“\*\*This candidate must be a U.S. citizen \(U.S. born or naturalized\) operating on U.S. Soil who does not hold dual citizenship and has the abi…”</sub> | California - San Francisco | 🗽 citizens<br>🔒 public trust | Oct 30 |
 | Software Engineering Institute / Carnegie Mellon University | [Cyber Range Development Intern](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Cyber-Range-Development-Intern_2025291-1)<br><sub>“You will be subject to a background check and must be eligible to work in the United States without Visa sponsorship.”</sub> | Pittsburgh, PA | 🛂❌ no sponsor | Oct 30 |
-| Health Care Service Corporation | [Early Careers - Cybersecurity Operations Intern](https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/IL---Chicago/Early-Careers---Cybersecurity-Operations-Intern_R0059508)<br><sub>“Unrestricted authorization to work in the United States; sponsorship is not available for this role.”</sub> | IL - Chicago | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>⚠ unverified | Oct 29 |
+| Health Care Service Corporation | [Early Careers - Cybersecurity Operations Intern](https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/IL---Chicago/Early-Careers---Cybersecurity-Operations-Intern_R0059508)<br><sub>“Unrestricted authorization to work in the United States; sponsorship is not available for this role.”</sub> | IL - Chicago | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>⚠ unverified<br>⏳ 60+ days | Oct 29 |
 | HP | [Software Product Security Intern - HP IQ](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Software-Product-Security-Intern---HP-IQ_UNI4810-2) | San Francisco, CA | ⏳ 60+ days | Oct 28 |
 | Regeneron | [2027 Summer Intern IT, Digital Enablement &amp; Information Security](https://regeneron.wd1.myworkdayjobs.com/US_Only_University_Relations_Career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-IT--Digital-Enablement---Information-Security_R52561) | TARRYTOWN | ⏳ 60+ days | Oct 28 |
 | Highmark Health | [Summer 2027 Cyber Risk Management Analyst Undergraduate Intern](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Camp-Hill-PA-17011-Center-Street-Building-1B/Summer-2027-Cyber-Risk-Management-Analyst-Undergraduate-Intern_J286841)<br><sub>“At this time, we do not offer visa sponsorship for this role.”</sub> | Camp Hill PA, 17011, Center Street Building 1… | 🛂❌ no sponsor<br>⏳ 60+ days | Oct 26 |

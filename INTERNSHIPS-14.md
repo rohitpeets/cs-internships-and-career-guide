@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1844 open · page 14 of 16 · updated 2026-12-28
+[⬅ Back to the main page](./) · 1843 open · page 14 of 16 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="14" data-total="16">
 
@@ -38,7 +38,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| National Information Solutions Cooperative | [Intern - Technical \(IT\) Services](https://job-boards.greenhouse.io/testnisc/jobs/8192097) | Cedar Rapids, IA | ⏳ 60+ days | Sep 10 |
 | National Information Solutions Cooperative \(NISC\) | [Intern - Technical \(IT\) Services](https://job-boards.greenhouse.io/nisc/jobs/8191366) | Any NISC Location | ⏳ 60+ days | Sep 10 |
 | SK hynix memory solutions America Inc | [Software Engineer Intern](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4402959009) | San Jose | ⏳ 60+ days | Sep 10 |
 | Tanium | [Software Engineering Intern – Summer 2027](https://job-boards.greenhouse.io/tanium/jobs/8181017) | Durham, NC \(Hybrid\); Walnut Creek, CA \(Hybrid… | 🎓 3.5+ GPA<br>⏳ 60+ days | Sep 10 |
@@ -158,6 +157,7 @@
 | Amazon | [ASIC Engineer Intern, Annapurna Labs - 2027](https://www.amazon.jobs/en/jobs/10517535/asic-engineer-intern-annapurna-labs-2027) | Cupertino, CA | ⏳ 60+ days | Aug 27 |
 | Amazon | [Cloud Hardware Development Engineer Intern, Annapurna Labs - 2027](https://www.amazon.jobs/en/jobs/10517649/cloud-hardware-development-engineer-intern-annapurna-labs-2027) | Austin, TX | ⏳ 60+ days | Aug 27 |
 | Amazon | [Software Development Engineer Intern, Annapurna Labs - 2027](https://www.amazon.jobs/en/jobs/10517567/software-development-engineer-intern-annapurna-labs-2027) | Cupertino, CA | ⏳ 60+ days | Aug 27 |
+| Ambarella | [DFT Engineer Intern](https://ambarella.wd108.myworkdayjobs.com/Ambarella/job/US-Headquarters/DFT-Engineer-Intern_JR100360) | US Headquarters | ⏳ 60+ days | Aug 27 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="14" data-total="16">
 

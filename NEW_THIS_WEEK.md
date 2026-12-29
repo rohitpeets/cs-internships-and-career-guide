@@ -1,6 +1,6 @@
 # 🆕 New this week
 
-[⬅ Back to the main page](./) · 92 posted in the last 7 days · updated 2026-12-28
+[⬅ Back to the main page](./) · 67 posted in the last 7 days · updated 2026-12-29
 
 **Click a job title to open the company's application page.**
 
@@ -32,6 +32,7 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Renesas Electronics | [Intern Verification Engineer](https://jobs.smartrecruiters.com/RenesasElectronics/744000169204869-intern-verification-engineer) | Lviv, UA |  | Dec 29 |
 | Walmart | [Summer 2027 Corporate Intern: APD Automation Engineer](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170)<br><sub>“IMMIGRATION SPONSORSHIP IS NOT AVAILABLE FOR THIS ROLE”</sub> | \(USA\) Together Building AR Bentonville Home O… | 🛂❌ no sponsor | Dec 27 |
 | Bosch Group | [Digital Projects &amp; Analytics Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168893289-digital-projects-analytics-intern) | Beograd, RS |  | Dec 24 |
 | Cummins | [Information Technology Co-op Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444399) | Columbus, IN | 🎓 2.5+ GPA<br>🔄 co-op | Dec 24 |
@@ -39,7 +40,6 @@
 | Cummins | [Technical Information Systems - Co-Op Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444436) | Columbus, IN | 🎓 2.5+ GPA<br>🔄 co-op | Dec 24 |
 | Fox Corporation | [Summer 2027 FOX Technology Internship Program - Los Angeles, CA](https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Summer-2027-FOX-Technology-Internship-Program---Los-Angeles--CA_R50033966) | Los Angeles, CA |  | Dec 24 |
 | General Dynamics Information Technology | [Summer 2027 Cloud Services Internship](https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Chantilly/Summer-2027-Cloud-Services-Internship_RQ233855-1)<br><sub>“Sponsorship is not available for this role.”</sub> | USA VA Chantilly | 🛂❌ no sponsor<br>🗽 citizens | Dec 24 |
-| Intuitive | [AI Research Intern](https://jobs.smartrecruiters.com/Intuitive/744000168821019-ai-research-intern) | Sunnyvale, CA | ⚠ unverified | Dec 24 |
 | JLL | [Data Center Engineering &amp; Project Management Summer 2027 Internship - Bear, DE](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Bear-DE/Data-Center-Engineering---Project-Management-Summer-2027-Internship---Bear--DE_REQ556266-1)<br><sub>“This position does not provide visa sponsorship.”</sub> | Bear, DE | 🛂❌ no sponsor | Dec 24 |
 | Adobe | [2027 Intern - GTM AI Engineer Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) | San Jose |  | Dec 23 |
 | ASML | [Internship- Chandler CS DUV / EUV](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Chandler-AZ-USA/Internship--Chandler-CS-DUV---EUV_J-00357416) | Chandler, AZ |  | Dec 23 |
@@ -86,28 +86,7 @@
 | Signet Jewelers | [Developer Intern](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731) | Support Center - Akron, OH |  | Dec 22 |
 | TD SYNNEX | [AI Pioneer Internship Program / Summer 2027](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324)<br><sub>“This role does not include employer immigration sponsorship or VISA support.”</sub> | Greenville, SC | 🛂❌ no sponsor<br>🗽 citizens | Dec 22 |
 | Uline | [Database Administrator Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Database-Administrator-Internship---Summer-2027_R268538) | Pleasant Prairie, WI |  | Dec 22 |
-| Airbus | [Summer Internship - Digital/AI Transformation](https://ag.wd3.myworkdayjobs.com/Airbus/job/Herndon-Area-VA/Summer-Internship---Digital-AI-Transformation_JR10437881) | Herndon Area, VA |  | Dec 21 |
-| Amentum | [Entry Level Software Engineer](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0148259)<br><sub>“Note: US Citizenship is required to maintain a Secret”</sub> | US-VA-Dahlgren | 🗽 citizens | Dec 21 |
-| ASML | [Internship - Software Engineer](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361) | Wilton, CT |  | Dec 21 |
-| AtkinsRéalis | [Water Infrastructure Engineering Intern - Summer 2027](https://slihrms.wd3.myworkdayjobs.com/Careers/job/USMIEscanaba3500-Ludington-Street/Water-Infrastructure-Engineering-Intern---Summer-2027_R-174190-1) | US.MI.Escanaba.3500 Ludington Street |  | Dec 21 |
-| Booz Allen | [Software Engineer Intern](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Software-Engineer-Intern_R0255712)<br><sub>“Ability to obtain a Secret clearance”</sub> | McLean, VA | 🔒 secret | Dec 21 |
-| Cisco | [Site Reliability Engineer I \(Intern\) - United States](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867) | RTP, NC |  | Dec 21 |
-| Excellus BCBS | [College Intern - Spring 2027 - Telecommunications Team](https://lthc.wd1.myworkdayjobs.com/ExcellusBCBSCareers/job/Rochester/College-Intern---Spring-2027---Telecommunications-Team_JR104522-2) | Rochester | 🌱 spring | Dec 21 |
-| Genentech | [2027 Summer Intern - AI Foundational Research \(AIBT, DELTA\)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Foundational-Research--AIBT--DELTA-_202612-132642-1) | South San Francisco |  | Dec 21 |
-| Genentech | [2027 Summer Intern - Roche/Genentech AI for Drug Discovery, Small Molecule Team](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-Genentech-AI-for-Drug-Discovery--Small-Molecule-Team_202612-132649-1) | South San Francisco |  | Dec 21 |
-| General Dynamics Information Technology | [GDIT Summer Internship Program – Summer 2027 Data Analytics Associate Internship](https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1)<br><sub>“Data Analytics, Data Visualization, Microsoft Excel, Microsoft Power BI, Microsoft Power Query Certifications: None Experience: 1 + years of…”</sub> | USA VA Falls Church | 🗽 citizens | Dec 21 |
-| Hilb Group | [Benefits Analytics Intern](https://hilbgroup.wd5.myworkdayjobs.com/HG-Careers/job/Hunt-Valley-MD/Benefits-Analytics-Intern_JR100866) | Hunt Valley MD |  | Dec 21 |
-| Insulet Corporation | [Intern, Product Analytics: June-August 2027 \(Hybrid\)](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171)<br><sub>“Candidates must have authorization to work in the U.S. without current or future sponsorship needs.”</sub> | US - MA | 🛂❌ no sponsor | Dec 21 |
-| ITW | [Software Consultant- Summer 2027 Intern](https://itw.wd5.myworkdayjobs.com/External/job/Remote-TX---Job-Posting-Location-Only/Software-Consultant--Summer-2027-Intern_JR11778) | Remote TX - Job Posting Location Only | 🌐 remote | Dec 21 |
-| KLA | [Software Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Intern_2642700) | Milpitas, CA |  | Dec 21 |
-| Leidos | [Entry Level Radar Signal Processing Engineer](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Entry-Level-Radar-Signal-Processing-Engineer_R-00199648) | Huntsville, AL |  | Dec 21 |
-| Micron Technology | [Intern - Advanced TEM Analysis for Semiconductor Characterization](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Advanced-TEM-Analysis-for-Semiconductor-Characterization-Intern---Summer-2027_JR120911) | Boise, ID - Main Site |  | Dec 21 |
-| Micron Technology | [Intern - SPG Operations/AI](https://micron.wd1.myworkdayjobs.com/External/job/Longmont-MAX--Office-CO/Intern---SPG-Operations-AI_JR119437) | Longmont-MAX- Office, CO |  | Dec 21 |
-| Moog Inc | [Intern, Computer Science](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Torrance-CA/Intern--Computer-Science_R-26-19819) | Torrance, CA | 🎓 3.0+ GPA | Dec 21 |
-| Netsmart | [Software Engineer Intern \(Summer 2027 Internship\)](https://ntst.wd1.myworkdayjobs.com/Careers/job/Overland-Park-KS/Software-Engineer-Intern--Summer-2027-Internship-_R015667)<br><sub>“Netsmart does not provide work visa sponsorship for this position.”</sub> | Overland Park, KS | 🛂❌ no sponsor | Dec 21 |
-| Nissan Motor Corporation | [Customer Loyalty Data Analytics Intern - Franklin, TN - Summer 2027](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433) | Franklin, Tennessee - | 🎓 3.0+ GPA | Dec 21 |
-| Signify | [Digitalization, Data &amp; AI Intern – Quality &amp; Operations](https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Valladolid/Digitalization--Data---AI-Intern---Quality---Operations_367255) | Valladolid |  | Dec 21 |
 
-_92 postings were posted this week. This list shows up to 3 per company; the rest are in the [internships](INTERNSHIPS.md) and [new grad](NEW_GRAD.md) lists._
+_67 postings were posted this week. This list shows up to 3 per company; the rest are in the [internships](INTERNSHIPS.md) and [new grad](NEW_GRAD.md) lists._
 
 _Listings and tags are generated automatically from employers' postings and can be wrong or out of date. Always read the full posting._

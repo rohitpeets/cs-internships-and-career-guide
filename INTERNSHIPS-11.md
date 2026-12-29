@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1844 open · page 11 of 16 · updated 2026-12-28
+[⬅ Back to the main page](./) · 1843 open · page 11 of 16 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="11" data-total="16">
 
@@ -38,7 +38,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Hewlett Packard Enterprise | [VLSI Logic Design Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/VLSI-Logic-Design-Intern_1213412) | Ft. Collins, CO | ⏳ 60+ days | Oct 12 |
 | KLA | [Algorithm Engineering Intern \(GPU/CUDA\)](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Algorithm-Engineering-Intern--GPU-CUDA-_2642044) | Milpitas, CA | ⏳ 60+ days | Oct 12 |
 | Life Fitness | [Android Software Intern](https://lifefitness.wd1.myworkdayjobs.com/searchLFN/job/Schaumburg-IL/Android-Software-Intern_JR-025277) | Schaumburg, IL | 🎓 3.5+ GPA<br>⚠ unverified<br>⏳ 60+ days | Oct 12 |
 | Life Fitness | [Embedded Software Intern](https://lifefitness.wd1.myworkdayjobs.com/searchLFN/job/Schaumburg-IL/Embedded-Software-Intern_JR-025276) | Schaumburg, IL | 🎓 3.5+ GPA<br>⚠ unverified<br>⏳ 60+ days | Oct 12 |
@@ -158,6 +157,7 @@
 | DMA - DuCharme, McMillen &amp; Associates, Inc | [IT Quality Assurance Intern - Spring 2027](https://dmainc.wd5.myworkdayjobs.com/DMA/job/Lisle-IL/IT-Quality-Assurance-Intern---Spring-2027_REQ656) | Lisle, IL | 🌱 spring<br>⚠ unverified<br>⏳ 60+ days | Oct 1 |
 | DMA - DuCharme, McMillen &amp; Associates, Inc | [IT Quality Assurance Intern - Summer 2027](https://dmainc.wd5.myworkdayjobs.com/DMA/job/Lisle-IL/IT-Quality-Assurance-Intern---Summer-2027_REQ657) | Lisle, IL | ⏳ 60+ days | Oct 1 |
 | Federal Reserve System | [Summer 2027 Intern-Cloud Engineering](https://rb.wd5.myworkdayjobs.com/FRS/job/Chicago-IL/Summer-2027-Intern-Cloud-Engineering_R-0000033614)<br><sub>“Applicants must be currently authorized to work in the United States without the need for visa sponsorship now or in the future.”</sub> | Chicago, IL | 🛂❌ no sponsor<br>⏳ 60+ days | Oct 1 |
+| Federal Reserve System | [Summer 2027 Intern-Computer Science and Software Engineering](https://rb.wd5.myworkdayjobs.com/FRS/job/Chicago-IL/Summer-2027-Intern-Computer-Science-and-Software-Engineering_R-0000033637)<br><sub>“Applicants must be currently authorized to work in the United States without the need for visa sponsorship now or in the future.”</sub> | Chicago, IL | 🛂❌ no sponsor<br>⏳ 60+ days | Oct 1 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="11" data-total="16">
 

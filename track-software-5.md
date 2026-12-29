@@ -1,6 +1,6 @@
 # Software
 
-[⬅ Back to the main page](./) · 737 open · page 5 of 7 · updated 2026-12-28
+[⬅ Back to the main page](./) · 736 open · page 5 of 7 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="5" data-total="7">
 
@@ -40,11 +40,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (666)
+## Internships (665)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Synchrony | [UConn Stamford Digital Technology Center Intern - Spring 2027](https://synchronyfinancial.wd5.myworkdayjobs.com/University/job/Stamford-Hub/UConn-Stamford-Digital-Technology-Center-Intern---Spring-2027_2602659)<br><sub>“We will not sponsor individuals for employment visas, now or in the future, for this job opening.”</sub> | Stamford Hub | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🌱 spring<br>⏳ 60+ days | Sep 24 |
 | Synchrony | [UConn Stamford Digital Technology Center Intern - Summer 2027](https://synchronyfinancial.wd5.myworkdayjobs.com/University/job/Stamford-Hub/UConn-Stamford-Digital-Technology-Center-Intern---Summer-2027_2602661)<br><sub>“We will not sponsor individuals for employment visas, now or in the future, for this job opening.”</sub> | Stamford Hub | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>⏳ 60+ days | Sep 24 |
 | Voloridge Investment Management | [Quantitative Trading Intern 2027](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4405530009) | Jupiter, FL | ⏳ 60+ days | Sep 24 |
 | Bracket Bot Inc | [Robotics Engineering Intern](https://jobs.ashbyhq.com/bracket-bot/aecb5cb3-a96b-4ba8-863d-a1ad45414086) | San Francisco | ⏳ 60+ days | Sep 23 |
@@ -164,6 +163,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | HP | [Enterprise Operations Software Internship](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Enterprise-Operations-Software-Internship_3167271-2)<br><sub>“This opportunity is intended for conversion to a full-time role that will not offer work authorization sponsorship in the future \(full-time…”</sub> | Spring, TX | 🛂❌ no sponsor<br>⏳ 60+ days | Aug 21 |
 | LPL Financial Holdings | [Intern 2027- Platform Engineer](https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Platform-Engineer_R-052920-1) | Fort Mill/Charlotte | ⏳ 60+ days | Aug 18 |
 | LPL Financial Holdings | [Intern 2027- Software Engineer](https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/Summer-Intern-2027--Software-Engineer_R-052921) | Fort Mill/Charlotte | ⏳ 60+ days | Aug 18 |
+| PIMCO | [2027 Summer Intern - Technology Analyst, Software Engineering](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Austin-TX-USA/XMLNAME-2027-Summer-Intern---Technology-Analyst--Software-Engineering_R106745) | Austin, TX | 🧪 OA<br>🎓 3.5+ GPA<br>⏳ 60+ days | Aug 18 |
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="5" data-total="7">
 

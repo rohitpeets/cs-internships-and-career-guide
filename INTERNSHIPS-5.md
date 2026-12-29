@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1844 open · page 5 of 16 · updated 2026-12-28
+[⬅ Back to the main page](./) · 1843 open · page 5 of 16 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="5" data-total="16">
 
@@ -72,7 +72,7 @@
 | onsemi | [Spring 2027 - AI &amp; Data Analytics Intern](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2507010) | Scottsdale, AZ | 🌱 spring<br>⚠ unverified | Nov 20 |
 | Ralliant | [Software Design Engineer Intern \(Summer 2027\)](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11154)<br><sub>“Note that US Citizenship is not required for most positions.”</sub> | Beaverton, OR | 🗽 citizens<br>⚠ unverified | Nov 20 |
 | Ralliant | [Software Engineering \(AI Building\) Intern \(Summer 2027\)](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11324) | Beaverton, OR |  | Nov 20 |
-| Resultant | [Data &amp; Analytics Consultant Intern - Summer 2027 \(Hybrid in Indianapolis\)](https://jobs.smartrecruiters.com/Resultant/744000162782371-data-analytics-consultant-intern-summer-2027-hybrid-in-indianapolis-)<br><sub>“Expectation of 3 days in office per week at a minimum. ﻿﻿Must be legally authorized to work in the United States for any employer without sp…”</sub> | Indianapolis, IN | 🛂❌ no sponsor | Nov 20 |
+| Resultant | [Data &amp; Analytics Consultant Intern - Summer 2027 \(Hybrid in Indianapolis\)](https://jobs.smartrecruiters.com/Resultant/744000162782371-data-analytics-consultant-intern-summer-2027-hybrid-in-indianapolis-)<br><sub>“Expectation of 3 days in office per week at a minimum. ﻿﻿Must be legally authorized to work in the United States for any employer without sp…”</sub> | Indianapolis, IN | 🛂❌ no sponsor<br>⚠ unverified | Nov 20 |
 | ServiceNow | [Security Software Engineer Intern](https://jobs.smartrecruiters.com/ServiceNow/744000162827365-security-software-engineer-intern) | Kirkland, WA | ⚠ unverified | Nov 20 |
 | State Street | [State Street Product Team - Data Intelligence - 2027 Summer Internship](https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/State-Street-Product-Team---Data-Intelligence---2027-Summer-Internship_R-801340) | Cambridge, MA | ⚠ unverified | Nov 20 |
 | The Aerospace Corporation | [2027 Software Systems Engineer and Acquisition Grad Intern](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Software-Systems-Engineer-and-Acquisition-Grad-Intern_R017175)<br><sub>“Active security clearance”</sub> | El Segundo, CA | 🔒 clearance<br>🎓 3.0+ GPA<br>⚠ unverified | Nov 20 |

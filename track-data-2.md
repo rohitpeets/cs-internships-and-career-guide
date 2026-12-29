@@ -1,6 +1,6 @@
 # Data and ML
 
-[⬅ Back to the main page](./) · 583 open · page 2 of 5 · updated 2026-12-28
+[⬅ Back to the main page](./) · 582 open · page 2 of 5 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="2" data-total="5">
 
@@ -40,11 +40,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (574)
+## Internships (573)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Bristol Myers Squibb | [Summer Intern – AI for Single-Cell &amp; Spatial Genomics in Neurodegeneration](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Seattle-400-Dexter---WA---US/Summer-Intern---AI-for-Single-Cell---Spatial-Genomics-in-Neurodegeneration_R1609308)<br><sub>“Candidates must have work authorization that does not require sponsorship now or in the future.”</sub> | Seattle 400 Dexter - WA - | 🛂❌ no sponsor | Dec 7 |
 | KLA | [AI/ML Engineering Intern – Model Evaluation, Scalability &amp; Agentic AI](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389) | Milpitas, CA |  | Dec 7 |
 | RTX | [Statistics &amp; Data Analytics Intern - Summer 2027](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089)<br><sub>“U.S. Citizen, U.S. Person, or Immigration Status Requirements: U.S. citizenship is required, as only U.S. citizens are authorized to access…”</sub> | US-CT-EAST HARTFORD-ETC \~ 400 Main St \~ BLDG… | 🗽 citizens<br>🎓 3.0+ GPA | Dec 6 |
 | Seven Research | [Machine Learning Engineer - Summer Intern](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) | NY |  | Dec 5 |
@@ -124,7 +123,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Great American Insurance Group | [Desktop AI Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Desktop-AI-Intern---Summer-2027_R9817) | Cincinnati, OH \(USA\) |  | Nov 20 |
 | MSD | [2027 Future Talent Program - Data, AI, and Genome Sciences, Precision Genetics - Co-op](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---California---South-San-Francisco-Grand-Ave/XMLNAME-2027-Future-Talent-Program---Data--AI--and-Genome-Sciences--Precision-Genetics---Co-op_R427119) | USA - California - South San Francisco \(Grand… | 🔄 co-op<br>⚠ unverified | Nov 20 |
 | onsemi | [Spring 2027 - AI &amp; Data Analytics Intern](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2507010) | Scottsdale, AZ | 🌱 spring<br>⚠ unverified | Nov 20 |
-| Resultant | [Data &amp; Analytics Consultant Intern - Summer 2027 \(Hybrid in Indianapolis\)](https://jobs.smartrecruiters.com/Resultant/744000162782371-data-analytics-consultant-intern-summer-2027-hybrid-in-indianapolis-)<br><sub>“Expectation of 3 days in office per week at a minimum. ﻿﻿Must be legally authorized to work in the United States for any employer without sp…”</sub> | Indianapolis, IN | 🛂❌ no sponsor | Nov 20 |
+| Resultant | [Data &amp; Analytics Consultant Intern - Summer 2027 \(Hybrid in Indianapolis\)](https://jobs.smartrecruiters.com/Resultant/744000162782371-data-analytics-consultant-intern-summer-2027-hybrid-in-indianapolis-)<br><sub>“Expectation of 3 days in office per week at a minimum. ﻿﻿Must be legally authorized to work in the United States for any employer without sp…”</sub> | Indianapolis, IN | 🛂❌ no sponsor<br>⚠ unverified | Nov 20 |
 | State Street | [State Street Product Team - Data Intelligence - 2027 Summer Internship](https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/State-Street-Product-Team---Data-Intelligence---2027-Summer-Internship_R-801340) | Cambridge, MA | ⚠ unverified | Nov 20 |
 | UMB Bank | [AI Intern](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/AI-Intern_R-9796)<br><sub>“Work Visa sponsorship is not available for this position.”</sub> | Kansas City MO | 🛂❌ no sponsor | Nov 20 |
 | Applied Materials | [Summer 2027 Data Analyst Intern- Bachelor's \(Santa Clara, CA\)](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652) | Santa Clara,CA |  | Nov 19 |
@@ -164,6 +163,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Meta | [Data Engineer Intern, Product Analytics \(Summer 2027\)](https://www.metacareers.com/profile/job_details/1373603594867455/) | Menlo Park, CA |  | — |
 | Meta | [Data Scientist Intern, Product Analytics \(Summer 2027\)](https://www.metacareers.com/profile/job_details/1633096478817942/) | Menlo Park, CA |  | — |
 | Meta | [Research Scientist Intern, Robotics](https://www.metacareers.com/profile/job_details/1471718241508516/) | Burlingame, CA |  | — |
+| Regeneron | [2027 Summer Intern Workplace Strategy &amp; Planning Analytics](https://regeneron.wd1.myworkdayjobs.com/US_Only_University_Relations_Career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154) | TARRYTOWN |  | Nov 16 |
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="2" data-total="5">
 

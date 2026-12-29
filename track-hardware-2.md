@@ -1,6 +1,6 @@
 # Hardware and chips
 
-[⬅ Back to the main page](./) · 128 open · page 2 of 2 · updated 2026-12-28
+[⬅ Back to the main page](./) · 129 open · page 2 of 2 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="track-hardware" data-page="2" data-total="2">
 
@@ -40,10 +40,11 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (124)
+## Internships (125)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| SpaceX | [Summer 2027 Silicon Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621763002?gh_jid=8621763002)<br><sub>“ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a \(i\) U.S. citizen or national, \(ii\) U.S. lawful, per…”</sub> | Flexible - Any SpaceX Site | 📜 ITAR<br>🎓 3.5+ GPA<br>🔄 co-op<br>⏳ 60+ days | Aug 3 |
 | HPR | [FPGA Engineering Intern - Summer 2027](https://job-boards.greenhouse.io/hyannisportresearch/jobs/7822801003)<br><sub>“Please note: HPR currently does not currently provide employment sponsorship”</sub> | Needham, MA | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>⏳ 60+ days | Jul 31 |
 | Base Power Company | [Hardware Engineering Intern](https://jobs.ashbyhq.com/base-power/f22cee0e-55d9-42cd-806e-1c1fc7217770) | Austin, TX | ⏳ 60+ days | May 21 |
 | Etched | [DFT Intern](https://jobs.ashbyhq.com/Etched/5f1f5739-3b58-467c-b351-ff183c94d96d) | San Jose | ⏳ 60+ days | Apr 13 |

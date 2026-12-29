@@ -1,6 +1,6 @@
 # Data and ML
 
-[⬅ Back to the main page](./) · 583 open · page 5 of 5 · updated 2026-12-28
+[⬅ Back to the main page](./) · 582 open · page 5 of 5 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="5" data-total="5">
 
@@ -40,11 +40,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (574)
+## Internships (573)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Tencent | [Site Reliability Engineer \(SRE\) Intern — AI Infrastructure](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Site-Reliability-Engineer--SRE--Intern---AI-Infrastructure_R108158-1) | US-California-Palo Alto | ⚠ unverified<br>⏳ 60+ days | Sep 22 |
 | AutoZone | [AutoZone 2027 Summer Internship – Data Science](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155461) | Memphis, TN | ⚠ unverified<br>⏳ 60+ days | Sep 21 |
 | Altar'd State | [Spring 2027 IT Analytics Intern](https://standoutforgood.wd12.myworkdayjobs.com/StandOutForGood/job/Knoxville-TN/Spring-2027-IT-Analytics-Intern_SOSJ12499) | Knoxville, TN | 🌱 spring<br>⚠ unverified<br>⏳ 60+ days | Sep 18 |
 | Amazon | [Data Engineer Internship - 2027 \(US\)](https://www.amazon.jobs/en/jobs/10553907/data-engineer-internship-2027-us) | Seattle, WA | ⏳ 60+ days | Sep 18 |
@@ -143,7 +142,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Atoms | [AI Researcher - New Grad \(BS/MS\)](https://job-boards.greenhouse.io/atoms/jobs/8980548002) | San Francisco, CA |  | Dec 11 |
+| Atoms | [AI Researcher - New Grad \(BS/MS\)](https://job-boards.greenhouse.io/atoms/jobs/8980548002) | San Francisco, CA | ⚠ unverified | Dec 11 |
 | Marsh McLennan | [Entry-level Data Analyst \(Excel, PowerBI\)](https://mmc.wd1.myworkdayjobs.com/MMC/job/Norwich---Willow/Entry-level-Data-Analyst--Excel--PowerBI-_R_370451) | Norwich - Willow |  | Dec 4 |
 | General Motors | [Entry-Level – AI/Machine Learning Researcher](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Mountain-View-California-United-States-of-America/Entry-Level---AI-Machine-Learning-Researcher_JR-202621753)<br><sub>“The position is subject to export control restrictions and requires the successful candidate to be a U.S. Person \(U.S. citizen, U.S. permane…”</sub> | Mountain View, CA | 🗽 citizens<br>⚠ unverified | Nov 24 |
 | Adobe | [2027 University Graduate - Data Scientist](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Data-Scientist_R173462) | San Jose | ⚠ unverified | Nov 12 |

@@ -1,6 +1,6 @@
 # IT and networking
 
-[⬅ Back to the main page](./) · 266 open · page 2 of 3 · updated 2026-12-28
+[⬅ Back to the main page](./) · 266 open · page 2 of 3 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="track-it" data-page="2" data-total="3">
 

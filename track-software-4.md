@@ -1,6 +1,6 @@
 # Software
 
-[⬅ Back to the main page](./) · 737 open · page 4 of 7 · updated 2026-12-28
+[⬅ Back to the main page](./) · 736 open · page 4 of 7 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="4" data-total="7">
 
@@ -40,11 +40,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (666)
+## Internships (665)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| onsemi | [Spring 2027 - Top Drain TFET for HV AND GPU enabled atomistic simulations Internship](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2503967) | Gresham, OR | 🌱 spring<br>⚠ unverified<br>⏳ 60+ days | Oct 20 |
 | Skydio | [Mobile Software Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/8a237302-3fe8-4403-b32b-7690f333ba52) | San Mateo, CA | ⏳ 60+ days | Oct 20 |
 | Zekelman Industries | [Intern, Automation Engineer](https://zekelman.wd12.myworkdayjobs.com/Careers/job/Cambridge-OH/Intern--Automation-Engineer_JR002792) | Cambridge, OH | ⏳ 60+ days | Oct 20 |
 | Allegion | [Summer Intern - Advanced Manufacturing Engineering, Computer Engineering](https://allegion.wd5.myworkdayjobs.com/careers/job/Carmel-IN/Summer-Intern---Advanced-Manufacturing-Engineering--Computer-Engineering_JR37433-1)<br><sub>“The company does not intend to provide sponsorship for employment visa status \(e.g., H-1B, TN, etc.\) for this employment position.”</sub> | Carmel, IN | 🛂❌ no sponsor<br>⚠ unverified<br>⏳ 60+ days | Oct 19 |
@@ -76,7 +75,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | FieldAI | [Robotics Research, Robot Learning &amp; Manipulation Intern \(Spring, Summer, &amp; Fall 2027\)](https://jobs.lever.co/field-ai/b37569c3-d07f-4968-82dc-44020f34e54e) | Irvine, CA | 🍂 fall<br>🌱 spring<br>⏳ 60+ days | Oct 13 |
 | Oceaneering | [Power Platform Developer Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11624) | Houston, TX | 🎓 3.0+ GPA<br>⚠ unverified<br>⏳ 60+ days | Oct 13 |
 | Schweitzer Engineering Laboratories \(SEL\) | [Software Engineer Intern](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Spokane-Valley/Software-Engineer-Intern_2026-21231) | Washington - Spokane Valley | ⏳ 60+ days | Oct 13 |
-| Simbe Robotics | [Robot Software Engineer Intern — Spring &amp; Summer 2027](https://jobs.lever.co/SimbeRobotics/d91f42b9-50b8-4b5f-8daf-00281d7dd61c) | San Francisco Bay Area | 🌱 spring<br>⏳ 60+ days | Oct 13 |
+| Simbe Robotics | [Robot Software Engineer Intern — Summer 2027](https://jobs.lever.co/SimbeRobotics/d91f42b9-50b8-4b5f-8daf-00281d7dd61c) | San Francisco Bay Area | ⏳ 60+ days | Oct 13 |
 | Skydio | [Software Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/79fdda46-4ff5-42c7-b208-55f2084cdb8c) | San Mateo, CA | ⏳ 60+ days | Oct 13 |
 | Bosch Group | [Robotics Research Intern](https://jobs.smartrecruiters.com/BoschGroup/744000154911489-robotics-research-intern) | Sunnyvale, CA | 🎓 3.0+ GPA<br>⏳ 60+ days | Oct 12 |
 | Hewlett Packard Enterprise | [Product software development - Internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Product-software-development---Internship_1213045) | Aguadilla, Puerto Rico, Puerto Rico | ⏳ 60+ days | Oct 12 |
@@ -164,6 +163,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Synchrony | [Emerging Technology Intern - Spring 2027](https://synchronyfinancial.wd5.myworkdayjobs.com/University/job/University-of-Illinois-Hub/Emerging-Technology-Intern---Spring-2027_2602658)<br><sub>“We will not sponsor individuals for employment visas, now or in the future, for this job opening.”</sub> | University of Illinois Hub | 🛂❌ no sponsor<br>🌱 spring<br>⏳ 60+ days | Sep 24 |
 | Synchrony | [Emerging Technology Intern - Summer 2027](https://synchronyfinancial.wd5.myworkdayjobs.com/University/job/University-of-Illinois-Hub/Emerging-Technology-Intern---Summer-2027_2602660-1)<br><sub>“We will not sponsor individuals for employment visas, now or in the future, for this job opening.”</sub> | University of Illinois Hub | 🛂❌ no sponsor<br>⏳ 60+ days | Sep 24 |
 | Synchrony | [Technology Intern - Summer 2027](https://synchronyfinancial.wd5.myworkdayjobs.com/University/job/Other-Remote-NY/Technology-Intern---Summer-2027_2602662)<br><sub>“We will not sponsor individuals for employment visas, now or in the future, for this job opening.”</sub> | Other Remote NY | 🛂❌ no sponsor<br>🌐 remote<br>⏳ 60+ days | Sep 24 |
+| Synchrony | [UConn Stamford Digital Technology Center Intern - Spring 2027](https://synchronyfinancial.wd5.myworkdayjobs.com/University/job/Stamford-Hub/UConn-Stamford-Digital-Technology-Center-Intern---Spring-2027_2602659)<br><sub>“We will not sponsor individuals for employment visas, now or in the future, for this job opening.”</sub> | Stamford Hub | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🌱 spring<br>⏳ 60+ days | Sep 24 |
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="4" data-total="7">
 

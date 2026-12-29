@@ -1,6 +1,6 @@
 # IT and networking
 
-[⬅ Back to the main page](./) · 266 open · page 1 of 3 · updated 2026-12-28
+[⬅ Back to the main page](./) · 266 open · page 1 of 3 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="track-it" data-page="1" data-total="3">
 
@@ -68,7 +68,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | NVIDIA | [Advanced Cooling Research Intern, Data Center Engineering - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Advanced-Cooling-Research-Intern--Data-Center-Engineering---Summer-2027_JR2031616) | US, CA, Santa Clara |  | Dec 16 |
 | Rheem Manufacturing Company | [IT End User Services Intern](https://hdde.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4662) | Fort Smith, AR |  | Dec 16 |
 | Blattner | [IT Help Desk Intern](https://blattner.wd5.myworkdayjobs.com/BlattnerCompany/job/Avon-MN/IT-Help-Desk-Intern_R9125)<br><sub>“Blattner is not able to sponsor H-1B visas or permanent residency for this or any position.”</sub> | Avon, MN | 🛂❌ no sponsor | Dec 15 |
-| City of New York | [IT Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017447536-it-intern) | New York City, NY |  | Dec 15 |
+| City of New York | [IT Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017447536-it-intern) | New York City, NY | ⚠ unverified | Dec 15 |
 | RR Donnelley | [IT Support Engineer Summer Intern](https://jobs.smartrecruiters.com/RRDonnelley/744000167310099-it-support-engineer-summer-intern) | Wheeling, WV |  | Dec 15 |
 | SWBC | [IT Intern - Business Continuity &amp; Disaster Recovery \(Spring 2027\)](https://swbc.wd1.myworkdayjobs.com/CollegeInternships/job/San-Antonio-TX/IT-Intern---Business-Continuity---Disaster-Recovery--Spring-2027-_R0015917-3)<br><sub>“Eligible to work in the United States without visa sponsorship.”</sub> | San Antonio, TX | 🛂❌ no sponsor<br>🌱 spring | Dec 15 |
 | Penn State University | [Part-Time - IT Summer Internship - Research](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time---IT-Summer-Internship---Research_REQ_0000085038-1) | Penn State University Park | 🎓 2.5+ GPA<br>⏱ part-time | Dec 14 |
@@ -153,13 +153,13 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Hunt | [IT Business Analyst Intern - Summer 2027](https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1100) | Dallas, TX | 🎓 3.0+ GPA | Oct 30 |
 | Life Fitness | [IT Intern](https://lifefitness.wd1.myworkdayjobs.com/searchLFN/job/Rosemont-IL/IT-Intern_JR-025323) | Rosemont, IL | 🎓 3.2+ GPA<br>⚠ unverified | Oct 30 |
 | The Toro Company | [Information Technology Unified Communications Intern - The Toro Company](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Information-Technology-Unified-Communications-Intern---The-Toro-Company_JR17713)<br><sub>“We are unable to sponsor or take over sponsorship of a school/employment or any other visa, regardless of expiration date, now or in the fut…”</sub> | Bloomington, MN | 🛂❌ no sponsor | Oct 30 |
-| Amazon | [Data Center Infrastructure Engineer Intern, Summer 2027 - Midwest / Southeast](https://www.amazon.jobs/en/jobs/10593054/data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast) | Austin, TX |  | Oct 29 |
-| Great American Insurance Group | [IT Data Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/IT-Data-Intern---Summer-2027_R9820) | Cincinnati, OH \(USA\) | 🎓 3.0+ GPA<br>⚠ unverified | Oct 29 |
-| Grimco | [IT Support Intern](https://jobs.smartrecruiters.com/Grimco/3743990016495356-it-support-intern) | Sunset Hills, MO |  | Oct 29 |
-| Medline Industries, LP | [IT Business Systems Intern - Summer 2027](https://medline.wd5.myworkdayjobs.com/Medline/job/Northbrook-Illinois/IT-Business-Systems-Intern---Summer-2027_R2617626) | Northbrook, IL |  | Oct 29 |
-| Procter &amp; Gamble | [IT Internship \(m/f/d\)](https://pg.wd5.myworkdayjobs.com/1000/job/Schwalbach-Am-Taunus/IT-Internship--m-f-d-_R000157342) | Schwalbach Am Taun | 🧪 OA | Oct 29 |
-| Venerable | [IT Internship - Summer 2027](https://venerable.wd5.myworkdayjobs.com/venerablecareers/job/PA-West-Chester---Dunwoody-Dr/IT-Internship---Summer-2027_REQ778) | PA-West Chester - Dunwoody Dr | 🎓 3.5+ GPA | Oct 29 |
-| Vestmark Internship Program | [Cloud Engineer Co-op](https://job-boards.greenhouse.io/internrecruiting/jobs/8310712) | Wakefield, MA \(Hybrid\) | 🔄 co-op | Oct 29 |
+| Amazon | [Data Center Infrastructure Engineer Intern, Summer 2027 - Midwest / Southeast](https://www.amazon.jobs/en/jobs/10593054/data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast) | Austin, TX | ⏳ 60+ days | Oct 29 |
+| Great American Insurance Group | [IT Data Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/IT-Data-Intern---Summer-2027_R9820) | Cincinnati, OH \(USA\) | 🎓 3.0+ GPA<br>⚠ unverified<br>⏳ 60+ days | Oct 29 |
+| Grimco | [IT Support Intern](https://jobs.smartrecruiters.com/Grimco/3743990016495356-it-support-intern) | Sunset Hills, MO | ⏳ 60+ days | Oct 29 |
+| Medline Industries, LP | [IT Business Systems Intern - Summer 2027](https://medline.wd5.myworkdayjobs.com/Medline/job/Northbrook-Illinois/IT-Business-Systems-Intern---Summer-2027_R2617626) | Northbrook, IL | ⏳ 60+ days | Oct 29 |
+| Procter &amp; Gamble | [IT Internship \(m/f/d\)](https://pg.wd5.myworkdayjobs.com/1000/job/Schwalbach-Am-Taunus/IT-Internship--m-f-d-_R000157342) | Schwalbach Am Taun | 🧪 OA<br>⏳ 60+ days | Oct 29 |
+| Venerable | [IT Internship - Summer 2027](https://venerable.wd5.myworkdayjobs.com/venerablecareers/job/PA-West-Chester---Dunwoody-Dr/IT-Internship---Summer-2027_REQ778) | PA-West Chester - Dunwoody Dr | 🎓 3.5+ GPA<br>⏳ 60+ days | Oct 29 |
+| Vestmark Internship Program | [Cloud Engineer Co-op](https://job-boards.greenhouse.io/internrecruiting/jobs/8310712) | Wakefield, MA \(Hybrid\) | 🔄 co-op<br>⏳ 60+ days | Oct 29 |
 | Federal Home Loan Bank of Indianapolis | [Network Engineer Intern](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Network-Engineer-Intern_R630) | Indianapolis | ⏳ 60+ days | Oct 28 |
 | Mosaic Life Care | [Administrative Intern - IT](https://ibcjqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2632) | Saint Joseph, MO | ⚠ unverified<br>⏳ 60+ days | Oct 28 |
 | Mosaic Life Care | [Maryville Administrative Intern - IT](https://ibcjqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2634) | Maryville, MO | ⚠ unverified<br>⏳ 60+ days | Oct 28 |

@@ -1,6 +1,6 @@
 # Data and ML
 
-[⬅ Back to the main page](./) · 583 open · page 3 of 5 · updated 2026-12-28
+[⬅ Back to the main page](./) · 582 open · page 3 of 5 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="3" data-total="5">
 
@@ -40,11 +40,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (574)
+## Internships (573)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Regeneron | [2027 Summer Intern Workplace Strategy &amp; Planning Analytics](https://regeneron.wd1.myworkdayjobs.com/US_Only_University_Relations_Career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154) | TARRYTOWN |  | Nov 16 |
 | Regeneron Pharmaceuticals | [2027 Summer Intern Workplace Strategy &amp; Planning Analytics](https://regeneron.wd1.myworkdayjobs.com/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154-1) | TARRYTOWN | ⚠ unverified | Nov 16 |
 | Riot Games | [Data Engineering Intern - Summer 2027](https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716) | Los Angeles, CA |  | — |
 | Software Engineering Institute / Carnegie Mellon University | [AI Engineer Intern - Mission Innovation Lab \(Summer 2027\)](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364-1)<br><sub>“· You will be subject to a background check and must be eligible to work in the United States without Visa sponsorship.”</sub> | Pittsburgh, PA | 🛂❌ no sponsor | Nov 16 |
@@ -141,9 +140,9 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Salesforce | [AI Labs Summer Internship, Emerging Talent](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Summer-Internship--Emerging-Talent_JR366248) | California - San Francisco |  | Oct 30 |
 | Toyota Research Institute | [Accelerated Science Intern, Machine Learning/Agentic AI](https://jobs.lever.co/tri/f8c9ed26-4574-4ad2-954b-b7f5ec365495) | Cambridge, MA |  | Oct 30 |
 | University of Miami | [Data Science &amp; AI Intern](https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Data-Science---AI-Intern_R100102549) | Miami, FL |  | Oct 30 |
-| General Motors | [2027 Summer Intern - AI/ML Engineer - Autonomous Vehicles](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer---Autonomous-Vehicles_JR-202623439) | Sunnyvale, CA |  | Oct 29 |
-| IAT Insurance Group | [Data Engineering &amp; Visualization Internship](https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Raleigh-NC/Data-Engineering---Visualization-Internship_JR100441)<br><sub>“To qualify, applicants must be authorized to work in the United States and must not require VISA sponsorship, now or in the future, for empl…”</sub> | Raleigh NC | 🛂❌ no sponsor | Oct 29 |
-| Walmart | [R-2690844 \(USA\) Corporate Intern: Market Strategy Data Science Intern](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Always-AR-Bentonville-Home-Office/R-2690844--USA--Corporate-Intern---Market-Strategy-Data-Science-Intern_R-2690844) | \(USA\) Always AR Bentonville Home Office |  | Oct 29 |
+| General Motors | [2027 Summer Intern - AI/ML Engineer - Autonomous Vehicles](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer---Autonomous-Vehicles_JR-202623439) | Sunnyvale, CA | ⏳ 60+ days | Oct 29 |
+| IAT Insurance Group | [Data Engineering &amp; Visualization Internship](https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Raleigh-NC/Data-Engineering---Visualization-Internship_JR100441)<br><sub>“To qualify, applicants must be authorized to work in the United States and must not require VISA sponsorship, now or in the future, for empl…”</sub> | Raleigh NC | 🛂❌ no sponsor<br>⏳ 60+ days | Oct 29 |
+| Walmart | [R-2690844 \(USA\) Corporate Intern: Market Strategy Data Science Intern](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Always-AR-Bentonville-Home-Office/R-2690844--USA--Corporate-Intern---Market-Strategy-Data-Science-Intern_R-2690844) | \(USA\) Always AR Bentonville Home Office | ⏳ 60+ days | Oct 29 |
 | BHE | [Intern \(Data Systems\)](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005970) | Bridgeport, WV | ⚠ unverified<br>⏳ 60+ days | Oct 28 |
 | BHE \(Berkshire Hathaway Energy\) | [Intern \(Data Systems\)](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10005970) | Bridgeport, WV | ⚠ unverified<br>⏳ 60+ days | Oct 28 |
 | Federal Home Loan Bank of Indianapolis | [MPP Data Analytics Intern](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/MPP-Data-Analytics-Intern_R641) | Indianapolis | ⏳ 60+ days | Oct 28 |
@@ -164,6 +163,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Great American Insurance Group | [Data Application Development Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Data-Application-Development-Intern---Summer-2027_R9796) | Cincinnati, OH \(USA\) | ⏳ 60+ days | Oct 27 |
 | Great American Insurance Group | [Data Automation Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Data-Automation-Intern---Summer-2027_R9798) | Cincinnati, OH \(USA\) | ⚠ unverified<br>⏳ 60+ days | Oct 27 |
 | Great American Insurance Group | [Data Engineering Intern – Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Data-Engineering-Intern---Summer-2027_R9794) | Cincinnati, OH \(USA\) | ⚠ unverified<br>⏳ 60+ days | Oct 27 |
+| Hive Financial Systems | [Analytics Internship 2027](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5277475007) | Atlanta, GA | ⏳ 60+ days | Oct 27 |
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="3" data-total="5">
 

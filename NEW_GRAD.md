@@ -1,6 +1,6 @@
 # New Grad
 
-[⬅ Back to the main page](./) · 98 open · updated 2026-12-28
+[⬅ Back to the main page](./) · 98 open · updated 2026-12-29
 
 **Click a job title to open the company's application page.**
 
@@ -37,7 +37,7 @@
 | Leidos | [Entry Level Radar Signal Processing Engineer](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Entry-Level-Radar-Signal-Processing-Engineer_R-00199648) | Huntsville, AL |  | Dec 21 |
 | Exol | [New Grad- Software Engineer, Integrated Testing](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Software-Engineer--Integrated-Testing_R8497) | USA Wilmington, MA - ITC |  | Dec 17 |
 | SAIC | [Entry-Level Java Developer](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619997)<br><sub>“Citizenship – Must be a US Citizen.”</sub> | Ashburn, VA | 🗽 citizens<br>🔒 public trust | Dec 14 |
-| Atoms | [AI Researcher - New Grad \(BS/MS\)](https://job-boards.greenhouse.io/atoms/jobs/8980548002) | San Francisco, CA |  | Dec 11 |
+| Atoms | [AI Researcher - New Grad \(BS/MS\)](https://job-boards.greenhouse.io/atoms/jobs/8980548002) | San Francisco, CA | ⚠ unverified | Dec 11 |
 | SpaceX | [New Graduate Software Engineer \(Starshield\)](https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002)<br><sub>“ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a \(i\) U.S. citizen or national, \(ii\) U.S. lawful, per…”</sub> | Hawthorne, CA | 📜 ITAR<br>🔒 top secret | Dec 11 |
 | Amentum | [Software \(FSW\) Requirements Engineer \(Early Career\) ES3](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-AL-Huntsville/Software--FSW--Requirements-Engineer--Early-Career--ES3_R0175863)<br><sub>“Proof of U.S. Citizenship is required.”</sub> | US-AL-Huntsville | 🗽 citizens | Dec 10 |
 | General Motors | [Software Engineer AV HIL Platform and Services \(Early Career\)](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139) | Sunnyvale, CA |  | Dec 4 |

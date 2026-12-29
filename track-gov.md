@@ -1,6 +1,6 @@
 # Government and defense
 
-[⬅ Back to the main page](./) · 219 open · page 1 of 2 · updated 2026-12-28
+[⬅ Back to the main page](./) · 218 open · page 1 of 2 · updated 2026-12-29
 
 <div class="pager-bar" markdown="1" data-stem="track-gov" data-page="1" data-total="2">
 
@@ -40,7 +40,7 @@ A posting is on this page if its title names government, a national lab or defen
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (190)
+## Internships (189)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
@@ -144,7 +144,6 @@ A posting is on this page if its title names government, a national lab or defen
 | Tevora | [Cybersecurity Internship Summer2027 - Federal](https://jobs.lever.co/tevora/2ad5ba33-3c2a-4e51-a5ab-e5632adb0e0d) | Fairfax, VA | 🏛 gov | Oct 31 |
 | Salesforce | [Summer 2027 Intern - Software Engineer \(Security/Government\)](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1)<br><sub>“\*\*This candidate must be a U.S. citizen \(U.S. born or naturalized\) operating on U.S. Soil who does not hold dual citizenship and has the abi…”</sub> | California - San Francisco | 🗽 citizens<br>🔒 public trust | Oct 30 |
 | Schweitzer Engineering Laboratories \(SEL\) | [Automation Engineering Intern](https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Moscow/Automation-Engineering-Intern_2026-24217)<br><sub>“US Citizenship Required”</sub> | Idaho - Moscow | 🗽 citizens<br>⚠ unverified | Oct 30 |
-| Two Six Technologies | [Systems Software Engineering Intern](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004)<br><sub>“US Citizenship is required due to the nature of our work.”</sub> | Arlington, VA | 🗽 citizens<br>⚠ unverified | Oct 29 |
 | Sierra Nevada Corporation | [Network Engineer Intern \(Summer 2027\)](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Hagerstown-MD/Network-Engineer-Intern--Summer-2027-_R0031232)<br><sub>“IMPORTANT NOTICE: To conform to U.S. Government international trade regulations, applicant must be a U.S. Citizen, lawful permanent resident…”</sub> | Hagerstown, MD | 🗽 citizens<br>🔒 clearance<br>⚠ unverified<br>⏳ 60+ days | Oct 28 |
 | Protagonist | [Software Engineering Intern](https://job-boards.greenhouse.io/protagonist/jobs/6236620004)<br><sub>“Must meet applicable U.S. Government contract eligibility requirements, including any citizenship or security clearance requirements associa…”</sub> | Washington DC | 🔒 clearance<br>⏳ 60+ days | Oct 27 |
 | Sierra Nevada Corporation | [IT Service Desk Intern \(Summer 2027\)](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Lone-Tree-CO/IT-Support-Technician-Intern--Summer-2027-_R0030762)<br><sub>“U.S. Citizenship status is required as this position needs an active U.S. Security Clearance for employment.”</sub> | Lone Tree, CO | 🗽 citizens<br>🔒 secret<br>⚠ unverified<br>⏳ 60+ days | Oct 27 |
@@ -164,6 +163,7 @@ A posting is on this page if its title names government, a national lab or defen
 | Blue Origin | [Summer 2027 Software Developer Internship - Undergraduate](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Summer-2027-Software-Developer-Internship---Undergraduate_R71425)<br><sub>“Basic Qualifications: Must be a U.S. citizen or national, U.S. permanent resident \(current Green Card holder\), or lawfully admitted into the…”</sub> | Greater Seattle Area | 🗽 citizens<br>⏳ 60+ days | Oct 13 |
 | Oceaneering | [Azure AKS DevOps Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11636)<br><sub>“Ability to obtain and maintain a security clearance if required.”</sub> | Houston, TX | 🔒 clearance<br>🎓 3.0+ GPA<br>⏳ 60+ days | Oct 8 |
 | Amazon | [Software Development Engineer \(Embedded Systems\) Intern, Amazon Leo - Summer 2027 \(USA\)](https://www.amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa)<br><sub>“Export Control Requirement: Due to applicable export control laws and regulations, candidates must be a U.S. citizen or national, U.S. perma…”</sub> | Redmond, WA | 🗽 citizens<br>⏳ 60+ days | Oct 7 |
+| Regeneron | [2027 Co-op Laboratory Automation &amp; Robotics Engineering](https://regeneron.wd1.myworkdayjobs.com/US_Only_University_Relations_Career/job/TARRYTOWN/XMLNAME-2027-Co-op-Laboratory-Automation---Robotics-Engineering_R51030) | TARRYTOWN | 🏛 gov<br>🔄 co-op<br>⏳ 60+ days | Oct 2 |
 
 <div class="pager-bar" markdown="1" data-stem="track-gov" data-page="1" data-total="2">
 
