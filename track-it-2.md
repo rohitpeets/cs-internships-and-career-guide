@@ -1,6 +1,6 @@
 # IT and networking
 
-[⬅ Back to the main page](./) · 266 open · page 2 of 3 · updated 2026-12-29
+[⬅ Back to the main page](./) · 267 open · page 2 of 3 · updated 2026-12-30
 
 <div class="pager-bar" markdown="1" data-stem="track-it" data-page="2" data-total="3">
 
@@ -40,10 +40,11 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (264)
+## Internships (265)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Prologis | [AI and Automation \(IT\) Intern](https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers/job/Denver-Colorado/AI-and-Automation--IT--Intern_R6883) | Denver, CO | ⏳ 60+ days | Oct 28 |
 | Prologis | [IT Customer Experience Technologies Intern](https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers/job/Denver-Colorado/IT-Customer-Experience-Technologies-Intern_R6829) | Denver, CO | ⏳ 60+ days | Oct 28 |
 | Regeneron | [2027 Summer Intern IT &amp; Systems \(IOPS\)](https://regeneron.wd1.myworkdayjobs.com/US_Only_University_Relations_Career/job/RENSSELAER/XMLNAME-2027-Summer-Intern-IT---Systems--IOPS-_R51822-1) | RENSSELAER | ⏳ 60+ days | Oct 28 |
 | Sierra Nevada Corporation | [Network Engineer Intern \(Summer 2027\)](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Hagerstown-MD/Network-Engineer-Intern--Summer-2027-_R0031232)<br><sub>“IMPORTANT NOTICE: To conform to U.S. Government international trade regulations, applicant must be a U.S. Citizen, lawful permanent resident…”</sub> | Hagerstown, MD | 🗽 citizens<br>🔒 clearance<br>⚠ unverified<br>⏳ 60+ days | Oct 28 |
@@ -163,7 +164,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | SWBC | [DevOps Intern](https://swbc.wd1.myworkdayjobs.com/CollegeInternships/job/San-Antonio-TX/DevOps-Intern_R0015484-1) | San Antonio, TX | ⏳ 60+ days | Sep 8 |
 | Swivel | [DevOps Intern](https://swbc.wd1.myworkdayjobs.com/Swivel/job/San-Antonio-TX/DevOps-Intern_R0015484) | San Antonio, TX | ⏳ 60+ days | Sep 8 |
 | Verkada | [Technical Support Engineering Intern - Spring 2027](https://job-boards.greenhouse.io/verkada/jobs/5056164007)<br><sub>“We do sponsor and take over sponsorship of employment visas for this role.”</sub> | San Mateo, CA | 🛂✅ sponsors<br>🌱 spring<br>⏳ 60+ days | Sep 8 |
-| Hewlett Packard Enterprise | [HPC AI Systems Administrator Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bloomington-Minnesota-United-States-of-America/HPC-AI-Systems-Administrator-Intern_1213396) | Bloomington, MN | ⏳ 60+ days | Sep 6 |
 
 <div class="pager-bar" markdown="1" data-stem="track-it" data-page="2" data-total="3">
 

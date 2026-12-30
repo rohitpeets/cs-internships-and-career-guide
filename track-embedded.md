@@ -1,6 +1,6 @@
 # Embedded and firmware
 
-[⬅ Back to the main page](./) · 75 open · updated 2026-12-29
+[⬅ Back to the main page](./) · 76 open · updated 2026-12-30
 
 Firmware, microcontroller and real-time software that runs on devices. New to this track? Read the [Embedded and firmware section of the Career tracks guide](guides/tracks.md#embedded-and-firmware).
 
@@ -34,10 +34,11 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (70)
+## Internships (71)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Skydio | [Embedded Software Engineer Intern - Fall 2027](https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260) | San Mateo, CA | 🍂 fall | Dec 30 |
 | Idaho National Laboratory | [Embedded Software Engineering Intern - Summer 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2517) | Idaho Falls, ID | 🎓 3.0+ GPA | Dec 22 |
 | Micron Technology | [Intern - SSD Firmware](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR120703) | San Jose, CA |  | Dec 18 |
 | Moog Inc | [Intern, Design Engineering - Embedded Systems](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086) | Blacksburg, VA | 🎓 3.0+ GPA | Dec 18 |

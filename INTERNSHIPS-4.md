@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1843 open · page 4 of 16 · updated 2026-12-29
+[⬅ Back to the main page](./) · 1845 open · page 4 of 16 · updated 2026-12-30
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="4" data-total="16">
 
@@ -38,6 +38,8 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Motorola Solutions | [Cyber Security - 2027 Summer Internship \(Chicago Hybrid\)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Cyber-Security---2027-Summer-Internship--Chicago-Hybrid-_R71344)<br><sub>“Employer work permit sponsorship is not available for this position.”</sub> | Chicago, IL | 🛂❌ no sponsor | Dec 2 |
+| Rivian and Volkswagen Group Technologies | [Data Engineering Intern - AI &amp; Analytics \(May/June - December 2027\)](https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c) | Palo Alto, CA |  | Dec 2 |
 | Rivian and Volkswagen Group Technologies | [Software Engineering Intern - Applications, Infotainment &amp; Mobile \(May/June - December 2027\)](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4) | Irvine, CA |  | Dec 2 |
 | RTX | [Engineering Intern Summer 2027 – Agile Software Development - Onsite](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359)<br><sub>“U.S. Citizen, U.S. Person, or Immigration Status Requirements: U.S. citizenship is required, as only U.S. citizens are authorized to access…”</sub> | US-CT-EAST HARTFORD-ETC \~ 400 Main St \~ BLDG… | 🗽 citizens<br>🎓 3.0+ GPA | Dec 2 |
 | Samsung Research America | [2027 Summer Intern, AI Wireless Research](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002) | Berkeley Heights, NJ |  | Dec 2 |
@@ -156,8 +158,6 @@
 | Entegris | [Cyber Threat Analyst Co-Op - Spring 2027](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Chaska-MN/Cyber-Threat-Analyst-Co-Op_REQ-14505) | Chaska, MN | 🔄 co-op<br>🌱 spring<br>⚠ unverified | Nov 23 |
 | Federal Home Loan Bank of Indianapolis | [Data Platform Engineer Intern](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Data-Platform-Engineer-Intern_R646) | Indianapolis |  | Nov 23 |
 | FormFactor Inc | [AI/ML Engineering Intern](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/AI-ML-Engineering-Intern_JR101434) | Livermore, CA | ⚠ unverified | Nov 23 |
-| Genentech | [2027 Summer Intern - AI for Drug Discovery](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery_202611-129909) | South San Francisco | ⚠ unverified | Nov 23 |
-| Genentech | [2027 Summer Intern - Software Engineer \(Robotics\) - Lab Automation](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Software-Engineer--Robotics----Lab-Automation_202611-129832) | South San Francisco | ⚠ unverified | Nov 23 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="4" data-total="16">
 

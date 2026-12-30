@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1843 open · page 5 of 16 · updated 2026-12-29
+[⬅ Back to the main page](./) · 1845 open · page 5 of 16 · updated 2026-12-30
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="5" data-total="16">
 
@@ -38,6 +38,8 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Genentech | [2027 Summer Intern - AI for Drug Discovery](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery_202611-129909) | South San Francisco | ⚠ unverified | Nov 23 |
+| Genentech | [2027 Summer Intern - Software Engineer \(Robotics\) - Lab Automation](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Software-Engineer--Robotics----Lab-Automation_202611-129832) | South San Francisco | ⚠ unverified | Nov 23 |
 | GrayMatter Robotics | [Robotics Engineering Intern: Systems &amp; Applications - Winter '27 - January Start](https://jobs.ashbyhq.com/graymatter-robotics/347cbb66-c542-4c41-bdfc-3f9fa242b20b) | Los Angeles - HQ |  | Nov 23 |
 | Great American Insurance Group | [Predictive Analytics Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Predictive-Analytics-Intern---Summer-2027_R9904)<br><sub>“Applicants must be authorized to work in the United States without the need for current or future sponsorship.”</sub> | Cincinnati, OH \(USA\) | 🛂❌ no sponsor | Nov 23 |
 | HP | [Software Internship Roles - HP Solutions \(HPS\)](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Software-Internship-Roles---HP-Solutions--HPS-_3167906-1)<br><sub>“This opportunity is intended for conversion to a full-time role that will not offer work authorization sponsorship in the future \(full-time…”</sub> | Spring, TX | 🛂❌ no sponsor<br>⚠ unverified | Nov 23 |
@@ -156,8 +158,6 @@
 | Constellation Brands | [Intern, Data and AI Enablement](https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers/job/Rochester-New-York/Intern--Data-and-AI-Enablement_R-41721) | Rochester, NY |  | Nov 16 |
 | Constellation Brands | [Intern, Data Science](https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers/job/Rochester-New-York/Intern--Data-Science_R-41527) | Rochester, NY |  | Nov 16 |
 | Corning | [Engineering Data Analyst Intern - Summer 2027](https://corningjobs.corning.com/job/Keller-Engineering-Data-Analyst-Intern-Summer-2027-TX-76248/1437049900/) | Keller, TX |  | — |
-| Corning | [Science &amp; Technology - HPC DevOps Engineer Intern - Summer 2027](https://corningjobs.corning.com/job/Corning-Science-&-Technology-HPC-DevOps-Engineer-Intern-Summer-2027-NY-14831/1448743700/) | City of Corning, NY |  | — |
-| Direct Supply | [Software Engineer Intern](https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/Software-Engineer-Intern_REQ-2026-2559) | Milwaukee, WI |  | Nov 16 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="5" data-total="16">
 

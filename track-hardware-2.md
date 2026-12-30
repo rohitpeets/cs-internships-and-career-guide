@@ -1,6 +1,6 @@
 # Hardware and chips
 
-[⬅ Back to the main page](./) · 129 open · page 2 of 2 · updated 2026-12-29
+[⬅ Back to the main page](./) · 129 open · page 2 of 2 · updated 2026-12-30
 
 <div class="pager-bar" markdown="1" data-stem="track-hardware" data-page="2" data-total="2">
 

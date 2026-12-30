@@ -1,6 +1,6 @@
 # Software
 
-[⬅ Back to the main page](./) · 736 open · page 1 of 7 · updated 2026-12-29
+[⬅ Back to the main page](./) · 737 open · page 1 of 7 · updated 2026-12-30
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="1" data-total="7">
 
@@ -58,7 +58,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | AeroVironment | [Software Engineering Intern - Underwater Robotics](https://avav.wd1.myworkdayjobs.com/AVAV/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626)<br><sub>“In order to comply with the requirements of the ITAR and/or the EAR, applicants must qualify as a U.S. person under the ITAR and the EAR, or…”</sub> | Pottstown, PA | 🗽 citizens<br>🎓 3.0+ GPA | Dec 22 |
 | AeroVironment | [Summer 2027 Autonomy &amp; Robotics Engineering Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Moorpark-CA/Summer-2027-Autonomy---Robotics-Engineering-Intern_8551)<br><sub>“In order to comply with the requirements of the ITAR and/or the EAR, applicants must qualify as a U.S. person under the ITAR and the EAR, or…”</sub> | Moorpark, CA | 🗽 citizens<br>🎓 3.0+ GPA | Dec 22 |
 | Amentum | [Intern - Software Engineer Summer Intern](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117)<br><sub>“Proof of U.S. Citizenship is required.”</sub> | US-AL-Huntsville | 🗽 citizens<br>🎓 3.0+ GPA | Dec 22 |
-| Bosch Group | [Software Engineering Intern – Agentic AI Platform](https://jobs.smartrecruiters.com/BoschGroup/744000168532854-software-engineering-intern-agentic-ai-platform) | Sunnyvale, CA |  | Dec 22 |
+| Bosch Group | [Software Engineering Intern – Agentic AI Platform](https://jobs.smartrecruiters.com/BoschGroup/744000168532854-software-engineering-intern-agentic-ai-platform) | Sunnyvale, CA | ⚠ unverified | Dec 22 |
 | CarMax | [Software Engineering &amp; AI Intern](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering---AI-Intern_JR-191447)<br><sub>“Sponsorship will not be considered for this specific role.”</sub> | Corporate - Richmond | 🛂❌ no sponsor | Dec 22 |
 | CarMax | [Software Engineering Intern - HR Platform](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---HR-Platform_JR-191462)<br><sub>“Sponsorship will not be considered for this specific role.”</sub> | Corporate - Richmond | 🛂❌ no sponsor | Dec 22 |
 | CarMax | [Software Engineering Intern - Pay Platform](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---Pay-Platform_JR-191446)<br><sub>“Sponsorship will not be considered for this specific role.”</sub> | Corporate - Richmond | 🛂❌ no sponsor | Dec 22 |

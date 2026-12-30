@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1843 open · page 16 of 16 · updated 2026-12-29
+[⬅ Back to the main page](./) · 1845 open · page 16 of 16 · updated 2026-12-30
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="16" data-total="16">
 
@@ -38,6 +38,8 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Palantir Technologies | [Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial](https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d)<br><sub>“For USG: An active U.S. security clearance, or eligibility and willingness to obtain one, is required”</sub> | New York, NY | 🔒 clearance<br>⏳ 60+ days | Mar 20 |
+| Palantir Technologies | [Year at Palantir - Forward Deployed Software Engineer, Internship - USG](https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333)<br><sub>“For USG: An active U.S. security clearance, or eligibility and willingness to obtain one, is required”</sub> | New York, NY | 🔒 clearance<br>⏳ 60+ days | Mar 20 |
 | Palantir Technologies | [Year at Palantir - Software Engineer, Internship](https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329)<br><sub>“For USG: An active U.S. security clearance, or eligibility and willingness to obtain one, is required”</sub> | New York, NY | 🔒 clearance<br>⏳ 60+ days | Mar 20 |
 | Etched | [Firmware Intern](https://jobs.ashbyhq.com/Etched/699f3ab2-07e4-466c-9d76-3d4a3abb4ebc) | San Jose | ⏳ 60+ days | Feb 7 |
 | Ginkgo Bioworks Inc | [Software Intern, Autonomous Lab](https://job-boards.greenhouse.io/ginkgobioworks/jobs/5033167007) | Emeryville, CA | ⏳ 60+ days | Jan 28 |
@@ -56,7 +58,7 @@
 | Palantir Technologies | [Software Engineer, Internship - Infrastructure](https://jobs.lever.co/palantir/b229baac-494b-4a0d-9a13-2e38806e06f3)<br><sub>“Active US Security clearance, or eligibility and willingness to obtain a US Security clearance.”</sub> | New York, NY | 🔒 clearance<br>⏳ 60+ days | Jun 26 |
 | Palantir Technologies | [Software Engineer, Internship - Production Infrastructure](https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1)<br><sub>“Active US Security clearance, or eligibility and willingness to obtain a US Security clearance.”</sub> | Seattle, WA | 🔒 clearance<br>⏳ 60+ days | Jun 26 |
 | Palantir Technologies | [Software Engineer, Internship - Production Infrastructure](https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116)<br><sub>“Active US Security clearance, or eligibility and willingness to obtain a US Security clearance.”</sub> | New York, NY | 🔒 clearance<br>⏳ 60+ days | Jun 26 |
-| Point72 | [Quantitative Research Intern \(NLP\)](https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002) | NY | ⏳ 60+ days | May 31 |
+| Point72 | [Quantitative Research Intern \(NLP\)](https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002) | NY | ⚠ unverified<br>⏳ 60+ days | May 31 |
 | Penn State University | [Electronic Systems and Hardware Co-Op](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Warminster-PA/Electronic-Systems-and-Hardware-Co-Op_REQ_0000066567-1)<br><sub>“You will be subject to a government security investigation and you must be a U.S. citizen to apply.”</sub> | Warminster, PA | 🗽 citizens<br>🔄 co-op<br>⏳ 60+ days | Apr 28 |
 | Octaura | [Intern, Software Engineering](https://job-boards.greenhouse.io/octaura/jobs/4662934007) | NY | ⏳ 60+ days | Mar 4 |
 | Palantir Technologies | [Software Engineer, Internship](https://jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249)<br><sub>“Active US Security clearance, or eligibility and willingness to obtain a US Security clearance.”</sub> | Denver, CO | 🔒 clearance<br>⏳ 60+ days | Aug 29 |

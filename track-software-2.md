@@ -1,6 +1,6 @@
 # Software
 
-[⬅ Back to the main page](./) · 736 open · page 2 of 7 · updated 2026-12-29
+[⬅ Back to the main page](./) · 737 open · page 2 of 7 · updated 2026-12-30
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="2" data-total="7">
 

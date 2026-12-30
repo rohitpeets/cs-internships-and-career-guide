@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1843 open · page 9 of 16 · updated 2026-12-29
+[⬅ Back to the main page](./) · 1845 open · page 9 of 16 · updated 2026-12-30
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="9" data-total="16">
 
@@ -38,6 +38,8 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Standard Aero | [Intern, IT Analyst: Summer](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10479) | Cincinnati, OH | ⏳ 60+ days | Oct 28 |
+| Strada Education Foundation | [Strada Education Foundation: Information Technology Intern](https://jobs.lever.co/stradaeducation/d9d6301a-3fac-4389-b820-3115dfe20a13) | Indianapolis, IN | ⏳ 60+ days | Oct 28 |
 | Subtotal | [Software Engineering Intern](https://jobs.ashbyhq.com/subtotal/3891929c-0ee6-46ea-a833-4efba2862801) |  | ⏳ 60+ days | Oct 28 |
 | T-Mobile | [Summer 2027 Assoc AI Engineer Internship](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Assoc-AI-Engineer-Internship_REQ380492) | Overland Park, KS | ⏳ 60+ days | Oct 28 |
 | USAFacts | [AI &amp; Software Engineering Intern](https://job-boards.greenhouse.io/usafacts/jobs/4472154009) | Bellevue, WA | ⏳ 60+ days | Oct 28 |
@@ -156,8 +158,6 @@
 | DriveWealth | [AI Consulting Associate Program \(AI CAP\) Engineering Intern, Summer 2027](https://boards.greenhouse.io/drivewealth/jobs/8039350003?gh_jid=8039350003)<br><sub>“Applicants must be authorized to work for any employer in the U.S. DriveWealth is unable to sponsor an employment Visa at this time.”</sub> | Office - Chicago; Office - NYC | 🛂❌ no sponsor<br>⚠ unverified<br>⏳ 60+ days | Oct 20 |
 | DriveWealth | [AI Consulting Associate Program \(AI CAP\) Product Owner Intern, Summer 2027](https://boards.greenhouse.io/drivewealth/jobs/8038087003?gh_jid=8038087003)<br><sub>“Applicants must be authorized to work for any employer in the U.S. DriveWealth is unable to sponsor an employment Visa at this time.”</sub> | Office - Chicago; Office - NYC | 🛂❌ no sponsor<br>⚠ unverified<br>⏳ 60+ days | Oct 20 |
 | Greystone | [Salesforce Developer Intern - Summer 2027](https://greyco.wd108.myworkdayjobs.com/GTI/job/New-York-NY/Summer-2027---Salesforce-Developer-Intern_JR0000144) | New York, NY | ⏳ 60+ days | Oct 20 |
-| Heidelberg Materials | [IT Intern](https://heidelbergmaterials.wd3.myworkdayjobs.com/Global_HM_Career_Site/job/Irving-TX/IT-Intern_JR10019234) | Irving, TX | ⏳ 60+ days | Oct 20 |
-| Hewlett Packard Enterprise | [Embedded Software Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Roseville-California-United-States-of-America/Embedded-Software-Engineering-Intern_1214088) | Roseville, CA | ⏳ 60+ days | Oct 20 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="9" data-total="16">
 

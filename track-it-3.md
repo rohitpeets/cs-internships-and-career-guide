@@ -1,6 +1,6 @@
 # IT and networking
 
-[⬅ Back to the main page](./) · 266 open · page 3 of 3 · updated 2026-12-29
+[⬅ Back to the main page](./) · 267 open · page 3 of 3 · updated 2026-12-30
 
 <div class="pager-bar" markdown="1" data-stem="track-it" data-page="3" data-total="3">
 
@@ -40,10 +40,11 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (264)
+## Internships (265)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Hewlett Packard Enterprise | [HPC AI Systems Administrator Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bloomington-Minnesota-United-States-of-America/HPC-AI-Systems-Administrator-Intern_1213396) | Bloomington, MN | ⏳ 60+ days | Sep 6 |
 | POET | [IT Service Specialist Intern - Summer 2027](https://poet.wd1.myworkdayjobs.com/POET/job/Wichita-KS/IT-Service-Specialist-Intern---Summer-2027_R101707) | Wichita, KS | ⏳ 60+ days | Sep 4 |
 | BorgWarner | [IT Technician Intern](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Arden---North-Carolina---USA/IT-Technician-Intern_R2026-2600) | Arden - North Carolina - | ⏳ 60+ days | Sep 3 |
 | Blue Cross Blue Shield of Michigan | [2027 Summer Intern-Information Technology](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14706) | Detroit, MI | 🎓 3.0+ GPA<br>⏳ 60+ days | Sep 2 |

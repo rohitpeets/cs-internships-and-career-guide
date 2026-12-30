@@ -1,6 +1,6 @@
 # Data and ML
 
-[⬅ Back to the main page](./) · 582 open · page 5 of 5 · updated 2026-12-29
+[⬅ Back to the main page](./) · 582 open · page 5 of 5 · updated 2026-12-30
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="5" data-total="5">
 
@@ -80,7 +80,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Navy Federal Credit Union | [Summer Associate Internship \(Fraud Data Governance\)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32310) | Vienna, VA | ⏳ 60+ days | Sep 9 |
 | Navy Federal Credit Union | [Summer Associate Internship \(Payments AI Engineer\)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32400) | Vienna, VA | ⏳ 60+ days | Sep 9 |
 | Saronic Technologies | [Enterprise Technology Intern - AI and Automation \(Summer 2027\)](https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1)<br><sub>“If this role is based in the United States, it requires access to export-controlled information or items that require “U.S. Person” status.”</sub> | Austin, TX | 🗽 citizens<br>⏳ 60+ days | Sep 9 |
-| Allen Control Systems | [Computer Vision/Machine Learning Intern, 2027](https://jobs.ashbyhq.com/allen-control-systems/a7831fef-7125-4c03-b828-5f0472989037) | Austin, TX | ⏳ 60+ days | Sep 8 |
+| Allen Control Systems | [Computer Vision/Machine Learning Intern, 2027](https://jobs.ashbyhq.com/allen-control-systems/a7831fef-7125-4c03-b828-5f0472989037) | Austin, TX | ⚠ unverified<br>⏳ 60+ days | Sep 8 |
 | Vertiv | [Data and Analytics Intern \(Summer 2027\)](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20280588) | Westerville, OH | ⏳ 60+ days | Sep 8 |
 | Marsh McLennan | [Oliver Wyman - Data &amp; Analytics Summer Internship 2027 - Newcastle](https://mmc.wd1.myworkdayjobs.com/careers/job/Newcastle---Bank/Oliver-Wyman---Data---Analytics-Summer-Internship-2027---Newcastle_R_364984) | Newcastle - Bank | ⏳ 60+ days | Sep 7 |
 | Schonfeld | [2027 Business Analytics Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171703) | New York, NY | ⏳ 60+ days | Sep 4 |
@@ -133,7 +133,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | First Quality | [INTERN OR CO-OP - Analytics Engineer](https://firstquality.wd5.myworkdayjobs.com/FIRSTQUALITY/job/US-SC-Anderson/INTERN-OR-CO-OP---Analytics-Engineer_R9813) | US SC Anderson | 🎓 3.2+ GPA<br>🔄 co-op<br>⏳ 60+ days | Dec 8 |
 | Marmon Holdings | [Data Engineering Intern OR Student Co-Op](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Milwaukee-WI/Data-Engineering-Intern-OR-Student-Co-Op_JR0000037453-1) | Milwaukee, WI | 🔄 co-op<br>⏳ 60+ days | Sep 18 |
 | Seven Research | [Deep Learning Researcher - Summer Intern](https://job-boards.greenhouse.io/sevenresearch/jobs/4895007008) | NY | ⏳ 60+ days | Aug 26 |
-| Point72 | [Quantitative Research Intern \(NLP\)](https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002) | NY | ⏳ 60+ days | May 31 |
+| Point72 | [Quantitative Research Intern \(NLP\)](https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002) | NY | ⚠ unverified<br>⏳ 60+ days | May 31 |
 | Point72 | [Machine Learning Researcher - Intern](https://boards.greenhouse.io/point72/jobs/7302611002?gh_jid=7302611002) | NY | ⏳ 60+ days | Aug 15 |
 | Perpay | [Analytics Internship, Summer 2027](https://job-boards.greenhouse.io/perpay/jobs/4076934007) | Philadelphia, PA | ⏳ 60+ days | Sep 12 |
 | Databricks | [Data Science Intern \(2027 Start\)](https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002) | Mountain View, California; San Francisco, CA | ⏳ 60+ days | Aug 17 |
@@ -142,7 +142,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Atoms | [AI Researcher - New Grad \(BS/MS\)](https://job-boards.greenhouse.io/atoms/jobs/8980548002) | San Francisco, CA | ⚠ unverified | Dec 11 |
+| Databricks | [AI FDE \(Forward Deployed Engineer\) - New Grad \(2027\)](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) | New York City, New York; San Francisco, CA |  | Dec 23 |
 | Marsh McLennan | [Entry-level Data Analyst \(Excel, PowerBI\)](https://mmc.wd1.myworkdayjobs.com/MMC/job/Norwich---Willow/Entry-level-Data-Analyst--Excel--PowerBI-_R_370451) | Norwich - Willow |  | Dec 4 |
 | General Motors | [Entry-Level – AI/Machine Learning Researcher](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Mountain-View-California-United-States-of-America/Entry-Level---AI-Machine-Learning-Researcher_JR-202621753)<br><sub>“The position is subject to export control restrictions and requires the successful candidate to be a U.S. Person \(U.S. citizen, U.S. permane…”</sub> | Mountain View, CA | 🗽 citizens<br>⚠ unverified | Nov 24 |
 | Adobe | [2027 University Graduate - Data Scientist](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Data-Scientist_R173462) | San Jose | ⚠ unverified | Nov 12 |

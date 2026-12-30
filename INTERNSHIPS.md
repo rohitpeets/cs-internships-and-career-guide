@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1843 open · page 1 of 16 · updated 2026-12-29
+[⬅ Back to the main page](./) · 1845 open · page 1 of 16 · updated 2026-12-30
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="1" data-total="16">
 
@@ -38,6 +38,8 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Rocket Lab USA | [Information Systems Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/8237280003)<br><sub>“FOR CANDIDATES SEEKING TO WORK IN US OFFICES ONLY: To conform to U.S. Government space technology export regulations, including the Internat…”</sub> | Albuquerque, NM | 🗽 citizens<br>🎓 3.0+ GPA | Dec 30 |
+| Skydio | [Embedded Software Engineer Intern - Fall 2027](https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260) | San Mateo, CA | 🍂 fall | Dec 30 |
 | Renesas Electronics | [Intern Verification Engineer](https://jobs.smartrecruiters.com/RenesasElectronics/744000169204869-intern-verification-engineer) | Lviv, UA |  | Dec 29 |
 | Walmart | [Summer 2027 Corporate Intern: APD Automation Engineer](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170)<br><sub>“IMMIGRATION SPONSORSHIP IS NOT AVAILABLE FOR THIS ROLE”</sub> | \(USA\) Together Building AR Bentonville Home O… | 🛂❌ no sponsor | Dec 27 |
 | Bosch Group | [Digital Projects &amp; Analytics Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168893289-digital-projects-analytics-intern) | Beograd, RS |  | Dec 24 |
@@ -78,7 +80,7 @@
 | Biogen | [Intern, Real World Data Analytics](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750) | Remote | 🌐 remote | Dec 22 |
 | Booz Allen | [Corporate Growth AI &amp; Data Intelligence Intern](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911)<br><sub>“Due to the nature of work performed within this facility, U.S. citizenship is required.”</sub> | McLean, VA | 🗽 citizens | Dec 22 |
 | Bosch Group | [AI/ML: Foundation Models - Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168328399-ai-ml-foundation-models-intern) | Sunnyvale, CA | 🎓 3.0+ GPA | Dec 22 |
-| Bosch Group | [Software Engineering Intern – Agentic AI Platform](https://jobs.smartrecruiters.com/BoschGroup/744000168532854-software-engineering-intern-agentic-ai-platform) | Sunnyvale, CA |  | Dec 22 |
+| Bosch Group | [Software Engineering Intern – Agentic AI Platform](https://jobs.smartrecruiters.com/BoschGroup/744000168532854-software-engineering-intern-agentic-ai-platform) | Sunnyvale, CA | ⚠ unverified | Dec 22 |
 | CarMax | [Software Engineering &amp; AI Intern](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering---AI-Intern_JR-191447)<br><sub>“Sponsorship will not be considered for this specific role.”</sub> | Corporate - Richmond | 🛂❌ no sponsor | Dec 22 |
 | CarMax | [Software Engineering Intern - HR Platform](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---HR-Platform_JR-191462)<br><sub>“Sponsorship will not be considered for this specific role.”</sub> | Corporate - Richmond | 🛂❌ no sponsor | Dec 22 |
 | CarMax | [Software Engineering Intern - Pay Platform](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---Pay-Platform_JR-191446)<br><sub>“Sponsorship will not be considered for this specific role.”</sub> | Corporate - Richmond | 🛂❌ no sponsor | Dec 22 |
@@ -156,8 +158,6 @@
 | Trimble Inc | [Technical Support Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CA-San-Diego/Intern-Undergraduate---Non-Technical_R58224) | US - CA, San Diego |  | Dec 18 |
 | Camping World | [IT Support Intern](https://campingworld.wd5.myworkdayjobs.com/Jobs/job/Lincolnshire-IL-HHC/IT-Support-Intern_26_09289) | Lincolnshire, IL \(HHC\) |  | Dec 17 |
 | Genentech | [2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering \(Operational Intelligence\)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Co-Op---AI-Evaluation-and-Test-Engineering--Operational-Intelligence-_202612-132329) | South San Francisco | 🔄 co-op | Dec 17 |
-| Hitachi | [Robotics Intern](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119) | Novi, MI |  | Dec 17 |
-| Idaho National Laboratory | [Linux System &amp; Cloud Administrator Intern- Spring 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2450) | Idaho Falls, ID | 🎓 3.0+ GPA<br>🌱 spring | Dec 17 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="1" data-total="16">
 

@@ -1,6 +1,6 @@
 # Software
 
-[⬅ Back to the main page](./) · 736 open · page 5 of 7 · updated 2026-12-29
+[⬅ Back to the main page](./) · 737 open · page 5 of 7 · updated 2026-12-30
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="5" data-total="7">
 
@@ -91,9 +91,9 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | SingleStore | [Software Engineer Intern- Engine-2027](https://job-boards.greenhouse.io/singlestore/jobs/8154399)<br><sub>“Sponsorship is available for this position and other select roles”</sub> |  | 🛂✅ sponsors<br>⏳ 60+ days | Sep 14 |
 | Workshop | [Software Engineer Intern \(Summer 2027\)](https://job-boards.greenhouse.io/workshop/jobs/5237900007) | Omaha, NE | ⏳ 60+ days | Sep 14 |
 | SESCO | [Quantitative Research and Trading Intern](https://job-boards.greenhouse.io/sesco/jobs/4284446009) | Pittsburgh | ⏳ 60+ days | Sep 12 |
-| DV Trading | [Quantitative Research Intern - Summer 2027 \(DV Equities\)](https://job-boards.greenhouse.io/dvtrading/jobs/4733133005) | NY | ⏳ 60+ days | Sep 11 |
-| DV Trading | [Quantitative Trading Intern - Summer 2027 \(DV Equities\)](https://job-boards.greenhouse.io/dvtrading/jobs/4702083005) | NY | ⏳ 60+ days | Sep 11 |
-| DV Trading | [Software Developer Intern - Summer 2027 \(DV Equities\)](https://job-boards.greenhouse.io/dvtrading/jobs/4733138005) | NY | ⏳ 60+ days | Sep 11 |
+| DV Trading | [Quantitative Research Intern - Summer 2027 \(DV Equities\)](https://job-boards.greenhouse.io/dvtrading/jobs/4733133005) | NY | ⚠ unverified<br>⏳ 60+ days | Sep 11 |
+| DV Trading | [Quantitative Trading Intern - Summer 2027 \(DV Equities\)](https://job-boards.greenhouse.io/dvtrading/jobs/4702083005) | NY | ⚠ unverified<br>⏳ 60+ days | Sep 11 |
+| DV Trading | [Software Developer Intern - Summer 2027 \(DV Equities\)](https://job-boards.greenhouse.io/dvtrading/jobs/4733138005) | NY | ⚠ unverified<br>⏳ 60+ days | Sep 11 |
 | Emerson | [Software Product Management Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010799)<br><sub>“Legal authorization to work in the country where the internship is located without current or future sponsorship requirements.”</sub> | Austin, TX | 🛂❌ no sponsor<br>⚠ unverified<br>⏳ 60+ days | Sep 11 |
 | Xcimer Energy | [Summer 2027 Internship - Computational and Software Engineering](https://jobs.lever.co/xcimer/fee9965c-8040-4614-8fd1-10bddfe3b911)<br><sub>“Must be a U.S. citizen or national, U.S. permanent resident \(current Green Card holder\), or lawfully admitted into the U.S. as a refugee or…”</sub> | Denver, CO | 🗽 citizens<br>⏳ 60+ days | Sep 11 |
 | Ambarella | [Software Architecture Engineer Intern](https://ambarella.wd108.myworkdayjobs.com/Ambarella/job/US-Headquarters/Software-Architecture-Engineer-Intern_JR100365) | US Headquarters | ⏳ 60+ days | Sep 10 |

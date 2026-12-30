@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1843 open · page 7 of 16 · updated 2026-12-29
+[⬅ Back to the main page](./) · 1845 open · page 7 of 16 · updated 2026-12-30
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="7" data-total="16">
 
@@ -38,6 +38,8 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| DP World | [AI &amp; Analytics \(Talent Management\) Intern](https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/27855)<br><sub>“Please note : This position does not offer sponsorship for employment visas.”</sub> | Charlotte, NC | 🛂❌ no sponsor<br>⚠ unverified | Nov 10 |
+| Entegris | [Solutions Engineering Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Billerica-MA/Solutions-Engineering-Intern_REQ-15884) | Billerica, MA |  | Nov 10 |
 | Etched | [Chip Simulation Software Intern](https://jobs.ashbyhq.com/Etched/27e5bd6b-9357-45f0-9e79-cfa2bf4eeba8) | San Jose |  | Nov 10 |
 | First Quality | [INTERN OR CO-OP - Information Technology](https://firstquality.wd5.myworkdayjobs.com/FIRSTQUALITY/job/US-SC-Anderson/INTERN-OR-CO-OP---Information-Technology_R10403) | US SC Anderson | 🎓 2.8+ GPA<br>🔄 co-op | Nov 10 |
 | General Motors | [2027 Summer Intern – Machine Learning Engineer, AV/AI Platform](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Engineer--AV-AI-Platform_JR-202621695) | Sunnyvale, CA | ⚠ unverified | Nov 10 |
@@ -156,8 +158,6 @@
 | Samsung Research America | [2027 Summer Intern, Generative AI based Imaging and Video R&amp;D](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927216002) | 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 |  | Nov 3 |
 | Sierra Nevada Corporation | [IT Support Technician Intern](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Vandalia-OH/IT-Support-Technician-Intern_R0031330)<br><sub>“IMPORTANT NOTICE: To conform to U.S. Government international trade regulations, applicant must be a U.S. Citizen, lawful permanent resident…”</sub> | Vandalia, OH | 🗽 citizens<br>🔒 clearance<br>⚠ unverified | Nov 3 |
 | Signet Jewelers | [Data Analytics Intern](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Data-Analytics-Intern_REQ_84317) | Support Center - Akron, OH | 🎓 3.0+ GPA | Nov 3 |
-| Spring Venture Group | [Data Integrity Specialist Intern](https://jobs.smartrecruiters.com/SpringVentureGroup1/744000159509589-data-integrity-specialist-intern) | Kansas City, MO | ⚠ unverified | Nov 3 |
-| Stratolaunch | [IT Intern- Summer 2027](https://job-boards.greenhouse.io/stratolaunch/jobs/5471933008)<br><sub>“For purposes of transparency, U.S. Citizenship may be required for some positions with a government clearance and certain other restricted p…”</sub> | Mojave, CA | 🗽 citizens<br>🔒 clearance | Nov 3 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="7" data-total="16">
 

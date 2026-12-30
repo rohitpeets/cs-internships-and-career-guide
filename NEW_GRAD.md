@@ -1,6 +1,6 @@
 # New Grad
 
-[⬅ Back to the main page](./) · 98 open · updated 2026-12-29
+[⬅ Back to the main page](./) · 99 open · updated 2026-12-30
 
 **Click a job title to open the company's application page.**
 
@@ -33,11 +33,11 @@
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
 | Ciena | [Software Engineer - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/Senior-Software-Engineer_R030779) | Atlanta |  | Dec 23 |
+| Databricks | [AI FDE \(Forward Deployed Engineer\) - New Grad \(2027\)](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) | New York City, New York; San Francisco, CA |  | Dec 23 |
 | Amentum | [Entry Level Software Engineer](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0148259)<br><sub>“Note: US Citizenship is required to maintain a Secret”</sub> | US-VA-Dahlgren | 🗽 citizens | Dec 21 |
 | Leidos | [Entry Level Radar Signal Processing Engineer](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Entry-Level-Radar-Signal-Processing-Engineer_R-00199648) | Huntsville, AL |  | Dec 21 |
 | Exol | [New Grad- Software Engineer, Integrated Testing](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Software-Engineer--Integrated-Testing_R8497) | USA Wilmington, MA - ITC |  | Dec 17 |
 | SAIC | [Entry-Level Java Developer](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619997)<br><sub>“Citizenship – Must be a US Citizen.”</sub> | Ashburn, VA | 🗽 citizens<br>🔒 public trust | Dec 14 |
-| Atoms | [AI Researcher - New Grad \(BS/MS\)](https://job-boards.greenhouse.io/atoms/jobs/8980548002) | San Francisco, CA | ⚠ unverified | Dec 11 |
 | SpaceX | [New Graduate Software Engineer \(Starshield\)](https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002)<br><sub>“ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a \(i\) U.S. citizen or national, \(ii\) U.S. lawful, per…”</sub> | Hawthorne, CA | 📜 ITAR<br>🔒 top secret | Dec 11 |
 | Amentum | [Software \(FSW\) Requirements Engineer \(Early Career\) ES3](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-AL-Huntsville/Software--FSW--Requirements-Engineer--Early-Career--ES3_R0175863)<br><sub>“Proof of U.S. Citizenship is required.”</sub> | US-AL-Huntsville | 🗽 citizens | Dec 10 |
 | General Motors | [Software Engineer AV HIL Platform and Services \(Early Career\)](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139) | Sunnyvale, CA |  | Dec 4 |
@@ -72,6 +72,7 @@
 | Voloridge Investment Management | [Quantitative Developer - New University Graduate](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4419326009) | Jupiter, FL | ⏳ 60+ days | Sep 24 |
 | ZipRecruiter | [Software Engineer - New Grad](https://job-boards.greenhouse.io/ziprecruiter/jobs/8127108) | Santa Monica, CA | ⏳ 60+ days | Sep 24 |
 | Anduril Industries | [2027 Early Career Firmware Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5246141007?gh_jid=5246141007)<br><sub>“Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required…”</sub> | Costa Mesa, CA | 🗽 citizens<br>⏳ 60+ days | Sep 22 |
+| Together AI | [Software Engineer, New Grad \(2027\)](https://job-boards.greenhouse.io/togetherai/jobs/5211582007) | San Francisco | ⏳ 60+ days | Sep 18 |
 | SingleStore | [Software Engineer-Engine-New Grad 2027](https://job-boards.greenhouse.io/singlestore/jobs/8205427) |  | ⏳ 60+ days | Sep 15 |
 | SingleStore | [Software Engineer-Helios-New Grad 2027](https://job-boards.greenhouse.io/singlestore/jobs/8205389) |  | ⏳ 60+ days | Sep 15 |
 | SpaceX | [New Graduate Engineer, Security Software \(Starshield\)](https://boards.greenhouse.io/spacex/jobs/8802897002?gh_jid=8802897002)<br><sub>“ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a \(i\) U.S. citizen or national, \(ii\) U.S. lawful, per…”</sub> | Washington, DC | 📜 ITAR<br>🔒 top secret<br>⏳ 60+ days | Sep 11 |

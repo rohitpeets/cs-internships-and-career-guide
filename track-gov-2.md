@@ -1,6 +1,6 @@
 # Government and defense
 
-[⬅ Back to the main page](./) · 218 open · page 2 of 2 · updated 2026-12-29
+[⬅ Back to the main page](./) · 219 open · page 2 of 2 · updated 2026-12-30
 
 <div class="pager-bar" markdown="1" data-stem="track-gov" data-page="2" data-total="2">
 
@@ -40,10 +40,11 @@ A posting is on this page if its title names government, a national lab or defen
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (189)
+## Internships (190)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Regeneron | [2027 Co-op Laboratory Automation &amp; Robotics Engineering](https://regeneron.wd1.myworkdayjobs.com/US_Only_University_Relations_Career/job/TARRYTOWN/XMLNAME-2027-Co-op-Laboratory-Automation---Robotics-Engineering_R51030) | TARRYTOWN | 🏛 gov<br>🔄 co-op<br>⏳ 60+ days | Oct 2 |
 | Radiance Technologies | [Software Engineer Intern Spring/Summer 2027](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Dayton-Office/Software-Engineer-Intern-Spring-Summer-2027_HR102443)<br><sub>“US Citizenship with the ability to obtain a security clearance”</sub> | Dayton Office | 🔒 clearance<br>🎓 3.0+ GPA<br>🌱 spring<br>⏳ 60+ days | Oct 1 |
 | Muon Space | [Flight Software Engineering Intern \(Summer 2027\)](https://job-boards.greenhouse.io/muonspace/jobs/5247725007)<br><sub>“To conform to U.S. Government export regulations applicable to that information, applicant must either be \(A\) a U.S. person, defined as a \(i…”</sub> | San Jose, CA | 🗽 citizens<br>⏳ 60+ days | Sep 30 |
 | AeroVironment | [Titan-SV Software Engineer Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Leesburg-VA/Titan-SV-Software-Engineer-Intern_8901)<br><sub>“U.S. Citizenship required”</sub> | Leesburg, VA | 🗽 citizens<br>🎓 3.0+ GPA<br>⚠ unverified<br>⏳ 60+ days | Sep 29 |

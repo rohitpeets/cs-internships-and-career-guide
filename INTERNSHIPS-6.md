@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1843 open · page 6 of 16 · updated 2026-12-29
+[⬅ Back to the main page](./) · 1845 open · page 6 of 16 · updated 2026-12-30
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="6" data-total="16">
 
@@ -38,6 +38,8 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Corning | [Science &amp; Technology - HPC DevOps Engineer Intern - Summer 2027](https://corningjobs.corning.com/job/Corning-Science-&-Technology-HPC-DevOps-Engineer-Intern-Summer-2027-NY-14831/1448743700/) | City of Corning, NY |  | — |
+| Direct Supply | [Software Engineer Intern](https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/Software-Engineer-Intern_REQ-2026-2559) | Milwaukee, WI |  | Nov 16 |
 | DwyerOmega | [Software Engineering Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4640548) | Westerville, OH |  | — |
 | Eaton | [Early Career Internship Program: Engineering Technology - Embedded Systems](https://eaton.eightfold.ai/careers/job/687238043804-early-career-internship-program-engineering-technology-embedded-systems-moon-township-pennsylvania-usa-15108) | Raleigh, NC |  | — |
 | Eaton | [Early Career Internship Program: Information Technology](https://eaton.eightfold.ai/careers/job/687239381332-early-career-internship-program-information-technology-raleigh-north-carolina-usa-27615) | Raleigh, NC |  | — |
@@ -67,7 +69,7 @@
 | Schweitzer Engineering Laboratories \(SEL\) | [Software Engineer Intern](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Software-Engineer-Intern_2026-24060) | Washington - Pullman | ⚠ unverified | Nov 16 |
 | Software Engineering Institute / Carnegie Mellon University | [AI Engineer Intern - Mission Innovation Lab \(Summer 2027\)](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364-1)<br><sub>“· You will be subject to a background check and must be eligible to work in the United States without Visa sponsorship.”</sub> | Pittsburgh, PA | 🛂❌ no sponsor | Nov 16 |
 | State of Wisconsin Investment Board | [Information Security Intern](https://swib.wd12.myworkdayjobs.com/EXT/job/Madison-Wisconsin/Information-Security-Intern_R-001332) | Madison WI |  | Nov 16 |
-| Synopsys | [Physics AI Internship \(Summer 2027\)](https://synopsys.avature.net/careers/JobDetail/Intern-Technical-Engineering-19536/19536) | Sunnyvale, CA |  | — |
+| Synopsys | [Physics AI Internship \(Summer 2027\)](https://synopsys.avature.net/careers/JobDetail/Intern-Technical-Engineering-19536/19536) | Sunnyvale, CA | ⚠ unverified | — |
 | The Aerospace Corporation | [2027 Embedded Software Engineering Grad Intern](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Embedded-Software-Engineering-Grad-Intern_R016950)<br><sub>“U.S citizenship is required to obtain a security clearance.”</sub> | El Segundo, CA | 🗽 citizens<br>🔒 clearance<br>🎓 3.0+ GPA | Nov 16 |
 | The Aerospace Corporation | [2027 Hardware Security Engineering Grad Intern](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Hardware-Security-Engineering-Grad-Intern_R016953)<br><sub>“U.S citizenship is required to obtain a security clearance.”</sub> | El Segundo, CA | 🗽 citizens<br>🔒 clearance<br>🎓 3.0+ GPA | Nov 16 |
 | The Aerospace Corporation | [2027 Hardware Security Engineering Undergrad Intern](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Hardware-Security-Engineering-Undergrad--Intern_R016954)<br><sub>“U.S citizenship is required to obtain a security clearance.”</sub> | El Segundo, CA | 🗽 citizens<br>🔒 clearance<br>🎓 3.0+ GPA<br>⚠ unverified | Nov 16 |
@@ -107,7 +109,7 @@
 | AeroVironment | [Software Engineering Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Lawrence-KS/Software-Engineering-Intern_9360)<br><sub>“ITAR Requirement: This position requires access to information that is subject to compliance with the International Traffic Arms Regulations…”</sub> | Lawrence, KS | 📜 ITAR<br>🎓 3.0+ GPA<br>⚠ unverified | Nov 12 |
 | ASML | [Internship - Data Scientist](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Data-Scientist_J-00356462) | Wilton, CT |  | Nov 12 |
 | Austal USA | [Information Technology Intern](https://austalusa.wd1.myworkdayjobs.com/austal/job/Mobile-AL/Information-Technology-Intern_R0012220) | Mobile, AL | 🎓 2.0+ GPA | Nov 12 |
-| Bosch Group | [AI Research Intern – Time Series Foundation Models](https://jobs.smartrecruiters.com/BoschGroup/744000161339309-ai-research-intern-time-series-foundation-models) | Sunnyvale, CA |  | Nov 12 |
+| Bosch Group | [AI Research Intern – Time Series Foundation Models](https://jobs.smartrecruiters.com/BoschGroup/744000161339309-ai-research-intern-time-series-foundation-models) | Sunnyvale, CA | ⚠ unverified | Nov 12 |
 | Cboe Global Markets | [DevOps Intern](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Overland-Park-OPX/Trade-Desk-Intern_R-4659)<br><sub>“This position is not eligible for visa sponsorship.”</sub> | Overland Park OPX | 🛂❌ no sponsor<br>⚠ unverified | Nov 12 |
 | Duetti | [2027 Summer Internship - Data](https://jobs.lever.co/duetti/9db49695-8ec8-40ad-b780-c73bb4594567) | New York, NY |  | Nov 12 |
 | Entegris | [Commercial IT Summer Intern - Summer 2027](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Aurora-IL/Commercial-IT-Summer-Intern---Summer-2027_REQ-15869) | Aurora, IL | ⚠ unverified | Nov 12 |
@@ -156,8 +158,6 @@
 | Astranis | [Embedded Software Developer, Network/Payload Intern \(Summer 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4704569006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco | 🗽 citizens | Nov 10 |
 | Carlisle | [AI &amp; Data Science Intern](https://jobs.smartrecruiters.com/Carlisle/3743990016774046-ai-data-science-intern) | Carlisle, PA | 🎓 3.0+ GPA<br>⚠ unverified | Nov 10 |
 | Clarios | [IT Digital/AI Intern \(Summer 2027\)](https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/United-States-Wisconsin-Milwaukee/IT-Digital-AI-Intern--Summer-2027-_WD49910)<br><sub>“PLEASE NOTE that applicants must be authorized to work for any employer in the US without the need for sponsorship, now or in the future.”</sub> | United States, Wisconsin, Milwaukee | 🛂❌ no sponsor<br>⚠ unverified | Nov 10 |
-| DP World | [AI &amp; Analytics \(Talent Management\) Intern](https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/27855)<br><sub>“Please note : This position does not offer sponsorship for employment visas.”</sub> | Charlotte, NC | 🛂❌ no sponsor<br>⚠ unverified | Nov 10 |
-| Entegris | [Solutions Engineering Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Billerica-MA/Solutions-Engineering-Intern_REQ-15884) | Billerica, MA |  | Nov 10 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="6" data-total="16">
 

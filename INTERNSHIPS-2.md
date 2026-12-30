@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1843 open · page 2 of 16 · updated 2026-12-29
+[⬅ Back to the main page](./) · 1845 open · page 2 of 16 · updated 2026-12-30
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="2" data-total="16">
 
@@ -38,6 +38,8 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Hitachi | [Robotics Intern](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119) | Novi, MI |  | Dec 17 |
+| Idaho National Laboratory | [Linux System &amp; Cloud Administrator Intern- Spring 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2450) | Idaho Falls, ID | 🎓 3.0+ GPA<br>🌱 spring | Dec 17 |
 | ITW | [DevOps Summer Intern 2027](https://itw.wd5.myworkdayjobs.com/External/job/Remote-FL---Job-Posting-Location-Only/DevOps-Summer-Intern-2027_JR11780) | Remote FL - Job Posting Location Only | 🌐 remote | Dec 17 |
 | Mayo Clinic | [Intern - IT Supplier Management - Hybrid](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/398117) | Rochester, MN |  | Dec 17 |
 | Monolithic Power Systems, Inc | [iOS / iPadOS Engineering Intern](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190) | San Jose - CA |  | Dec 17 |
@@ -156,8 +158,6 @@
 | Renesas Electronics | [Intern Validation Engineer](https://jobs.smartrecruiters.com/RenesasElectronics/744000166642639-intern-validation-engineer) | Catania, IT |  | Dec 11 |
 | Rocket Lab USA | [Flight Software Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003)<br><sub>“FOR CANDIDATES SEEKING TO WORK IN US OFFICES ONLY: To conform to U.S. Government space technology export regulations, including the Internat…”</sub> | Long Beach, CA | 🗽 citizens<br>🎓 3.0+ GPA | Dec 11 |
 | Skydio | [Wireless Hardware Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea) | San Mateo, CA |  | Dec 11 |
-| Thornton Tomasetti | [AI &amp; Computer Vision Intern](https://tt.wd503.myworkdayjobs.com/ThorntonTomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675) | New York, NY |  | Dec 11 |
-| Toyota Research Institute | [Human-Centered AI Research Intern, Human Computer Interaction](https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e) | Los Altos, CA |  | Dec 11 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="2" data-total="16">
 

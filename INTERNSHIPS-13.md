@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1843 open · page 13 of 16 · updated 2026-12-29
+[⬅ Back to the main page](./) · 1845 open · page 13 of 16 · updated 2026-12-30
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="13" data-total="16">
 
@@ -38,6 +38,8 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Idaho National Laboratory | [Cyber Security Research Intern - Summer 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2093) | Idaho Falls, ID | 🎓 3.0+ GPA<br>⏳ 60+ days | Sep 22 |
+| KLA | [Algorithm Engineering Intern \(AI, Computer Vision &amp; Software Engineering\)](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Algorithm-Engineering-Intern--AI--Computer-Vision---Software-Engineering-_2641392-2) | Milpitas, CA | ⏳ 60+ days | Sep 22 |
 | KLA | [Software Engineering Intern \(C++, Unix\)](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325-1) | Milpitas, CA | ⏳ 60+ days | Sep 22 |
 | Tanium | [Security Engineering Intern](https://job-boards.greenhouse.io/tanium/jobs/8176398) | Durham, NC \(Hybrid\) | 🎓 3.5+ GPA<br>⏳ 60+ days | Sep 22 |
 | Tencent | [IT Operations Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/IT-Operations-Intern_R108176-2) | US-California-Palo Alto | ⏳ 60+ days | Sep 22 |
@@ -134,9 +136,9 @@
 | Allegion | [Summer Intern - Hardware Engineering - Indianapolis, Indiana](https://allegion.wd5.myworkdayjobs.com/careers/job/Indianapolis-IN---Hague-Rd/Summer-Intern---Hardware-Engineering---Indianapolis--Indiana_JR37467-1)<br><sub>“The company does not intend to provide sponsorship for employment visa status \(e.g., H-1B, TN, etc.\) for this employment position.”</sub> | Indianapolis, IN - Hague Rd | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>⚠ unverified<br>⏳ 60+ days | Sep 11 |
 | Baird | [Internship – IT Data &amp; Analytics \(Year-Round\)](https://wd1.myworkdaysite.com/recruiting/baird/Careers/job/WI-Milwaukee/Internship---IT-Data---Analytics--Year-Round-_R20261012-1) | WI-Milwaukee | ⏳ 60+ days | Sep 11 |
 | Baird | [Internship – IT Service Desk \(Year-Round\)](https://wd1.myworkdaysite.com/recruiting/baird/Careers/job/WI-Milwaukee/Internship---IT-Service-Desk--Year-Round-_R20261014-1) | WI-Milwaukee | ⏳ 60+ days | Sep 11 |
-| DV Trading | [Quantitative Research Intern - Summer 2027 \(DV Equities\)](https://job-boards.greenhouse.io/dvtrading/jobs/4733133005) | NY | ⏳ 60+ days | Sep 11 |
-| DV Trading | [Quantitative Trading Intern - Summer 2027 \(DV Equities\)](https://job-boards.greenhouse.io/dvtrading/jobs/4702083005) | NY | ⏳ 60+ days | Sep 11 |
-| DV Trading | [Software Developer Intern - Summer 2027 \(DV Equities\)](https://job-boards.greenhouse.io/dvtrading/jobs/4733138005) | NY | ⏳ 60+ days | Sep 11 |
+| DV Trading | [Quantitative Research Intern - Summer 2027 \(DV Equities\)](https://job-boards.greenhouse.io/dvtrading/jobs/4733133005) | NY | ⚠ unverified<br>⏳ 60+ days | Sep 11 |
+| DV Trading | [Quantitative Trading Intern - Summer 2027 \(DV Equities\)](https://job-boards.greenhouse.io/dvtrading/jobs/4702083005) | NY | ⚠ unverified<br>⏳ 60+ days | Sep 11 |
+| DV Trading | [Software Developer Intern - Summer 2027 \(DV Equities\)](https://job-boards.greenhouse.io/dvtrading/jobs/4733138005) | NY | ⚠ unverified<br>⏳ 60+ days | Sep 11 |
 | Emerson | [Software Product Management Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010799)<br><sub>“Legal authorization to work in the country where the internship is located without current or future sponsorship requirements.”</sub> | Austin, TX | 🛂❌ no sponsor<br>⚠ unverified<br>⏳ 60+ days | Sep 11 |
 | Faith Technologies | [IT Internships -Summer 2027](https://faithtechnologies.wd1.myworkdayjobs.com/FTI/job/WI---Menasha/IT-Internship-Summer-2027_R12062-1) | WI - Menasha | ⚠ unverified<br>⏳ 60+ days | Sep 11 |
 | Faith Technologies Incorporated \(FTI\) | [IT Internships -Summer 2027](https://faithtechnologies.wd1.myworkdayjobs.com/FTI_Intern/job/WI---Menasha/IT-Internship-Summer-2027_R12062) | WI - Menasha | ⚠ unverified<br>⏳ 60+ days | Sep 11 |
@@ -156,8 +158,6 @@
 | Emerson | [Software Engineering Co-op \(Jun-Dec 2027\)](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010738) | Eden Prairie, MN | 🔄 co-op<br>⏳ 60+ days | Sep 10 |
 | Hearst | [Software Engineering Intern](https://eevd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2027455) | Indianapolis, IN | 🎓 3.4+ GPA<br>⏳ 60+ days | Sep 10 |
 | Ketjen | [Ketjen Summer 2027 Data Science Internship](https://albemarle.wd5.myworkdayjobs.com/KetjenExternal/job/Houston-Texas-United-States-of-America/Ketjen-Summer-2027-Data-Science-Internship_REQ-31411) | Houston, TX | 🎓 3.0+ GPA<br>⚠ unverified<br>⏳ 60+ days | Sep 10 |
-| National Information Solutions Cooperative | [Intern - Technical \(IT\) Services](https://job-boards.greenhouse.io/testnisc/jobs/8192033) | Lake Saint Louis, MO | ⏳ 60+ days | Sep 10 |
-| National Information Solutions Cooperative | [Intern - Technical \(IT\) Services](https://job-boards.greenhouse.io/testnisc/jobs/8192097) | Cedar Rapids, IA | ⏳ 60+ days | Sep 10 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="13" data-total="16">
 

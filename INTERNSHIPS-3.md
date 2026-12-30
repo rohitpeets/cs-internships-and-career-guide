@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1843 open · page 3 of 16 · updated 2026-12-29
+[⬅ Back to the main page](./) · 1845 open · page 3 of 16 · updated 2026-12-30
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="3" data-total="16">
 
@@ -38,6 +38,8 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Thornton Tomasetti | [AI &amp; Computer Vision Intern](https://tt.wd503.myworkdayjobs.com/ThorntonTomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675) | New York, NY |  | Dec 11 |
+| Toyota Research Institute | [Human-Centered AI Research Intern, Human Computer Interaction](https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e) | Los Altos, CA |  | Dec 11 |
 | ABB | [Computer Engineering Intern - Summer 2027](https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Greenville-South-Carolina-United-States-of-America/Computer-Engineering-Intern---Summer-2027_JR00048883) | Greenville, SC |  | Dec 10 |
 | Analog Devices | [Design Verification Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-NC-Durham/Design-Verification-Engineer-Intern_R269966) | US, NC, Durham |  | Dec 10 |
 | AstraZeneca | [Biologics Engineering Intern: Benchmarking AI-Guided Bispecific Antibody Design and Characterization](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Biologics-Engineering-Intern--Benchmarking-AI-Guided-Bispecific-Antibody-Design-and-Characterization_R-266326) | US - Gaithersburg - MD |  | Dec 10 |
@@ -156,8 +158,6 @@
 | KLA | [Computer Vision / Algorithm Engineering Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019) | Milpitas, CA |  | Dec 2 |
 | M&amp;T Bank | [Technology Intern - Summer 2027](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627) | Buffalo, NY | 🎓 3.0+ GPA | Dec 2 |
 | Minitab | [DevOps Software Engineering Intern](https://job-boards.greenhouse.io/minitab/jobs/8222281003) | State College, PA |  | Dec 2 |
-| Motorola Solutions | [Cyber Security - 2027 Summer Internship \(Chicago Hybrid\)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Cyber-Security---2027-Summer-Internship--Chicago-Hybrid-_R71344)<br><sub>“Employer work permit sponsorship is not available for this position.”</sub> | Chicago, IL | 🛂❌ no sponsor | Dec 2 |
-| Rivian and Volkswagen Group Technologies | [Data Engineering Intern - AI &amp; Analytics \(May/June - December 2027\)](https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c) | Palo Alto, CA |  | Dec 2 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="3" data-total="16">
 

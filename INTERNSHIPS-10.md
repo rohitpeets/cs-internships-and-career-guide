@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1843 open · page 10 of 16 · updated 2026-12-29
+[⬅ Back to the main page](./) · 1845 open · page 10 of 16 · updated 2026-12-30
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="10" data-total="16">
 
@@ -38,6 +38,8 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Heidelberg Materials | [IT Intern](https://heidelbergmaterials.wd3.myworkdayjobs.com/Global_HM_Career_Site/job/Irving-TX/IT-Intern_JR10019234) | Irving, TX | ⏳ 60+ days | Oct 20 |
+| Hewlett Packard Enterprise | [Embedded Software Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Roseville-California-United-States-of-America/Embedded-Software-Engineering-Intern_1214088) | Roseville, CA | ⏳ 60+ days | Oct 20 |
 | Humble Robotics | [Embedded Software Engineer, 2027 Internship](https://jobs.lever.co/humble-robotics/8d1fb5d7-9b07-4fac-8c39-e395dca7f2b3) | San Francisco | ⏳ 60+ days | Oct 20 |
 | Hunkemöller | [Internship IT - Analytics Engineering](https://hkm.wd3.myworkdayjobs.com/Hunkemoller_External_Career_Site/job/Headquarters-International/Internship-IT---Analytics-Engineering_JR78659) | Headquarters International | ⚠ unverified<br>⏳ 60+ days | Oct 20 |
 | Hunkemöller | [Internship IT - Technology Enablement](https://hkm.wd3.myworkdayjobs.com/Hunkemoller_External_Career_Site/job/Headquarters-International/Internship-IT---Technology-Enablement_JR78662) | Headquarters International | ⚠ unverified<br>⏳ 60+ days | Oct 20 |
@@ -156,8 +158,6 @@
 | Hewlett Packard Enterprise | [Hardware Service Engineer Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Hardware-Service-Engineer-Intern_1213403) | Spring, TX | ⏳ 60+ days | Oct 12 |
 | Hewlett Packard Enterprise | [Product software development - Internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Product-software-development---Internship_1213045) | Aguadilla, Puerto Rico, Puerto Rico | ⏳ 60+ days | Oct 12 |
 | Hewlett Packard Enterprise | [VLSI Design Verification Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/VLSI-Design-Verification-Intern_1213399) | Ft. Collins, CO | ⏳ 60+ days | Oct 12 |
-| Hewlett Packard Enterprise | [VLSI Logic Design Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/VLSI-Logic-Design-Intern_1213411) | Chippewa Falls, WI | ⏳ 60+ days | Oct 12 |
-| Hewlett Packard Enterprise | [VLSI Logic Design Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/VLSI-Logic-Design-Intern_1213412) | Ft. Collins, CO | ⏳ 60+ days | Oct 12 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="10" data-total="16">
 
