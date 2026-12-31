@@ -50,6 +50,8 @@ To check a guess before adding it, put it in `GUESSES` in `scripts/probe_sources
 
 **Tracks and terms.** Each job's track (software, embedded, hardware, security, IT, data) and term (co-op, fall, spring, part-time) is read from its title at build time by `track()` and `terms()` in `classify.py`; government/defense is a second flag (`is_gov()`). `build_readme.py` writes `track-*.md` from them. The OA, minimum GPA and clearance-level tags come from the posting text at fetch time, so older rows only get them after the next fetch. To fix a wrong track, add the title to `test_track_from_title` first.
 
+**Changing colors.** Every track has one color, set once at the top of `assets/css/site.css` (`--t-software` and so on). The map, tiles, filters, badges and page titles all read it. White text has to stay readable on it. A new track also needs a line on both maps and a tile in `index.html`, and a drawing in `assets/art.svg`; a test checks that.
+
 ## How it runs
 
 - **GitHub Action, daily** (`.github/workflows/daily.yml`): tests first, then Greenhouse, Lever, Ashby, SmartRecruiters, Amazon and Eightfold (Netflix is currently blocked by its robots.txt, see `data/blocked.json`), then merge, classify, validate, and build the pages. Failures email the repo owner. The log is in the Actions tab. Its last step fails the run, and so emails you, when the laptop's data is more than 36 hours old.

@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 {% seo %}
-    <meta name="theme-color" content="#fdfdfb" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#132039" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#111827" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#111827" media="(prefers-color-scheme: dark)">
     <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
     <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
     {%- comment -%} Preload the fonts used above the fold, so they're ready before first paint and nothing shifts. {%- endcomment %}
     <link rel="preload" href="{{ '/assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="{{ '/assets/fonts/newsreader-latin-600-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{{ '/assets/fonts/overpass-latin-variable.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
     {%- comment -%} Set the theme before the stylesheet applies, so there's no flash of the wrong one. {%- endcomment %}
     <script>(function(){document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark')t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
     <link rel="stylesheet" href="{{ '/assets/css/site.css?v=' | append: site.github.build_revision | relative_url }}">
@@ -55,8 +55,17 @@
     {% else %}
       {% assign is_table = false %}
       {% if is_board or u == '/guides/' %}{% assign is_table = true %}{% endif %}
-      <main id="main" class="page prose{% if is_table %} wide{% endif %}{% if is_board %} board{% endif %}">
+      {%- comment -%} The page title sits on its section's color: a track's own, or lists / tools / guides. {%- endcomment %}
+      {% assign k = "" %}{% if u contains '/track-' %}{% assign k = u | split: '/track-' | last | split: '.' | first | split: '-' | first %}{% endif %}
+      {% assign is_tool = false %}
+      {% if u == '/today.html' or u == '/where.html' or u == '/tracker.html' or u == '/RESEARCH.html' %}{% assign is_tool = true %}{% endif %}
+      <main id="main" class="page prose{% if is_table %} wide{% endif %}{% if is_board %} board{% endif %}{% if is_tool %} tools-page{% endif %}"{% if k != "" %} data-k="{{ k }}"{% endif %}>
         {{ content }}
+        {%- if k != "" %}{% assign art = k %}{% assign shade = k %}
+        {%- elsif u == '/today.html' or u == '/where.html' %}{% assign art = "calendar" %}{% assign shade = "it" %}
+        {%- elsif is_board or is_tool %}{% assign art = "papers" %}{% assign shade = "software" %}
+        {%- else %}{% assign art = "books" %}{% assign shade = "embedded" %}{% endif %}
+        <svg class="art title-art" data-k="{{ shade }}" aria-hidden="true" focusable="false"><use href="{{ '/assets/art.svg' | relative_url }}#{{ art }}"/></svg>
       </main>
     {% endif %}
 

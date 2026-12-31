@@ -8,22 +8,63 @@ seo:
 {% assign s = site.data.stats %}
 {% assign t = s.tracks %}
 <main id="main" class="wrap">
-  <section class="hero" aria-labelledby="hero-title">
-    <span class="margin-note" aria-hidden="true">for CS &amp; CE students, any school</span>
+  <section class="hero map-clip" aria-labelledby="hero-title">
+    <div class="scene" aria-hidden="true">
+      <i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i>
+      <svg class="art o-it" data-k="it" aria-hidden="true" focusable="false"><use href="{{ '/assets/art.svg' | relative_url }}#it"/></svg>
+      <svg class="art o-data" data-k="data" aria-hidden="true" focusable="false"><use href="{{ '/assets/art.svg' | relative_url }}#data"/></svg>
+      <svg class="art o-security" data-k="security" aria-hidden="true" focusable="false"><use href="{{ '/assets/art.svg' | relative_url }}#security"/></svg>
+      <svg class="art o-software" data-k="software" aria-hidden="true" focusable="false"><use href="{{ '/assets/art.svg' | relative_url }}#software"/></svg>
+      <svg class="art o-hardware" data-k="hardware" aria-hidden="true" focusable="false"><use href="{{ '/assets/art.svg' | relative_url }}#hardware"/></svg>
+    </div>
     <h1 id="hero-title">The internship board and guide I wish I'd had as a freshman.</h1>
-    <svg class="scribble" viewBox="0 0 560 22" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-      <path d="M4 14 C 90 4, 180 20, 270 11 S 450 6, 556 13" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
-    </svg>
     <p class="lede">Internships, new-grad jobs and early programs, copied straight from company career sites. Plus the notes I'd pass to a younger student: resumes, projects, applying, interviews, and what to do if you started late.</p>
     <div class="actions">
       <a class="btn primary" href="{{ '/where.html' | relative_url }}">Make my plan</a>
       <a class="btn" href="{{ '/INTERNSHIPS.html' | relative_url }}">Browse {{ s.internships | default: "all" }} internships</a>
     </div>
     <p class="meta">Last updated {{ s.updated | date: "%B %-d, %Y" }}. The board checks {{ s.boards }} company career sites every day. It's free, and there's nothing to sign up for.</p>
+    <svg class="map map-wide" height="296" viewBox="0 0 1132 296" preserveAspectRatio="xMinYMid slice" role="group" aria-label="Career tracks">
+      <path data-k="software" d="M-2000 119H400L487 32H4000"/>
+      <path data-k="data" d="M-2000 130H422L480 72H4000"/>
+      <path data-k="it" d="M-2000 141H444L473 112H4000"/>
+      <path data-k="security" d="M-2000 152H4000"/>
+      <path data-k="hardware" d="M-2000 163H444L473 192H4000"/>
+      <path data-k="embedded" d="M-2000 174H422L480 232H4000"/>
+      <path data-k="gov" d="M-2000 185H400L487 272H4000"/>
+      <rect x="84" y="107" width="22" height="90" rx="11"/>
+      <text x="118" y="103">Freshman year</text>
+      <a href="{{ '/track-software.html' | relative_url }}"><rect class="hit" x="726" y="5" width="250" height="38"/><circle cx="740" cy="32" r="8"/><text x="758" y="22">Software</text></a>
+      <a href="{{ '/track-data.html' | relative_url }}"><rect class="hit" x="726" y="45" width="250" height="38"/><circle cx="740" cy="72" r="8"/><text x="758" y="62">Data and ML</text></a>
+      <a href="{{ '/track-it.html' | relative_url }}"><rect class="hit" x="726" y="85" width="250" height="38"/><circle cx="740" cy="112" r="8"/><text x="758" y="102">IT and networking</text></a>
+      <a href="{{ '/track-security.html' | relative_url }}"><rect class="hit" x="726" y="125" width="250" height="38"/><circle cx="740" cy="152" r="8"/><text x="758" y="142">Security</text></a>
+      <a href="{{ '/track-hardware.html' | relative_url }}"><rect class="hit" x="726" y="165" width="250" height="38"/><circle cx="740" cy="192" r="8"/><text x="758" y="182">Hardware and chips</text></a>
+      <a href="{{ '/track-embedded.html' | relative_url }}"><rect class="hit" x="726" y="205" width="250" height="38"/><circle cx="740" cy="232" r="8"/><text x="758" y="222">Embedded and firmware</text></a>
+      <a href="{{ '/track-gov.html' | relative_url }}"><rect class="hit" x="726" y="245" width="250" height="38"/><circle cx="740" cy="272" r="8"/><text x="758" y="262">Government and defense</text></a>
+    </svg>
+    <svg class="map map-small" width="340" height="296" viewBox="0 0 340 296" role="group" aria-label="Career tracks">
+      <path data-k="software" d="M-2000 119H62L149 32H4000"/>
+      <path data-k="data" d="M-2000 130H74L132 72H4000"/>
+      <path data-k="it" d="M-2000 141H86L115 112H4000"/>
+      <path data-k="security" d="M-2000 152H4000"/>
+      <path data-k="hardware" d="M-2000 163H86L115 192H4000"/>
+      <path data-k="embedded" d="M-2000 174H74L132 232H4000"/>
+      <path data-k="gov" d="M-2000 185H62L149 272H4000"/>
+      <rect x="8" y="107" width="22" height="90" rx="11"/>
+      <text x="0" y="82">Freshman<tspan x="0" dy="18">year</tspan></text>
+      <a href="{{ '/track-software.html' | relative_url }}"><rect class="hit" x="132" y="5" width="208" height="38"/><circle cx="146" cy="32" r="8"/><text x="164" y="22">Software</text></a>
+      <a href="{{ '/track-data.html' | relative_url }}"><rect class="hit" x="132" y="45" width="208" height="38"/><circle cx="146" cy="72" r="8"/><text x="164" y="62">Data and ML</text></a>
+      <a href="{{ '/track-it.html' | relative_url }}"><rect class="hit" x="132" y="85" width="208" height="38"/><circle cx="146" cy="112" r="8"/><text x="164" y="102">IT and networking</text></a>
+      <a href="{{ '/track-security.html' | relative_url }}"><rect class="hit" x="132" y="125" width="208" height="38"/><circle cx="146" cy="152" r="8"/><text x="164" y="142">Security</text></a>
+      <a href="{{ '/track-hardware.html' | relative_url }}"><rect class="hit" x="132" y="165" width="208" height="38"/><circle cx="146" cy="192" r="8"/><text x="164" y="182">Hardware and chips</text></a>
+      <a href="{{ '/track-embedded.html' | relative_url }}"><rect class="hit" x="132" y="205" width="208" height="38"/><circle cx="146" cy="232" r="8"/><text x="164" y="222">Embedded and firmware</text></a>
+      <a href="{{ '/track-gov.html' | relative_url }}"><rect class="hit" x="132" y="245" width="208" height="38"/><circle cx="146" cy="272" r="8"/><text x="164" y="262">Government and defense</text></a>
+    </svg>
   </section>
 
-  <section class="block" id="jobs" aria-labelledby="jobs-title">
-    <h2 id="jobs-title"><span class="mark-h">The lists</span></h2>
+  <div class="edge" aria-hidden="true"><svg class="art" data-k="software" aria-hidden="true" focusable="false"><use href="{{ '/assets/art.svg' | relative_url }}#papers"/></svg></div>
+  <section class="block band" id="jobs" aria-labelledby="jobs-title">
+    <h2 id="jobs-title">The lists</h2>
     <p class="sub">Each list shows where a job is, when it was posted, and any rules the posting states (citizenship, clearance, sponsorship), quoted from the posting itself.</p>
     {% if s.unverified and s.unverified > 0 %}<p class="sub">A row marked <strong>⚠</strong> is one the board couldn't re-check on its last run, so it may already have closed: {{ s.unverified }} of {{ s.total }} right now. Everything else was on the company's own feed or careers page at its last check.</p>{% endif %}
     <div class="grid jobs">
@@ -50,56 +91,57 @@ seo:
     </div>
   </section>
 
-  <section class="block" id="tools" aria-labelledby="tools-title">
-    <h2 id="tools-title"><span class="mark-h">Stay on track</span></h2>
+  <div class="edge" aria-hidden="true"><svg class="art" data-k="it" aria-hidden="true" focusable="false"><use href="{{ '/assets/art.svg' | relative_url }}#calendar"/></svg></div>
+  <section class="block band" id="tools" aria-labelledby="tools-title">
+    <h2 id="tools-title">Stay on track</h2>
     <p class="sub">These save in your own browser. There's no account, and nothing is sent anywhere.</p>
-    <ul class="toc">
-      <li><a href="{{ '/where.html' | relative_url }}"><span class="t">Your plan</span><span class="dots" aria-hidden="true"></span><span class="why">what to do each term until you graduate</span></a></li>
-      <li><a href="{{ '/today.html' | relative_url }}"><span class="t">Today</span><span class="dots" aria-hidden="true"></span><span class="why">three next steps and the dates coming up</span></a></li>
-      <li><a href="{{ '/tracker.html' | relative_url }}"><span class="t">Application tracker</span><span class="dots" aria-hidden="true"></span><span class="why">save jobs and follow each one</span></a></li>
-      <li><a href="{{ '/RESEARCH.html' | relative_url }}"><span class="t">Research programs</span><span class="dots" aria-hidden="true"></span><span class="why">paid summers, most due January to March</span></a></li>
+    <ul class="tools">
+      <li><a href="{{ '/where.html' | relative_url }}"><span class="t">Your plan</span><span class="why">what to do each term until you graduate</span></a></li>
+      <li><a href="{{ '/today.html' | relative_url }}"><span class="t">Today</span><span class="why">three next steps and the dates coming up</span></a></li>
+      <li><a href="{{ '/tracker.html' | relative_url }}"><span class="t">Application tracker</span><span class="why">save jobs and follow each one</span></a></li>
+      <li><a href="{{ '/RESEARCH.html' | relative_url }}"><span class="t">Research programs</span><span class="why">paid summers, most due January to March</span></a></li>
     </ul>
   </section>
 
   <section class="block" id="lanes" aria-labelledby="lanes-title">
-    <h2 id="lanes-title"><span class="mark-h">Jobs by track</span></h2>
+    <h2 id="lanes-title">Jobs by track</h2>
     <p class="sub">The same jobs, sorted by the kind of work. Not sure which fits? The <a href="{{ '/guides/tracks.html' | relative_url }}">Career tracks guide</a> covers classes, starter projects and how interviews differ.</p>
     <div class="grid lanes">
-      <a class="card lane" href="{{ '/track-software.html' | relative_url }}"><h3>Software</h3><div class="num">{{ t.software | default: "–" }}<span class="visually-hidden"> open roles</span></div><p>Web, backend, mobile, tools.</p></a>
-      <a class="card lane" href="{{ '/track-data.html' | relative_url }}"><h3>Data and ML</h3><div class="num">{{ t.data | default: "–" }}<span class="visually-hidden"> open roles</span></div><p>Analytics, data science, AI.</p></a>
-      <a class="card lane" href="{{ '/track-it.html' | relative_url }}"><h3>IT and networking</h3><div class="num">{{ t.it | default: "–" }}<span class="visually-hidden"> open roles</span></div><p>Help desk, networks, cloud ops.</p></a>
-      <a class="card lane" href="{{ '/track-security.html' | relative_url }}"><h3>Security</h3><div class="num">{{ t.security | default: "–" }}<span class="visually-hidden"> open roles</span></div><p>Cyber, SOC, testing systems.</p></a>
-      <a class="card lane" href="{{ '/track-hardware.html' | relative_url }}"><h3>Hardware and chips</h3><div class="num">{{ t.hardware | default: "–" }}<span class="visually-hidden"> open roles</span></div><p>FPGA, ASIC, verification.</p></a>
-      <a class="card lane" href="{{ '/track-embedded.html' | relative_url }}"><h3>Embedded and firmware</h3><div class="num">{{ t.embedded | default: "–" }}<span class="visually-hidden"> open roles</span></div><p>Firmware, microcontrollers.</p></a>
-      <a class="card lane" href="{{ '/track-gov.html' | relative_url }}"><h3>Government and defense</h3><div class="num">{{ t.gov | default: "–" }}<span class="visually-hidden"> open roles</span></div><p>Agencies, contractors, labs.</p></a>
+      <a class="card lane" href="{{ '/track-software.html' | relative_url }}"><h3>Software</h3><div class="num">{{ t.software | default: "–" }}<span class="visually-hidden"> open roles</span></div><p>Web, backend, mobile, tools.</p><svg class="art" data-k="software" aria-hidden="true" focusable="false"><use href="{{ '/assets/art.svg' | relative_url }}#software"/></svg></a>
+      <a class="card lane" href="{{ '/track-data.html' | relative_url }}"><h3>Data and ML</h3><div class="num">{{ t.data | default: "–" }}<span class="visually-hidden"> open roles</span></div><p>Analytics, data science, AI.</p><svg class="art" data-k="data" aria-hidden="true" focusable="false"><use href="{{ '/assets/art.svg' | relative_url }}#data"/></svg></a>
+      <a class="card lane" href="{{ '/track-it.html' | relative_url }}"><h3>IT and networking</h3><div class="num">{{ t.it | default: "–" }}<span class="visually-hidden"> open roles</span></div><p>Help desk, networks, cloud ops.</p><svg class="art" data-k="it" aria-hidden="true" focusable="false"><use href="{{ '/assets/art.svg' | relative_url }}#it"/></svg></a>
+      <a class="card lane" href="{{ '/track-security.html' | relative_url }}"><h3>Security</h3><div class="num">{{ t.security | default: "–" }}<span class="visually-hidden"> open roles</span></div><p>Cyber, SOC, testing systems.</p><svg class="art" data-k="security" aria-hidden="true" focusable="false"><use href="{{ '/assets/art.svg' | relative_url }}#security"/></svg></a>
+      <a class="card lane" href="{{ '/track-hardware.html' | relative_url }}"><h3>Hardware and chips</h3><div class="num">{{ t.hardware | default: "–" }}<span class="visually-hidden"> open roles</span></div><p>FPGA, ASIC, verification.</p><svg class="art" data-k="hardware" aria-hidden="true" focusable="false"><use href="{{ '/assets/art.svg' | relative_url }}#hardware"/></svg></a>
+      <a class="card lane" href="{{ '/track-embedded.html' | relative_url }}"><h3>Embedded and firmware</h3><div class="num">{{ t.embedded | default: "–" }}<span class="visually-hidden"> open roles</span></div><p>Firmware, microcontrollers.</p><svg class="art" data-k="embedded" aria-hidden="true" focusable="false"><use href="{{ '/assets/art.svg' | relative_url }}#embedded"/></svg></a>
+      <a class="card lane" href="{{ '/track-gov.html' | relative_url }}"><h3>Government and defense</h3><div class="num">{{ t.gov | default: "–" }}<span class="visually-hidden"> open roles</span></div><p>Agencies, contractors, labs.</p><svg class="art" data-k="gov" aria-hidden="true" focusable="false"><use href="{{ '/assets/art.svg' | relative_url }}#gov"/></svg></a>
     </div>
   </section>
 
-  <section class="block" id="guides" aria-labelledby="guides-title">
-    <span class="margin-note" aria-hidden="true">read these in any order</span>
-    <h2 id="guides-title"><span class="mark-h">Guides</span></h2>
+  <div class="edge" aria-hidden="true"><svg class="art" data-k="embedded" aria-hidden="true" focusable="false"><use href="{{ '/assets/art.svg' | relative_url }}#books"/></svg></div>
+  <section class="block band" id="guides" aria-labelledby="guides-title">
+    <h2 id="guides-title">Guides</h2>
     <ul class="toc">
-      <li><a href="{{ '/guides/' | relative_url }}"><span class="t">Start here</span><span class="dots" aria-hidden="true"></span><span class="why">you don't know where to begin</span></a></li>
-      <li><a href="{{ '/guides/resume.html' | relative_url }}"><span class="t">Your first resume</span><span class="dots" aria-hidden="true"></span><span class="why">you need one, or yours gets no replies</span></a></li>
-      <li><a href="{{ '/guides/projects.html' | relative_url }}"><span class="t">Projects</span><span class="dots" aria-hidden="true"></span><span class="why">you don't know what to build</span></a></li>
-      <li><a href="{{ '/guides/applying.html' | relative_url }}"><span class="t">Applying</span><span class="dots" aria-hidden="true"></span><span class="why">timing, referrals, and silence</span></a></li>
-      <li><a href="{{ '/guides/interviews.html' | relative_url }}"><span class="t">Interviews</span><span class="dots" aria-hidden="true"></span><span class="why">what interviewers actually score</span></a></li>
-      <li><a href="{{ '/guides/networking.html' | relative_url }}"><span class="t">Networking</span><span class="dots" aria-hidden="true"></span><span class="why">you know nobody yet</span></a></li>
-      <li><a href="{{ '/guides/timeline.html' | relative_url }}"><span class="t">4-year timeline</span><span class="dots" aria-hidden="true"></span><span class="why">what to do each semester</span></a></li>
-      <li><a href="{{ '/guides/tracks.html' | relative_url }}"><span class="t">Career tracks</span><span class="dots" aria-hidden="true"></span><span class="why">software isn't your only option</span></a></li>
-      <li><a href="{{ '/guides/github.html' | relative_url }}"><span class="t">GitHub</span><span class="dots" aria-hidden="true"></span><span class="why">Git basics and a clean profile</span></a></li>
-      <li><a href="{{ '/guides/linkedin.html' | relative_url }}"><span class="t">LinkedIn</span><span class="dots" aria-hidden="true"></span><span class="why">a simple profile and alumni</span></a></li>
-      <li><a href="{{ '/guides/international.html' | relative_url }}"><span class="t">International students</span><span class="dots" aria-hidden="true"></span><span class="why">CPT, OPT and sponsorship</span></a></li>
-      <li><a href="{{ '/guides/hard-classes.html' | relative_url }}"><span class="t">Hard classes</span><span class="dots" aria-hidden="true"></span><span class="why">a CS class is going badly</span></a></li>
-      <li><a href="{{ '/guides/after-graduation.html' | relative_url }}"><span class="t">After graduation</span><span class="dots" aria-hidden="true"></span><span class="why">you finished without an offer</span></a></li>
-      <li><a href="{{ '/guides/resources.html' | relative_url }}"><span class="t">Resources</span><span class="dots" aria-hidden="true"></span><span class="why">free courses, clubs, scholarships</span></a></li>
+      <li><a href="{{ '/guides/' | relative_url }}"><span class="t">Start here</span><span class="why">you don't know where to begin</span></a></li>
+      <li><a href="{{ '/guides/resume.html' | relative_url }}"><span class="t">Your first resume</span><span class="why">you need one, or yours gets no replies</span></a></li>
+      <li><a href="{{ '/guides/projects.html' | relative_url }}"><span class="t">Projects</span><span class="why">you don't know what to build</span></a></li>
+      <li><a href="{{ '/guides/applying.html' | relative_url }}"><span class="t">Applying</span><span class="why">timing, referrals, and silence</span></a></li>
+      <li><a href="{{ '/guides/interviews.html' | relative_url }}"><span class="t">Interviews</span><span class="why">what interviewers actually score</span></a></li>
+      <li><a href="{{ '/guides/networking.html' | relative_url }}"><span class="t">Networking</span><span class="why">you know nobody yet</span></a></li>
+      <li><a href="{{ '/guides/timeline.html' | relative_url }}"><span class="t">4-year timeline</span><span class="why">what to do each semester</span></a></li>
+      <li><a href="{{ '/guides/tracks.html' | relative_url }}"><span class="t">Career tracks</span><span class="why">software isn't your only option</span></a></li>
+      <li><a href="{{ '/guides/github.html' | relative_url }}"><span class="t">GitHub</span><span class="why">Git basics and a clean profile</span></a></li>
+      <li><a href="{{ '/guides/linkedin.html' | relative_url }}"><span class="t">LinkedIn</span><span class="why">a simple profile and alumni</span></a></li>
+      <li><a href="{{ '/guides/international.html' | relative_url }}"><span class="t">International students</span><span class="why">CPT, OPT and sponsorship</span></a></li>
+      <li><a href="{{ '/guides/hard-classes.html' | relative_url }}"><span class="t">Hard classes</span><span class="why">a CS class is going badly</span></a></li>
+      <li><a href="{{ '/guides/after-graduation.html' | relative_url }}"><span class="t">After graduation</span><span class="why">you finished without an offer</span></a></li>
+      <li><a href="{{ '/guides/resources.html' | relative_url }}"><span class="t">Resources</span><span class="why">free courses, clubs, scholarships</span></a></li>
     </ul>
   </section>
 
   <section class="block" aria-labelledby="about-title">
-    <h2 id="about-title"><span class="mark-h">About this board</span></h2>
+    <h2 id="about-title">About this board</h2>
     <p class="sub">The board won't catch everything, so also check Handshake, LinkedIn and <a href="https://github.com/SimplifyJobs">Simplify's internship lists</a>. How the board works and how accurate it is: <a href="https://github.com/rohitpeets/cs-internships-and-career-guide/blob/main/docs/WRITEUP.md">the write-up</a>.</p>
     <p class="disclaimer"><strong>Disclaimer.</strong> This board is provided as is, without warranty of any kind. Listings and tags are generated automatically from employers' public job postings and can be wrong, incomplete or out of date. Always read the full posting on the employer's site. Sponsorship, CPT/OPT and citizenship tags are general information, not legal or immigration advice. This project is free, non-commercial, and not affiliated with or endorsed by any employer listed or any university.</p>
-    <p class="disclaimer"><strong>License.</strong> Code: <a href="https://github.com/rohitpeets/cs-internships-and-career-guide/blob/main/LICENSE">MIT</a>. Guides: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Job listings belong to the employers who posted them. Fonts: Newsreader and Atkinson Hyperlegible, SIL Open Font License.</p>
+    <p class="disclaimer"><strong>License.</strong> Code: <a href="https://github.com/rohitpeets/cs-internships-and-career-guide/blob/main/LICENSE">MIT</a>. Guides: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Job listings belong to the employers who posted them. Fonts: Overpass and Atkinson Hyperlegible, SIL Open Font License.</p>
   </section>
 </main>

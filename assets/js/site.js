@@ -48,12 +48,12 @@
   var TAG_GROUPS = [
     ['You graduate in', GRAD_CHIPS],
     ['Kind of work', [
-      ['software',   'Software',          '--sky',   kind('software')],
-      ['data',       'Data and ML',       '--sky',   kind('data')],
-      ['security',   'Security',          '--sky',   kind('security')],
-      ['it',         'IT',                '--sky',   kind('it')],
-      ['embedded',   'Embedded',          '--sky',   kind('embedded')],
-      ['hardware',   'Hardware',          '--sky',   kind('hardware')]
+      ['software',   'Software',          '--t-software',  kind('software')],
+      ['data',       'Data and ML',       '--t-data',  kind('data')],
+      ['security',   'Security',          '--t-security',  kind('security')],
+      ['it',         'IT',                '--t-it',  kind('it')],
+      ['embedded',   'Embedded',          '--t-embedded',  kind('embedded')],
+      ['hardware',   'Hardware',          '--t-hardware',  kind('hardware')]
     ]],
     ['Visa & eligibility', [
       ['sponsors',   'Sponsors',          '--green', function (t) { return t.indexOf('🛂✅') !== -1 || (t.indexOf('sponsors') !== -1 && t.indexOf('no sponsor') === -1); }],
@@ -138,6 +138,7 @@
     function index() {
       if (rows) return;
       rows = [];
+      var oneKind = /\/track-(?!gov)/.test(location.pathname);  // on a track's own page the badge would repeat the title
       tables.forEach(function (t) {
         var heads = Array.prototype.map.call(t.querySelectorAll('thead th'), function (th) { return th.textContent.trim().toLowerCase(); });
         var tagCol = heads.indexOf('tags');
@@ -158,6 +159,13 @@
               dot.appendChild(said);
               cells[0].insertBefore(dot, cells[0].firstChild);
             }
+          }
+          var work = /🧭 (\w+)/.exec(tags);  // the kind of work, as a badge in its track's color
+          if (work && !oneKind && cells[1] && !cells[1].querySelector('.kind')) {
+            var badge = document.createElement('span');
+            badge.className = 'kind'; badge.dataset.k = work[1];
+            badge.textContent = work[1] === 'it' ? 'IT' : work[1].charAt(0).toUpperCase() + work[1].slice(1);
+            cells[1].insertBefore(badge, cells[1].firstChild);
           }
           rows.push({ el: tr, text: text.toLowerCase(), tags: tags, show: true });
         });
@@ -205,6 +213,7 @@
         chip.className = 'tagchip' + (c ? '' : ' off');
         chip.setAttribute('aria-pressed', 'false');
         chip.dataset.id = id;
+        if (g[0] === 'Kind of work') chip.dataset.k = id;
         chip.style.setProperty('--c', 'var(' + d[2] + ')');
         chip.innerHTML = '<span class="dot" aria-hidden="true"></span>' + d[1] +
           (c && id !== 'open' && g[1] !== GRAD_CHIPS ? ' <span class="ct">' + c + '</span>' : '');

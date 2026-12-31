@@ -154,3 +154,16 @@ class TestBrowser:
           var o = tiwikTracker.fromCSV('Employer,Position,Status,Applied on\nAcme,SWE,OA,1/5/2027\n')[0]; check(o.company === 'Acme' && o.stage === 'test' && o.applied === '2027-01-05', JSON.stringify(o));
           check(tiwikTracker.fromCSV('a,b\n1,2') === null, 'no company column');
           $('#stage-a').value = 'interview'; $('#stage-a').dispatchEvent(new Event('change')); check(tiwikApps.all()[0].stage === 'interview', 'stage');""")
+
+
+@pytest.mark.browser
+def test_every_track_has_a_color_a_map_line_a_tile_and_a_drawing():
+    from build_readme import TRACKS
+    css, home = (ROOT / "assets/css/site.css").read_text(encoding="utf-8"), (ROOT / "index.html").read_text(encoding="utf-8")
+    for slug, _ in TRACKS:
+        assert f"--t-{slug}:#" in css and f'[data-k="{slug}"]' in css, slug
+        assert home.count(f'<path data-k="{slug}"') == 2, slug  # the wide map and the phone one
+        assert home.count(f"/track-{slug}.html") == 3, slug     # both maps and the tile
+    from xml.etree import ElementTree
+    drawn = {e.get("id") for e in ElementTree.parse(ROOT / "assets/art.svg").iter() if e.tag.endswith("symbol")}  # a broken file hides every drawing
+    assert {slug for slug, _ in TRACKS} | {"papers", "calendar", "books"} <= drawn
