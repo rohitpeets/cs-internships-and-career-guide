@@ -24,9 +24,37 @@
     });
   }
 
+  /* ---------- 0b. The application tracker's storage. It stays in this browser and is never sent anywhere. ---------- */
+  var APPS_KEY = 'tiwik.apps';
+  window.tiwikApps = {
+    all: function () {
+      try { var a = JSON.parse(localStorage.getItem(APPS_KEY) || '[]'); return Array.isArray(a) ? a.filter(function (x) { return x && typeof x === 'object' && x.id; }) : []; }
+      catch (e) { return []; }
+    },
+    save: function (list) { try { localStorage.setItem(APPS_KEY, JSON.stringify(list)); return true; } catch (e) { return false; } },
+    today: function () { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); },
+    id: function () { return Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
+  };
+
   /* ---------- 1. Job list: filter by tag, search, paginate ---------- */
   var RESTRICTED = /citizen|clearance|secret|ts\/sci|public trust|itar|🏛|\bgov\b/;
+  // The four classes still in school. A school year is over by July. A job stays unless its posting limits it to other years.
+  var SENIORS = new Date().getFullYear() + (new Date().getMonth() >= 6 ? 1 : 0);
+  var GRAD_CHIPS = [0, 1, 2, 3].map(function (n) {
+    var y = String(SENIORS + n);
+    return ['g' + y, y, '--accent', function (t) { var m = /📅 grads ([\d\/]+)/.exec(t); return !m || m[1].split('/').indexOf(y) !== -1; }];
+  });
+  function kind(word) { return function (t) { return t.indexOf('🧭 ' + word) !== -1; }; }
   var TAG_GROUPS = [
+    ['You graduate in', GRAD_CHIPS],
+    ['Kind of work', [
+      ['software',   'Software',          '--sky',   kind('software')],
+      ['data',       'Data and ML',       '--sky',   kind('data')],
+      ['security',   'Security',          '--sky',   kind('security')],
+      ['it',         'IT',                '--sky',   kind('it')],
+      ['embedded',   'Embedded',          '--sky',   kind('embedded')],
+      ['hardware',   'Hardware',          '--sky',   kind('hardware')]
+    ]],
     ['Visa & eligibility', [
       ['sponsors',   'Sponsors',          '--green', function (t) { return t.indexOf('🛂✅') !== -1 || (t.indexOf('sponsors') !== -1 && t.indexOf('no sponsor') === -1); }],
       ['no-sponsor', 'No sponsor',        '--rose',  function (t) { return t.indexOf('no sponsor') !== -1; }],
@@ -58,6 +86,35 @@
   ];
   var TAG_BY_ID = {};
   TAG_GROUPS.forEach(function (g) { g[1].forEach(function (d) { TAG_BY_ID[d[0]] = { group: g[0], label: d[1], color: d[2], test: d[3] }; }); });
+
+  /* A Save button on every job row puts it in the tracker. */
+  function addSaveButtons(tables) {
+    var store = window.tiwikApps, saved = {};
+    store.all().forEach(function (a) { if (a.url) saved[a.url] = true; });
+    tables.forEach(function (t) {
+      Array.prototype.forEach.call(t.querySelectorAll('tbody tr'), function (tr) {
+        var link = tr.children[1] && tr.children[1].querySelector('a[href^="http"]');
+        if (!link) return;
+        var job = { company: tr.children[0].lastChild.textContent.trim(), role: link.textContent.trim(), location: tr.children[2] ? tr.children[2].textContent.trim() : '', url: link.href };
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'save-job';
+        function paint(on) {
+          b.textContent = on ? 'Saved' : 'Save'; b.setAttribute('aria-pressed', on ? 'true' : 'false');
+          b.setAttribute('aria-label', 'Save ' + job.role + ' at ' + job.company + ' to your tracker');
+        }
+        paint(!!saved[job.url]);
+        b.addEventListener('click', function () {
+          var list = store.all(), mine = list.filter(function (a) { return a.url === job.url; })[0];
+          if (mine && mine.stage !== 'saved') { location.href = 'tracker.html'; return; }  // already applied: don't delete that history
+          if (mine) list = list.filter(function (a) { return a !== mine; });
+          else list.push({ id: store.id(), company: job.company, role: job.role, url: job.url, location: job.location, stage: 'saved', added: store.today(), updated: store.today() });
+          if (store.save(list)) paint(!mine);
+          else b.textContent = 'Can\u2019t save in this browser';
+        });
+        link.parentNode.insertBefore(b, link.nextSibling);
+      });
+    });
+  }
 
   function setupFilter() {
     var main = document.getElementById('main');
@@ -107,6 +164,7 @@
       });
     }
     index(); // needed up front for the live tag counts
+    addSaveButtons(tables); // after the index, so the button's own label isn't searchable
 
     // count how many rows on this page carry each tag
     var counts = {};
@@ -134,7 +192,9 @@
     var body = document.createElement('div');
     body.className = 'filter-body';
     body.id = 'filter-body';
+    var onTrackPage = /\/track-/.test(location.pathname);  // already one kind of work
     TAG_GROUPS.forEach(function (g) {
+      if (onTrackPage && g[0] === 'Kind of work') return;
       var fg = document.createElement('div'); fg.className = 'fg';
       var lab = document.createElement('span'); lab.className = 'fgl'; lab.textContent = g[0];
       var row = document.createElement('div'); row.className = 'chiprow';
@@ -147,10 +207,15 @@
         chip.dataset.id = id;
         chip.style.setProperty('--c', 'var(' + d[2] + ')');
         chip.innerHTML = '<span class="dot" aria-hidden="true"></span>' + d[1] +
-          (c && id !== 'open' ? ' <span class="ct">' + c + '</span>' : '');
+          (c && id !== 'open' && g[1] !== GRAD_CHIPS ? ' <span class="ct">' + c + '</span>' : '');
         row.appendChild(chip);
       });
       fg.appendChild(lab); fg.appendChild(row); body.appendChild(fg);
+      if (g[1] === GRAD_CHIPS) {
+        var note = document.createElement('span'); note.className = 'fg-note';
+        note.textContent = 'Hides jobs limited to other years. Most postings don\u2019t say, so those stay.';
+        row.appendChild(note);
+      }
     });
     var key = document.createElement('p');
     key.className = 'dot-key';
@@ -356,10 +421,10 @@
 
   /* ---------- 2. Pagination: add a Jump-to-page box to each pager ---------- */
   function setupPager() {
-    Array.prototype.forEach.call(document.querySelectorAll('.pager-bar'), function (bar) {
+    Array.prototype.forEach.call(document.querySelectorAll('.pager-bar'), function (bar, nth) {
       var stem = bar.dataset.stem, total = parseInt(bar.dataset.total, 10) || 1;
       if (!/^[A-Za-z0-9_-]+$/.test(stem || '')) return;
-      bar.setAttribute('role', 'navigation'); bar.setAttribute('aria-label', 'Pages');
+      bar.setAttribute('role', 'navigation'); bar.setAttribute('aria-label', nth ? 'Pages, bottom of list' : 'Pages');
       var cur = bar.querySelector('strong'); if (cur) cur.setAttribute('aria-current', 'page');
       var jump = document.createElement('span'); jump.className = 'jump'; jump.textContent = 'Jump to ';
       var input = document.createElement('input');

@@ -400,6 +400,76 @@ def clearance_level(text: str) -> str | None:
     return name + (" + poly" if POLY.search(text) else "")
 
 
+# ---- graduation years: who a posting is open to ----
+# Only a stated limit counts. "Preferred", "encouraged" and "welcome" don't rule anyone out, so they're skipped.
+GRAD_WORD = re.compile(r"\b(graduat(?:e|ing|ion)|class of|degree (?:completion|conferral)|complet(?:e|ing|ion of) (?:your|their|a|an|the)?\s*(?:\w+\s+){0,3}degree)\b", re.I)
+GRAD_YEAR = re.compile(r"\b(20[2-4]\d)\b(?!\s+(?:summer|intern|co-?op|season|start))", re.I)
+GRAD_SOFT = re.compile(r"\b(preferred|prefer|desired|a plus|ideally|encouraged|welcome|return(?:ing)? to school|convert)\b", re.I)
+GRAD_LATER = re.compile(r"\b(or later|or after|or beyond|and beyond|onwards?|at the earliest)\b|\b(after|no earlier than|not before|no sooner than|on or after|later than|beyond)\s+(?:\w+\s+){0,2}20\d\d", re.I)
+GRAD_BY = re.compile(r"\b(by|before|no later than|not later than|prior to|on or before)\s+(?:the end of\s+)?(?:\w+\.?,?\s+){0,2}20\d\d|\b20\d\d or (earlier|before|sooner)\b", re.I)
+_CLASS = r"(freshm[ae]n|first[- ]years?|sophomores?|second[- ]years?|juniors?|third[- ]years?|seniors?|fourth[- ]years?|final[- ]years?)"
+CLASS_WORD = re.compile(rf"\b{_CLASS}\b", re.I)
+# a bare "senior" is usually a job level, so the word has to sit in a phrase about students
+CLASS_LIMIT = re.compile(rf"\brising\s+(?:\w+,?\s+){{0,3}}{_CLASS}\b|\b{_CLASS}\b[^.;]{{0,30}}\b(standing|status)\b"
+                         rf"|\b(?:current(?:ly)?|must be|be|enrolled as)\s+(?:an?\s+)?(?:college |university |undergraduate )?{_CLASS}\b(?:\s*(?:,|/|or|and)\s*(?:an?\s+)?(?:college |rising )?{_CLASS}\b)*\s*(?:in|at|enrolled|pursuing|students?|undergrad\w*|majoring|$|\.|,)"
+                         rf"|\b(?:third|fourth|final|second|first)[- ]year\s+(?:undergraduate|college|university|bachelor\S*)\s*(?:students?)?"
+                         rf"|\b{_CLASS}\s*(?:,|/|or|and)\s*(?:an?\s+)?{_CLASS}\b[^.;]{{0,30}}\b(?:year|students?|pursuing)\b"
+                         rf"|\b(?:freshmen|sophomores|juniors|seniors)\s*(?:,|/|or|and)\s*(?:rising )?(?:sophomores|juniors|seniors)\b", re.I)
+CLASS_UP = re.compile(rf"\b(at least|minimum(?: of)?)\s+(?:an?\s+)?{_CLASS}|\b{_CLASS}\b(?:\s+(?:standing|status|year))?\s+(?:or|and)\s+(?:above|higher|beyond|up)\b", re.I)
+
+
+def senior_year(today: date | None = None) -> int:
+    """The year this school year's seniors graduate. A school year is over by July."""
+    today = today or today_date()
+    return today.year + (today.month >= 7)
+
+
+def grad_years(sents, today: date | None = None) -> tuple[list[int] | None, str | None]:
+    """The graduation years a posting limits itself to, with the sentence that says so. None when it doesn't say.
+    A stated date ("graduating between December 2027 and June 2028") beats a class name ("juniors and seniors")."""
+    base = senior_year(today)
+    window = range(base, base + 4)
+
+    def limit(years, x):
+        years = [y for y in window if y in years]
+        return (years, x) if years and len(years) < len(window) else None  # a limit nobody fails isn't a limit
+
+    for x in sents:
+        if len(x) > 600 or not GRAD_WORD.search(x) or GRAD_SOFT.search(x):
+            continue
+        w = GRAD_WORD.search(x)
+        found = [int(m.group(1)) for m in GRAD_YEAR.finditer(x) if -60 <= m.start() - w.end() <= 90]
+        if not found:
+            continue
+        lo, hi = min(found), max(found)
+        if GRAD_LATER.search(x) and lo == hi:
+            hi = base + 9
+        elif GRAD_BY.search(x) and lo == hi:
+            lo = base
+        got = limit(range(lo, hi + 1), x)
+        if got:
+            return got
+    left = {"fr": 3, "fi": 3, "so": 2, "se": 2, "ju": 1, "th": 1, "sen": 0, "fo": 0, "fin": 0}
+    for x in sents:
+        m = CLASS_LIMIT.search(x)
+        if len(x) > 400 or not m or GRAD_SOFT.search(x):
+            continue
+        span = x[max(0, m.start() - 40): m.end() + 60]
+        years = set()
+        for c in CLASS_WORD.finditer(span):
+            word = c.group(1).lower()
+            n = left[word[:3]] if word[:3] in left else left[word[:2]]
+            years.add(base + n + bool(re.search(r"\brising\s+(?:[\w/]+,?\s+){0,3}$", span[:c.start()], re.I)))
+        if re.search(r"\b(recent|new)(ly)? grad", span, re.I):
+            years.add(base)
+        if CLASS_UP.search(span):
+            years = set(range(base, max(years) + 1))
+        got = limit(years, x)
+        if got:
+            return got
+    return None, None
+
+
 def tags(text: str, location: str = "") -> tuple[dict, dict]:
     text = (text or "").replace("’", "'").replace("‘", "'")  # curly apostrophes -> straight, so "don't" matches
     t, ev = {"sponsor": None, "citizen": None, "clearance": None, "no_cpt": None, "remote": bool(REMOTE.search(location))}, {}
@@ -439,6 +509,9 @@ def tags(text: str, location: str = "") -> tuple[dict, dict]:
     t["min_gpa"], hit = min_gpa(sents)
     if hit:
         ev["min_gpa"] = hit[:300]
+    t["grad"], hit = grad_years(sents)
+    if hit:
+        ev["grad"] = hit[:300]
     return t, ev
 
 

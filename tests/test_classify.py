@@ -426,3 +426,26 @@ def test_dedupe_merges_careers_page_suffix():
     result = dedupe_rows(rows)
     assert len(result) == 1
     assert result[0]["first_seen"] == "2026-11-01"  # earliest kept
+
+
+def test_grad_years():
+    """The fixed test date is November 2026, so this year's seniors graduate in 2027."""
+    from classify import grad_years, sentences
+    for s, want in [("Expected graduation between December 2027 and June 2028.", [2027, 2028]),
+                    ("Must be graduating in 2028 or later.", [2028, 2029, 2030]),
+                    ("You will graduate by Spring 2027.", [2027]),
+                    ("Graduating by June 2028", [2027, 2028]),
+                    ("Rising seniors only.", [2028]),
+                    ("Rising senior or recent graduate in Computer Science.", [2027, 2028]),
+                    ("Must be a rising junior or senior.", [2028, 2029]),
+                    ("Currently a junior or senior pursuing a degree in CS.", [2027, 2028]),
+                    ("Must have sophomore standing or higher.", [2027, 2028, 2029])]:
+        years, evidence = grad_years(sentences(s))
+        assert years == want and evidence == s, (s, years)
+    for s in ["Work with senior engineers and junior developers.", "Preferred graduation date of 2028.",
+              "Freshmen are encouraged to apply.", "We want motivated graduates to join us in 2027!",
+              "Freshmen, sophomores, juniors and seniors can apply.", "Join the Summer 2027 internship.",
+              "Pay depends on your standing in school (i.e. sophomore, senior)."]:
+        assert grad_years(sentences(s))[0] is None, s
+    t, ev = tags("Expected graduation in 2028.")
+    assert t["grad"] == [2028] and ev["grad"] == "Expected graduation in 2028."

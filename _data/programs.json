@@ -1,0 +1,86 @@
+[
+ {
+  "name": "DOE lab internships (SULI)",
+  "url": "https://science.osti.gov/wdts/suli",
+  "deadline": "2027-01-06",
+  "open_to": "us"
+ },
+ {
+  "name": "Robotics Institute Summer Scholars (RISS)",
+  "url": "https://riss.ri.cmu.edu/apply/",
+  "deadline": "2027-01-20",
+  "open_to": "any"
+ },
+ {
+  "name": "NIST SURF",
+  "url": "https://www.nist.gov/surf",
+  "deadline": "2027-01-26",
+  "open_to": "us"
+ },
+ {
+  "name": "REUSE (software engineering)",
+  "url": "https://www.cmu.edu/scs/s3d/reuse/index.html",
+  "deadline": "2027-01-28",
+  "open_to": "us"
+ },
+ {
+  "name": "MIT Haystack Observatory REU",
+  "url": "https://www.haystack.mit.edu/haystack-public-outreach/research-experiences-for-undergraduates-reu/",
+  "deadline": "2027-02-01",
+  "open_to": "us"
+ },
+ {
+  "name": "Computer Science and AI Education REU",
+  "url": "https://undergradresearch.dasa.ncsu.edu/find-summer-research-programs/",
+  "deadline": "2027-02-02",
+  "open_to": "us"
+ },
+ {
+  "name": "SR-EIP",
+  "url": "https://theleadershipalliance.org/summer-research-early-identification-program",
+  "deadline": "2027-02-03",
+  "open_to": "us"
+ },
+ {
+  "name": "Caltech SURF",
+  "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf",
+  "deadline": "2027-02-22",
+  "open_to": "any"
+ },
+ {
+  "name": "CAAR (algorithms and AI)",
+  "url": "https://www.cs.umd.edu/projects/reucaar/index.html",
+  "deadline": "2027-03-01",
+  "open_to": "any"
+ },
+ {
+  "name": "DREU",
+  "url": "https://cra.org/cra-wp/dreu/",
+  "deadline": "2027-03-01",
+  "open_to": "us"
+ },
+ {
+  "name": "High-performance computing REU",
+  "url": "https://hpc.uwec.edu/explore-opportunities/nsf-reu/",
+  "deadline": "2027-03-01",
+  "open_to": "us"
+ },
+ {
+  "name": "NASA internships",
+  "url": "https://www.nasa.gov/learning-resources/internship-programs/",
+  "deadline": "2027-03-01",
+  "open_to": "us"
+ },
+ {
+  "name": "Google Summer of Code",
+  "url": "https://summerofcode.withgoogle.com",
+  "deadline": "2027-03-30",
+  "open_to": "any"
+ },
+ {
+  "name": "TACC cyberinfrastructure REU",
+  "url": "https://tacc.utexas.edu/education/undergraduates-graduates/reu/",
+  "deadline": "2027-04-01",
+  "open_to": "us"
+ }
+]

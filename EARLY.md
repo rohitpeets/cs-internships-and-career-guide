@@ -24,6 +24,8 @@ Only a few programs are open at a time. Freshmen and sophomores should also chec
 - 🏛 **gov**: government or national-lab role, often U.S.-only (check)
 - 🧪 **OA**: the posting mentions an online coding test (HackerRank, CodeSignal, Codility or an "online assessment")
 - 🎓 **3.0+ GPA**: the posting asks for a minimum GPA (the number shown is the minimum it states)
+- 📅 **grads 2027/2028**: limited to students graduating in those years, from the sentence quoted under the title. No 📅 means the posting doesn't state a limit
+- 🧭 **software**, **data**, **security**, **embedded**, **hardware** or **IT**: the kind of work, going by the job title
 - 🔄 **co-op** · 🍂 **fall** · 🌱 **spring** · ⏱ **part-time**: the term or schedule named in the job title. No tag means summer or not stated
 - 🌐 **remote** · ⏳ **60+ days**: the company posted it more than 60 days ago. Some big companies keep one posting open all year, so it may still be hiring
 - ⚠ **unverified**: the company's job feed left it out at least once, or its link couldn't be checked recently. It may have closed
@@ -38,9 +40,9 @@ Only a few programs are open at a time. Freshmen and sophomores should also chec
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| CrowdStrike | [IT Launch Intern \(Summer 2027\)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31035)<br><sub>“The CrowdStrike Launch Internship Program is an exclusive early-career opportunity designed for exceptional freshmen and sophomore level stu…”</sub> | USA - Sunnyvale, CA |  | Dec 10 |
-| TruStage | [Information Technology - Application Development Internship \(hybrid\)](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Madison-WI/Enterprise-Information---Technology-Internship--Hybrid-_R-012155)<br><sub>“Most appropriate for freshmen and sophomores.”</sub> | Madison, WI |  | Nov 30 |
-| Microsoft | [Explore Microsoft Internship](https://careers.microsoft.com/students/us/en/ur-lp-united-states)<br><sub>“Created for first- and second-year college students, Explore Microsoft is a 12-week summer internship that lets you try out different softwa…”</sub> |  |  | — |
+| CrowdStrike | [IT Launch Intern \(Summer 2027\)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31035)<br><sub>“The CrowdStrike Launch Internship Program is an exclusive early-career opportunity designed for exceptional freshmen and sophomore level stu…”</sub> | USA - Sunnyvale, CA | 🧭 IT | Dec 10 |
+| TruStage | [Information Technology - Application Development Internship \(hybrid\)](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Madison-WI/Enterprise-Information---Technology-Internship--Hybrid-_R-012155)<br><sub>“Most appropriate for freshmen and sophomores.”</sub> | Madison, WI | 🧭 IT | Nov 30 |
+| Microsoft | [Explore Microsoft Internship](https://careers.microsoft.com/students/us/en/ur-lp-united-states)<br><sub>“Created for first- and second-year college students, Explore Microsoft is a 12-week summer internship that lets you try out different softwa…”</sub> |  | 🧭 software | — |
 
 
 <details markdown="1" open>

@@ -24,7 +24,8 @@
           "remote": {"type": "boolean"},
           "clearance_level": {"type": ["string", "null"]},
           "oa": {"type": ["boolean", "null"]},
-          "min_gpa": {"type": ["number", "null"]}
+          "min_gpa": {"type": ["number", "null"]},
+          "grad": {"type": ["array", "null"], "items": {"type": "integer"}}
         },
         "additionalProperties": false
       },

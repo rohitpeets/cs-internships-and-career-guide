@@ -76,6 +76,18 @@ defaults:
     values:
       title: "CS Career Tracks: Software, Embedded, Hardware, Security, IT, Data, Government"
       description: "Not sure software is your path? Classes, starter projects, certifications, contests and job titles for seven CS and CE tracks."
+  - scope: { path: "RESEARCH.md" }
+    values:
+      title: "Paid Summer Research Programs for CS Undergraduates (With Deadlines)"
+      description: "SULI, DREU, NIST SURF, CMU, Caltech and other paid research programs CS students can apply to: deadlines, pay and who can apply."
+  - scope: { path: "guides/hard-classes.md" }
+    values:
+      title: "How to Get Through Hard CS Classes"
+      description: "Discrete math, data structures, computer organization, algorithms, operating systems and theory: warning signs, free practice, and what to do if you fail."
+  - scope: { path: "guides/after-graduation.md" }
+    values:
+      title: "Graduated Without a CS Job? A Weekly Plan"
+      description: "What to do this week, a 20-hour search routine, nearby roles that lead into software, explaining a gap, and your first 90 days once you're hired."
   - scope: { path: "guides/international.md" }
     values:
       title: "CS Internships on an F-1 Visa: CPT, OPT and Sponsorship Questions"

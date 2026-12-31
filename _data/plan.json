@@ -1,0 +1,804 @@
+{
+ "tasks": [
+  {
+   "id": "github",
+   "title": "Set up GitHub and learn the Git basics",
+   "why": "Recruiters look here, and every project after this one needs it.",
+   "steps": [
+    "Make an account with your real name",
+    "Install Git and push one small folder from a class",
+    "Write a two-line profile"
+   ],
+   "done": "Your profile has your name and one repo with a README.",
+   "link": "guides/github.html",
+   "label": "GitHub guide",
+   "at": [
+    "y1f",
+    "y1s",
+    "y1u"
+   ],
+   "p": 2,
+   "hours": 3,
+   "core": true
+  },
+  {
+   "id": "people",
+   "title": "Get to know one professor and one older student",
+   "why": "They hear about jobs and research before anyone posts them.",
+   "steps": [
+    "Bring one real question to office hours",
+    "Ask an older student how they found their first role"
+   ],
+   "done": "Two people in your department know your name.",
+   "link": "guides/networking.html#your-first-3-weeks",
+   "label": "Networking guide",
+   "at": [
+    "y1f",
+    "y1s",
+    "y2f"
+   ],
+   "p": 2,
+   "hours": 3
+  },
+  {
+   "id": "club",
+   "title": "Go to three meetings of one CS club",
+   "why": "It is the easiest way to meet people who are a year ahead of you.",
+   "steps": [
+    "Pick one club",
+    "Go three times before you decide"
+   ],
+   "done": "You know two people there well enough to ask a question.",
+   "link": "guides/networking.html#clubs-and-leadership",
+   "label": "Clubs",
+   "at": [
+    "y1f",
+    "y1s",
+    "y2f"
+   ],
+   "p": 3,
+   "hours": 4
+  },
+  {
+   "id": "wins",
+   "title": "Start a wins file",
+   "why": "You will forget your results by the time you need them for a resume.",
+   "steps": [
+    "Open one document",
+    "Add every project, job and result, with numbers when you have them"
+   ],
+   "done": "One document with at least three entries.",
+   "link": "guides/index.html#start-a-wins-file",
+   "label": "How to keep one",
+   "at": [
+    "y1f",
+    "y1s",
+    "y2f"
+   ],
+   "p": 3,
+   "hours": 1
+  },
+  {
+   "id": "ds",
+   "title": "Take Data Structures seriously",
+   "why": "Coding interviews lean on it more than any other class.",
+   "steps": [
+    "Start assignments the day they come out",
+    "Go to office hours before you are stuck for a second day"
+   ],
+   "done": "You can code a hash map lookup and a breadth-first search without notes.",
+   "link": "guides/hard-classes.html#data-structures",
+   "label": "Getting through hard classes",
+   "at": [
+    "y1s",
+    "y2f",
+    "y2s"
+   ],
+   "p": 2,
+   "hours": 0,
+   "skip": "ds"
+  },
+  {
+   "id": "resume",
+   "title": "Write a one-page resume",
+   "why": "You need it before you can apply anywhere. Class projects and part-time jobs count.",
+   "steps": [
+    "Copy the sample layout",
+    "Write one bullet for each project and job",
+    "Ask one person to review it"
+   ],
+   "done": "One page, saved as a PDF, read by at least one other person.",
+   "link": "guides/resume.html",
+   "label": "Resume guide",
+   "at": [
+    "y1s",
+    "y1u",
+    "y2f"
+   ],
+   "p": 1,
+   "hours": 4,
+   "core": true,
+   "skip": "resume"
+  },
+  {
+   "id": "refresh",
+   "title": "Update your resume before you apply",
+   "why": "A new project or class since last time can be the line that gets a reply.",
+   "steps": [
+    "Add your newest project",
+    "Cut the weakest bullet",
+    "Save it as a new PDF"
+   ],
+   "done": "Your newest work is in the top half of the page.",
+   "link": "guides/resume.html",
+   "label": "Resume guide",
+   "at": [
+    "y2f",
+    "y3f",
+    "y4f",
+    "after"
+   ],
+   "p": 1,
+   "hours": 2,
+   "need": [
+    "resume"
+   ]
+  },
+  {
+   "id": "project",
+   "title": "Finish one small project",
+   "why": "A finished small project beats three big ones you never shipped.",
+   "steps": [
+    "Pick something that annoys you or a friend",
+    "Build the smallest version that works",
+    "Write a README a stranger can follow"
+   ],
+   "done": "Someone else can run it from your README.",
+   "link": "guides/projects.html",
+   "label": "Projects guide",
+   "at": [
+    "y1s",
+    "y1u",
+    "y2f"
+   ],
+   "p": 1,
+   "hours": 20,
+   "core": true,
+   "skip": "project"
+  },
+  {
+   "id": "easy",
+   "title": "Solve one easy coding problem a week",
+   "why": "It gets you used to the format before it matters.",
+   "steps": [
+    "Use the language from your class",
+    "Try for 20 minutes, then read the answer and redo it"
+   ],
+   "done": "",
+   "link": "guides/timeline.html#coding-interview-practice",
+   "label": "Coding practice",
+   "at": [
+    "y1s",
+    "y1u"
+   ],
+   "p": 3,
+   "weekly": 1
+  },
+  {
+   "id": "visa",
+   "title": "Ask your DSO how CPT works at your school",
+   "why": "Approval takes time, and you cannot start work without it.",
+   "steps": [
+    "Ask what your program needs",
+    "Ask how many weeks approval takes"
+   ],
+   "done": "You know the steps and the wait, in writing.",
+   "link": "guides/international.html",
+   "label": "F-1 guide",
+   "at": [
+    "y1f",
+    "y1s",
+    "y2f",
+    "y2s",
+    "y3f",
+    "y3s"
+   ],
+   "p": 1,
+   "hours": 1,
+   "core": true,
+   "visa": true
+  },
+  {
+   "id": "research",
+   "title": "Apply to three summer research programs",
+   "why": "They pay, they take students with no experience, and most close between January and March.",
+   "steps": [
+    "Pick three from the list",
+    "Ask for recommendation letters two weeks ahead",
+    "Write why you want each one"
+   ],
+   "done": "Three applications in, with letters sent.",
+   "link": "RESEARCH.html",
+   "label": "Research programs",
+   "at": [
+    "y1s",
+    "y2s",
+    "y3s"
+   ],
+   "p": 2,
+   "hours": 8,
+   "until": 3
+  },
+  {
+   "id": "campus",
+   "title": "Ask about a campus job or research spot",
+   "why": "Campus IT, tutoring and labs hire students with no experience.",
+   "steps": [
+    "Check your school’s job board",
+    "Ask one professor if they need help"
+   ],
+   "done": "You applied to one job or asked one professor.",
+   "link": "guides/networking.html#campus-jobs",
+   "label": "Campus jobs",
+   "at": [
+    "y1s",
+    "y2s"
+   ],
+   "p": 3,
+   "hours": 3
+  },
+  {
+   "id": "early",
+   "title": "Apply to programs for first- and second-years",
+   "why": "They are long shots, but they are built for you and open only once a year.",
+   "steps": [
+    "Check the list in late August",
+    "Apply the week one opens"
+   ],
+   "done": "You applied to every open one that fits.",
+   "link": "EARLY.html",
+   "label": "Early programs",
+   "at": [
+    "y1f",
+    "y2f"
+   ],
+   "p": 2,
+   "hours": 6
+  },
+  {
+   "id": "summer1",
+   "title": "Make this summer count",
+   "why": "Any job counts. So does one finished project.",
+   "steps": [
+    "Line up a job, class, research or project before the term ends",
+    "Add what you did to your wins file"
+   ],
+   "done": "You can describe your summer in one resume bullet.",
+   "link": "guides/projects.html#other-ways-to-build-experience",
+   "label": "Ways to get experience",
+   "at": [
+    "y1u"
+   ],
+   "p": 2,
+   "hours": 10
+  },
+  {
+   "id": "path",
+   "title": "Try one kind of work for a weekend",
+   "why": "Six hours of doing it tells you more than a month of reading about it.",
+   "steps": [
+    "Read about two tracks",
+    "Build one tiny project from one of them",
+    "Write down what you liked and what bored you"
+   ],
+   "done": "You can say why you would or would not do it again.",
+   "link": "guides/tracks.html",
+   "label": "Career tracks",
+   "at": [
+    "y1s",
+    "y1u",
+    "y2f",
+    "y2s",
+    "y2u",
+    "y3f"
+   ],
+   "p": 1,
+   "hours": 6,
+   "goals": [
+    "unsure"
+   ]
+  },
+  {
+   "id": "apply",
+   "title": "Apply to internships every week",
+   "why": "Early and steady beats one big push. Big companies open from July, and local ones hire into spring.",
+   "steps": [
+    "Pick roles that match your resume",
+    "Ask for a referral first when you can",
+    "Log each one in your tracker"
+   ],
+   "done": "",
+   "link": "INTERNSHIPS.html",
+   "label": "Internships for you",
+   "at": [
+    "y2f",
+    "y2s",
+    "y3f",
+    "y3s"
+   ],
+   "p": 1,
+   "weekly": 3,
+   "core": true,
+   "need": [
+    "resume"
+   ],
+   "jobs": true
+  },
+  {
+   "id": "fair",
+   "title": "Go to one career fair",
+   "why": "Talking to a person gets you past the resume pile.",
+   "steps": [
+    "Pick five employers",
+    "Practice a 30-second introduction",
+    "Send a follow-up within two days"
+   ],
+   "done": "You talked to five employers and followed up with each.",
+   "link": "guides/networking.html#career-fairs",
+   "label": "Career fairs",
+   "at": [
+    "y2f",
+    "y3f",
+    "y4f"
+   ],
+   "p": 3,
+   "hours": 4
+  },
+  {
+   "id": "coding",
+   "title": "Do two or three coding problems a week",
+   "why": "Most internships start with an online test.",
+   "steps": [
+    "Work through one list in order",
+    "Say your thinking out loud"
+   ],
+   "done": "",
+   "link": "guides/timeline.html#coding-interview-practice",
+   "label": "Coding practice",
+   "at": [
+    "y2f",
+    "y2s"
+   ],
+   "p": 2,
+   "weekly": 2
+  },
+  {
+   "id": "newgrad",
+   "title": "Apply to new-grad jobs every week",
+   "why": "Big companies fill many of these in the fall. Smaller ones keep hiring through spring.",
+   "steps": [
+    "Apply the week a role opens",
+    "Ask for a referral first when you can",
+    "Log each one in your tracker"
+   ],
+   "done": "",
+   "link": "NEW_GRAD.html",
+   "label": "New-grad jobs for you",
+   "at": [
+    "y4f",
+    "y4s",
+    "after"
+   ],
+   "p": 1,
+   "weekly": 4,
+   "core": true,
+   "need": [
+    "resume"
+   ],
+   "jobs": true
+  },
+  {
+   "id": "timed",
+   "title": "Practice timed coding problems",
+   "why": "Real tests have a clock. Get used to it before one counts.",
+   "steps": [
+    "Set a 30-minute timer",
+    "Redo any problem you could not finish the next day",
+    "Build up to about five a week"
+   ],
+   "done": "",
+   "link": "guides/interviews.html#technical-interview",
+   "label": "Interviews guide",
+   "at": [
+    "y2u",
+    "y3f",
+    "y3s",
+    "y3u",
+    "y4f",
+    "after"
+   ],
+   "p": 1,
+   "weekly": 3,
+   "core": true
+  },
+  {
+   "id": "sql",
+   "title": "Learn basic SQL",
+   "why": "Almost every software and data job uses it, and you can learn the basics in a weekend.",
+   "steps": [
+    "Finish the free lessons",
+    "Use SQL in your next project"
+   ],
+   "done": "You can join two tables without looking it up.",
+   "link": "https://sqlbolt.com",
+   "label": "SQLBolt (free)",
+   "at": [
+    "y2f",
+    "y2s",
+    "y2u",
+    "y3f"
+   ],
+   "p": 2,
+   "hours": 8,
+   "goals": [
+    "software",
+    "data"
+   ]
+  },
+  {
+   "id": "web",
+   "title": "Build and put online one small web app",
+   "why": "It shows how the front end, the server and the database fit together.",
+   "steps": [
+    "Follow one free course section",
+    "Change it into something of your own",
+    "Put it online"
+   ],
+   "done": "A stranger can open your link and use it.",
+   "link": "https://www.theodinproject.com",
+   "label": "The Odin Project (free)",
+   "at": [
+    "y2s",
+    "y2u",
+    "y3s"
+   ],
+   "p": 2,
+   "hours": 20,
+   "goals": [
+    "software"
+   ],
+   "need": [
+    "project"
+   ]
+  },
+  {
+   "id": "pandas",
+   "title": "Answer one real question with public data",
+   "why": "It is the work itself, and it gives you something to talk about.",
+   "steps": [
+    "Take the free Python and pandas lessons",
+    "Pick a question you care about",
+    "Write up what you found and what you are unsure of"
+   ],
+   "done": "A notebook that someone can read from top to bottom.",
+   "link": "https://www.kaggle.com/learn",
+   "label": "Kaggle Learn (free)",
+   "at": [
+    "y2s",
+    "y2u",
+    "y3s"
+   ],
+   "p": 2,
+   "hours": 18,
+   "goals": [
+    "data"
+   ],
+   "need": [
+    "project"
+   ]
+  },
+  {
+   "id": "big",
+   "title": "Build a bigger project with a real user or a team",
+   "why": "Working with other people is what interviewers ask about.",
+   "steps": [
+    "Find one person with a problem, or two teammates",
+    "Agree on a version you can finish in six weeks",
+    "Get one number: users, speed or hours saved"
+   ],
+   "done": "Someone who is not you uses it.",
+   "link": "guides/projects.html#a-6-week-plan",
+   "label": "The 6-week plan",
+   "at": [
+    "y2u",
+    "y3s",
+    "y3u"
+   ],
+   "p": 2,
+   "hours": 40,
+   "need": [
+    "project"
+   ]
+  },
+  {
+   "id": "polish",
+   "title": "Make your best project easy to check",
+   "why": "A recruiter gives it about a minute.",
+   "steps": [
+    "Test the README on a clean computer",
+    "Add a screenshot and a live link if you can",
+    "Write down why you built it that way"
+   ],
+   "done": "It runs from a clean install, and you can explain every part.",
+   "link": "guides/projects.html#ship-it",
+   "label": "Ship it",
+   "at": [
+    "y2u",
+    "y3f",
+    "y4f",
+    "after"
+   ],
+   "p": 2,
+   "hours": 5,
+   "core": true,
+   "need": [
+    "project"
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Talk to two people who do the work",
+   "why": "They can tell you what the job is like, and sometimes refer you.",
+   "steps": [
+    "Find two alumni on LinkedIn",
+    "Ask for 15 minutes",
+    "Send a thank-you the same day"
+   ],
+   "done": "Two conversations, and one thing you will change because of them.",
+   "link": "guides/networking.html#alumni",
+   "label": "Reaching alumni",
+   "at": [
+    "y2s",
+    "y3f",
+    "y3s",
+    "y4f",
+    "after"
+   ],
+   "p": 2,
+   "hours": 3
+  },
+  {
+   "id": "stories",
+   "title": "Prepare five interview stories",
+   "why": "Almost every interview asks about a problem, a conflict and a mistake.",
+   "steps": [
+    "Write each one in four to six sentences",
+    "Say them out loud",
+    "Practice explaining your best project in two minutes"
+   ],
+   "done": "You can tell all five without notes.",
+   "link": "guides/interviews.html#behavioral",
+   "label": "Behavioral questions",
+   "at": [
+    "y3f",
+    "y3s",
+    "y4f",
+    "after"
+   ],
+   "p": 2,
+   "hours": 5,
+   "core": true
+  },
+  {
+   "id": "local",
+   "title": "Apply to ten local or less famous employers",
+   "why": "Banks, hospitals, utilities and local firms hire later and get fewer applications.",
+   "steps": [
+    "List ten within driving distance",
+    "Check each careers page",
+    "Email one person at three of them"
+   ],
+   "done": "Ten applications to places your classmates have not thought of.",
+   "link": "guides/applying.html#where-to-apply",
+   "label": "Where to apply",
+   "at": [
+    "y2s",
+    "y3s",
+    "y4s",
+    "after"
+   ],
+   "p": 2,
+   "hours": 6,
+   "need": [
+    "resume"
+   ]
+  },
+  {
+   "id": "work",
+   "title": "Get the most out of your summer role",
+   "why": "How the summer goes often decides whether you are asked back.",
+   "steps": [
+    "In week 1, ask what it takes to come back",
+    "Send your manager a short update every week",
+    "Finish one thing you can show"
+   ],
+   "done": "A finished piece of work and a clear answer about coming back.",
+   "link": "guides/timeline.html#return-offers",
+   "label": "Return offers",
+   "at": [
+    "y2u",
+    "y3u"
+   ],
+   "p": 2,
+   "hours": 3
+  },
+  {
+   "id": "return",
+   "title": "Ask your last manager about coming back",
+   "why": "A return offer is the shortest route to a full-time job.",
+   "steps": [
+    "Send a short message this week",
+    "Ask about timing and next steps"
+   ],
+   "done": "You have an answer in writing.",
+   "link": "guides/timeline.html#return-offers",
+   "label": "Return offers",
+   "at": [
+    "y3f",
+    "y4f"
+   ],
+   "p": 1,
+   "hours": 1,
+   "has": "intern"
+  },
+  {
+   "id": "refs",
+   "title": "Ask two people to be references",
+   "why": "People say yes more easily when you ask before you need it.",
+   "steps": [
+    "Pick a manager, professor or teammate",
+    "Tell them what you are applying for"
+   ],
+   "done": "Two people have said yes.",
+   "link": "guides/networking.html#references",
+   "label": "References",
+   "at": [
+    "y3u",
+    "y4f",
+    "after"
+   ],
+   "p": 3,
+   "hours": 1
+  },
+  {
+   "id": "grad",
+   "title": "Decide on grad school by October",
+   "why": "Letters and applications are due in the fall.",
+   "steps": [
+    "Write down what a degree would let you do that a job would not",
+    "Check what funding each program offers",
+    "Ask three people for letters if you are applying"
+   ],
+   "done": "A yes or no you can explain.",
+   "link": "guides/after-graduation.html#should-you-go-to-grad-school",
+   "label": "Grad school",
+   "at": [
+    "y4f"
+   ],
+   "p": 3,
+   "hours": 3
+  },
+  {
+   "id": "capstone",
+   "title": "Turn your capstone into something you can show",
+   "why": "It is likely your biggest project, and it is already paid for in class time.",
+   "steps": [
+    "Write a one-page summary",
+    "Ask your team if you can share the code",
+    "Note exactly which parts were yours"
+   ],
+   "done": "A link and a two-minute explanation.",
+   "link": "guides/projects.html#ship-it",
+   "label": "Ship it",
+   "at": [
+    "y4s"
+   ],
+   "p": 2,
+   "hours": 5
+  },
+  {
+   "id": "offers",
+   "title": "Compare offers before you sign",
+   "why": "Pay is only one part of it, and you can usually ask for a few more days.",
+   "steps": [
+    "Write down pay, location, start date and what you would learn",
+    "Ask for more time in writing if you need it"
+   ],
+   "done": "You know why you picked the one you picked.",
+   "link": "guides/applying.html#offers",
+   "label": "Offers",
+   "at": [
+    "y4s"
+   ],
+   "p": 3,
+   "hours": 2
+  },
+  {
+   "id": "access",
+   "title": "Save what you will lose when you graduate",
+   "why": "School email, software and career services may stop working.",
+   "steps": [
+    "Move anything tied to your school email",
+    "Ask the career center what alumni can still use",
+    "Download an unofficial transcript"
+   ],
+   "done": "Nothing important depends on your school login.",
+   "link": "guides/after-graduation.html#before-you-lose-campus-access",
+   "label": "Before you lose access",
+   "at": [
+    "y4s"
+   ],
+   "p": 2,
+   "hours": 2
+  },
+  {
+   "id": "routine",
+   "title": "Set up a weekly search routine",
+   "why": "Without classes, the week has no shape. A plan keeps you from burning out.",
+   "steps": [
+    "Pick your hours and your days off",
+    "Split the time between applying, people and skills"
+   ],
+   "done": "One full week done as planned.",
+   "link": "guides/after-graduation.html#a-week-that-works",
+   "label": "A week that works",
+   "at": [
+    "after"
+   ],
+   "p": 1,
+   "hours": 2,
+   "core": true
+  },
+  {
+   "id": "nearby",
+   "title": "Add one nearby kind of role",
+   "why": "Testing, support engineering, IT and data analysis all lead into software teams.",
+   "steps": [
+    "Pick one from the list",
+    "Change your resume to match it",
+    "Apply to five"
+   ],
+   "done": "Five applications in a second kind of role.",
+   "link": "guides/after-graduation.html#jobs-next-door",
+   "label": "Jobs next door",
+   "at": [
+    "after"
+   ],
+   "p": 2,
+   "hours": 5
+  },
+  {
+   "id": "funnel",
+   "title": "Find out which step is breaking",
+   "why": "More applications will not help if the resume or the tests are the problem.",
+   "steps": [
+    "Count applications, replies, interviews and offers",
+    "Fix the first step that breaks"
+   ],
+   "done": "You know which one thing to fix next.",
+   "link": "where.html#funnel",
+   "label": "Funnel check",
+   "at": [
+    "y3s",
+    "y4f",
+    "y4s",
+    "after"
+   ],
+   "p": 2,
+   "hours": 1,
+   "need": [
+    "apply"
+   ]
+  }
+ ]
+}

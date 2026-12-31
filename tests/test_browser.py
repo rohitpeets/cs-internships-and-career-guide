@@ -8,6 +8,7 @@ import re
 import shutil
 import subprocess
 import threading
+from datetime import date
 from pathlib import Path
 
 import pytest
@@ -16,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CHROME = next((p for p in map(shutil.which, ("google-chrome-stable", "google-chrome", "chromium", "chromium-browser")) if p), None)
 pytestmark = [pytest.mark.browser, pytest.mark.skipif(not CHROME, reason="Chrome is not installed")]
 
-ROWS = [("Acme", "SWE Intern", "Austin, TX", "🛂❌ no sponsor"), ("Beta", "Data Intern", "Remote", "🌐 remote"),
+ROWS = [("Acme", "SWE Intern", "Austin, TX", "🛂❌ no sponsor<br>📅 grads 2010"), ("Beta", "Data Intern", "Remote", "🧭 data<br>🌐 remote"),
         ("Gamma", "Cyber Intern", "Reston, VA", "🗽 citizens"), ("Delta", "ML Intern", "Dallas, TX", "🛂✅ sponsors<br>⚠ unverified")]
 OTHER_PAGE = ["Echo", "Firmware Intern", "Houston, TX", "", "https://x.com/9", "INTERNSHIPS-2.html"]
 
@@ -70,12 +71,21 @@ def test_page_loads_and_warns_about_old_listings(site):
 def test_search_finds_jobs_on_other_pages(site):
     page = _open(f"{site}/INTERNSHIPS.html?q=texas")
     assert _shown(page) == ["Acme", "Delta"]
+    assert page.count('class="save-job"') == len(ROWS)
     assert "1 more match on other pages" in page and "INTERNSHIPS-2.html?q=texas" in page
 
 
 @pytest.mark.parametrize("query, companies", [
     ("tags=sponsors", ["Delta"]), ("tags=not-stated", ["Beta"]), ("tags=open", ["Acme", "Beta", "Delta"]),
     ("tags=no-sponsor,not-stated", ["Acme", "Beta"]), ("tags=open,unverified", ["Delta"]),
+    ("tags=data", ["Beta"]), ("tags=software,data", ["Beta"]),
     ("open=1", ["Acme", "Beta", "Delta"])])  # a link shared before the redesign
 def test_filters(site, query, companies):
     assert _shown(_open(f"{site}/INTERNSHIPS.html?{query}")) == companies
+
+
+def test_graduation_filter(site):
+    """A job limited to other classes is hidden; one that states no year stays."""
+    year = date.today().year + (date.today().month >= 7)  # site.js works out this year's seniors the same way
+    page = _open(f"{site}/INTERNSHIPS.html?tags=g{year}")
+    assert _shown(page) == ["Beta", "Gamma", "Delta"] and f'data-id="g{year + 3}"' in page

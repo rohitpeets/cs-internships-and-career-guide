@@ -1,0 +1,40 @@
+---
+layout: default
+title: "Today"
+description: "Your next three steps toward a CS internship or first job, plus the deadlines coming up."
+script: plan.js
+---
+<div class="planner-page" id="today-root" data-base="{{ '/' | relative_url }}">
+<h1>Today</h1>
+
+<noscript>
+  <p class="callout">This page needs JavaScript. The same advice is in the <a href="{{ '/guides/timeline.html' | relative_url }}">4-year timeline</a>.</p>
+</noscript>
+
+<div id="today-empty" hidden>
+  <p class="lead">Make a plan first, and this page shows the three things to do next.</p>
+  <p>It takes about a minute: when you graduate, what you're aiming for, and how much time you have.</p>
+  <p><a class="btn primary" href="{{ '/where.html' | relative_url }}">Set up your plan</a></p>
+</div>
+
+<div class="today-grid" id="today" hidden>
+  <section aria-labelledby="next-title">
+    <h2 id="next-title" tabindex="-1">Do these next</h2>
+    <div id="today-status" class="today-status" role="status"></div>
+    <ol class="next" id="next"></ol>
+    <p><a href="{{ '/where.html' | relative_url }}">See or change your whole plan</a></p>
+  </section>
+  <div>
+    <section aria-labelledby="dates-title">
+      <h2 id="dates-title">Coming up</h2>
+      <ul class="dates" id="dates"></ul>
+    </section>
+    <section aria-labelledby="follow-title" id="follow" hidden>
+      <h2 id="follow-title">Time to follow up</h2>
+      <ul class="dates" id="follow-list"></ul>
+    </section>
+  </div>
+</div>
+</div>
+<script type="application/json" id="plan-data">{{ site.data.plan | jsonify }}</script>
+<script type="application/json" id="program-data">{{ site.data.programs | jsonify }}</script>

@@ -16,7 +16,7 @@ seo:
     </svg>
     <p class="lede">Internships, new-grad jobs and early programs, copied straight from company career sites. Plus the notes I'd pass to a younger student: resumes, projects, applying, interviews, and what to do if you started late.</p>
     <div class="actions">
-      <a class="btn primary" href="{{ '/where.html' | relative_url }}">Get my 30-day plan</a>
+      <a class="btn primary" href="{{ '/where.html' | relative_url }}">Make my plan</a>
       <a class="btn" href="{{ '/INTERNSHIPS.html' | relative_url }}">Browse {{ s.internships | default: "all" }} internships</a>
     </div>
     <p class="meta">Last updated {{ s.updated | date: "%B %-d, %Y" }}. The board checks {{ s.boards }} company career sites every day. It's free, and there's nothing to sign up for.</p>
@@ -50,6 +50,17 @@ seo:
     </div>
   </section>
 
+  <section class="block" id="tools" aria-labelledby="tools-title">
+    <h2 id="tools-title"><span class="mark-h">Stay on track</span></h2>
+    <p class="sub">These save in your own browser. There's no account, and nothing is sent anywhere.</p>
+    <ul class="toc">
+      <li><a href="{{ '/where.html' | relative_url }}"><span class="t">Your plan</span><span class="dots" aria-hidden="true"></span><span class="why">what to do each term until you graduate</span></a></li>
+      <li><a href="{{ '/today.html' | relative_url }}"><span class="t">Today</span><span class="dots" aria-hidden="true"></span><span class="why">three next steps and the dates coming up</span></a></li>
+      <li><a href="{{ '/tracker.html' | relative_url }}"><span class="t">Application tracker</span><span class="dots" aria-hidden="true"></span><span class="why">save jobs and follow each one</span></a></li>
+      <li><a href="{{ '/RESEARCH.html' | relative_url }}"><span class="t">Research programs</span><span class="dots" aria-hidden="true"></span><span class="why">paid summers, most due January to March</span></a></li>
+    </ul>
+  </section>
+
   <section class="block" id="lanes" aria-labelledby="lanes-title">
     <h2 id="lanes-title"><span class="mark-h">Jobs by track</span></h2>
     <p class="sub">The same jobs, sorted by the kind of work. Not sure which fits? The <a href="{{ '/guides/tracks.html' | relative_url }}">Career tracks guide</a> covers classes, starter projects and how interviews differ.</p>
@@ -79,6 +90,8 @@ seo:
       <li><a href="{{ '/guides/github.html' | relative_url }}"><span class="t">GitHub</span><span class="dots" aria-hidden="true"></span><span class="why">Git basics and a clean profile</span></a></li>
       <li><a href="{{ '/guides/linkedin.html' | relative_url }}"><span class="t">LinkedIn</span><span class="dots" aria-hidden="true"></span><span class="why">a simple profile and alumni</span></a></li>
       <li><a href="{{ '/guides/international.html' | relative_url }}"><span class="t">International students</span><span class="dots" aria-hidden="true"></span><span class="why">CPT, OPT and sponsorship</span></a></li>
+      <li><a href="{{ '/guides/hard-classes.html' | relative_url }}"><span class="t">Hard classes</span><span class="dots" aria-hidden="true"></span><span class="why">a CS class is going badly</span></a></li>
+      <li><a href="{{ '/guides/after-graduation.html' | relative_url }}"><span class="t">After graduation</span><span class="dots" aria-hidden="true"></span><span class="why">you finished without an offer</span></a></li>
       <li><a href="{{ '/guides/resources.html' | relative_url }}"><span class="t">Resources</span><span class="dots" aria-hidden="true"></span><span class="why">free courses, clubs, scholarships</span></a></li>
     </ul>
   </section>

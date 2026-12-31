@@ -1,0 +1,136 @@
+# Paid research programs for undergraduates. Edited by hand: re-check each one every December.
+# build_readme.py turns this into RESEARCH.md and _data/programs.json (the Today page's deadlines).
+# A program past its deadline moves to the "Closed for this year" list by itself.
+#   deadline  YYYY-MM-DD, copied from the official page     checked  the day someone read that page
+#   who       who can apply, in the program's own terms     open_to  us (citizens/permanent residents) or any
+programs:
+  - name: DOE lab internships (SULI)
+    where: Department of Energy national labs
+    url: https://science.osti.gov/wdts/suli
+    deadline: 2027-01-06
+    time: 5 p.m. ET, letters included
+    pay: $650 a week
+    who: U.S. citizens and permanent residents, 18 or older, 3.0 GPA, 12 credit hours done
+    open_to: us
+    checked: 2026-12-31
+  - name: Community College Internships (CCI)
+    today: false  # listed, but not on everyone's Today page
+    where: Department of Energy national labs
+    url: https://science.osti.gov/wdts/cci
+    deadline: 2027-01-06
+    time: 5 p.m. ET
+    pay: Paid
+    who: U.S. citizens and permanent residents at a community college
+    open_to: us
+    checked: 2026-12-31
+  - name: Robotics Institute Summer Scholars (RISS)
+    where: Carnegie Mellon University
+    url: https://riss.ri.cmu.edu/apply/
+    deadline: 2027-01-20
+    time: 3 p.m.
+    pay: See the program's FAQ
+    who: Check the FAQ on the program's page
+    open_to: any
+    checked: 2026-12-31
+  - name: NIST SURF
+    where: National Institute of Standards and Technology
+    url: https://www.nist.gov/surf
+    deadline: 2027-01-26
+    time: 11:59 p.m. ET, letters by January 29
+    pay: $7,810 for 11 weeks (2026 amount)
+    who: U.S. citizens and permanent residents. First-years can apply
+    open_to: us
+    checked: 2026-12-31
+  - name: REUSE (software engineering)
+    where: Carnegie Mellon University
+    url: https://www.cmu.edu/scs/s3d/reuse/index.html
+    deadline: 2027-01-28
+    time: 11:59 p.m. EST
+    pay: $7,000 plus $1,400 for meals
+    who: U.S. citizens and permanent residents, 18 or older when it starts
+    open_to: us
+    checked: 2026-12-31
+  - name: MIT Haystack Observatory REU
+    where: Westford, Massachusetts
+    url: https://www.haystack.mit.edu/haystack-public-outreach/research-experiences-for-undergraduates-reu/
+    deadline: 2027-02-01
+    pay: Paid. It runs only if its funding comes through
+    who: U.S. citizens and permanent residents who haven't graduated by June
+    open_to: us
+    checked: 2026-12-31
+  - name: Computer Science and AI Education REU
+    where: North Carolina State University
+    url: https://undergradresearch.dasa.ncsu.edu/find-summer-research-programs/
+    deadline: 2027-02-02
+    pay: Paid (NSF program)
+    who: NSF rule, U.S. citizens, nationals and permanent residents
+    open_to: us
+    checked: 2026-12-31
+  - name: SR-EIP
+    where: The Leadership Alliance, many universities
+    url: https://theleadershipalliance.org/summer-research-early-identification-program
+    deadline: 2027-02-03
+    pay: Stipend, travel and housing
+    who: U.S. citizens, nationals and permanent residents with a 3.0 GPA
+    open_to: us
+    checked: 2026-12-31
+  - name: Caltech SURF
+    where: Caltech, Pasadena
+    url: https://sfp.caltech.edu/undergraduate-research/programs/surf
+    deadline: 2027-02-22
+    pay: $8,354 for 10 weeks
+    who: Students from other schools can apply. Find a Caltech mentor first, and start in December or January
+    open_to: any
+    checked: 2026-12-31
+  - name: DREU
+    where: Computing Research Association, matched with a mentor at another school
+    url: https://cra.org/cra-wp/dreu/
+    deadline: 2027-03-01
+    pay: $9,000 for 10 weeks, plus up to $1,000 for moving. It runs only if its funding comes through
+    who: U.S. citizens, nationals and permanent residents. All years, no experience needed
+    open_to: us
+    checked: 2026-12-31
+  - name: CAAR (algorithms and AI)
+    where: University of Maryland
+    url: https://www.cs.umd.edu/projects/reucaar/index.html
+    deadline: 2027-03-01
+    time: reviewed as they arrive, so apply early
+    pay: $7,000 plus room and food money
+    who: All years. Non-citizens can apply but may get housing without the stipend
+    open_to: any
+    checked: 2026-12-31
+  - name: NASA internships
+    where: NASA centers
+    url: https://www.nasa.gov/learning-resources/internship-programs/
+    deadline: 2027-03-01
+    time: 11:59 p.m. EST
+    pay: Most are paid
+    who: U.S. citizens with a 3.0 GPA
+    open_to: us
+    checked: 2026-12-31
+  - name: High-performance computing REU
+    where: University of Wisconsin-Eau Claire
+    url: https://hpc.uwec.edu/explore-opportunities/nsf-reu/
+    deadline: 2027-03-01
+    pay: $6,300 plus $600 for travel
+    who: U.S. citizens and permanent residents enrolled through fall 2027
+    open_to: us
+    checked: 2026-12-31
+  - name: Google Summer of Code
+    where: Remote, with an open-source project
+    url: https://summerofcode.withgoogle.com
+    deadline: 2027-03-30
+    opens: 2027-03-15
+    time: 18:00 UTC
+    pay: Stipend set by country and project size
+    who: 18 or older and new to open source. On an F-1 visa, ask your DSO first
+    open_to: any
+    checked: 2026-12-31
+  - name: TACC cyberinfrastructure REU
+    where: University of Texas at Austin
+    url: https://tacc.utexas.edu/education/undergraduates-graduates/reu/
+    deadline: 2027-04-01
+    pay: $6,300 plus housing and a $700 meal card
+    who: U.S. citizens and permanent residents, 18 or older
+    open_to: us
+    checked: 2026-12-31

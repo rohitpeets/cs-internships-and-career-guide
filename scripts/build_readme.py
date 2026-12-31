@@ -14,7 +14,7 @@ from urllib.parse import quote, urlsplit
 
 sys.path.insert(0, str(Path(__file__).parent))
 from common import COMPANIES, DATA, POSTINGS, ROOT, dedupe_rows, load_json, load_yaml, today, today_date  # noqa: E402
-from classify import TRACKS, clearance_level, is_gov, terms, track  # noqa: E402
+from classify import TRACKS, clearance_level, is_gov, senior_year, terms, track  # noqa: E402
 
 
 
@@ -37,6 +37,8 @@ LEGEND = """<details markdown="1">
 - 🏛 **gov**: government or national-lab role, often U.S.-only (check)
 - 🧪 **OA**: the posting mentions an online coding test (HackerRank, CodeSignal, Codility or an "online assessment")
 - 🎓 **3.0+ GPA**: the posting asks for a minimum GPA (the number shown is the minimum it states)
+- 📅 **grads 2027/2028**: limited to students graduating in those years, from the sentence quoted under the title. No 📅 means the posting doesn't state a limit
+- 🧭 **software**, **data**, **security**, **embedded**, **hardware** or **IT**: the kind of work, going by the job title
 - 🔄 **co-op** · 🍂 **fall** · 🌱 **spring** · ⏱ **part-time**: the term or schedule named in the job title. No tag means summer or not stated
 - 🌐 **remote** · ⏳ **60+ days**: the company posted it more than 60 days ago. Some big companies keep one posting open all year, so it may still be hiring
 - ⚠ **unverified**: the company's job feed left it out at least once, or its link couldn't be checked recently. It may have closed
@@ -95,11 +97,16 @@ def tag_str(r) -> str:
         out.append(f"🔒 {lvl}" if lvl else "🔒 clearance")
     if is_gov({"title": r.get("title", ""), "tags": {}}) and not (t.get("citizen") or t.get("clearance") or t.get("itar")):
         out.append("🏛 gov")
+    years = [y for y in t.get("grad") or [] if y >= senior_year()]  # a class that has already graduated isn't a choice any more
+    if years:
+        out.append("📅 grads " + "/".join(map(str, years)))
     if t.get("oa"):
         out.append("🧪 OA")
     if t.get("min_gpa"):
         out.append(f"🎓 {t['min_gpa']:.1f}+ GPA")
     out += [TERM_TAGS[k] for k in terms(r.get("title", ""))]
+    kind = track(r.get("title", ""))
+    out.append("🧭 " + ("IT" if kind == "it" else kind))
     if t.get("remote"):
         out.append("🌐 remote")
     if r.get("status") == "uncertain" or r.get("misses", 0) > 0:  # missed its company's feed at least once
@@ -111,7 +118,7 @@ def tag_str(r) -> str:
 
 def evidence(r, early=False) -> str:
     ev = r.get("tag_evidence") or {}
-    keys = ("early",) if early else ("no_cpt", "sponsor", "citizen", "itar", "clearance")
+    keys = ("early",) if early else ("no_cpt", "sponsor", "citizen", "itar", "clearance", "grad")
     s = next((ev[k] for k in keys if ev.get(k)), "")
     return f"<br><sub>“{text(s[:140])}{'…' if len(s) > 140 else ''}”</sub>" if s else ""
 
@@ -302,6 +309,55 @@ def feed_dates(rows) -> tuple[str, str]:
     return cloud or laptop or today(), laptop
 
 
+def long_date(iso: str) -> str:
+    x = date.fromisoformat(iso)
+    return f"{x:%B} {x.day}, {x.year}"
+
+
+def write_research(programs) -> int:
+    """RESEARCH.md for readers and _data/programs.json for the Today page, both from data/research.yaml.
+    A program leaves the open table the day after its deadline."""
+    rows = sorted(({k: str(v) for k, v in p.items()} for p in programs), key=lambda p: (p["deadline"], p["name"]))
+    now = today()
+    still_open, closed = [p for p in rows if p["deadline"] >= now], [p for p in rows if p["deadline"] < now]
+    lines = [f"| **{long_date(p['deadline'])}**{'<br>' + text(p['time']) if p.get('time') else ''} | [{text(p['name'])}]({safe_url(p['url'])})<br>{text(p['where'])} "
+             f"| {text(p['pay'])} | {text(p['who'])} |" for p in still_open]
+    table_ = ("| Deadline | Program | Pay | Who can apply |\n|---|---|---|---|\n" + "\n".join(lines) if lines
+              else "_Every program on this list has closed for the year. Most open again in the fall._")
+    past = ("\n\n## Closed for this year\n\nThe dates are usually close to the same each year, so put next year's on your calendar.\n\n"
+            + "\n".join(f"- [{text(p['name'])}]({safe_url(p['url'])}): closed {long_date(p['deadline'])}" for p in closed) if closed else "")
+    checked = f"The dates were last checked on {long_date(min(p['checked'] for p in rows))}. " if rows else ""
+    (ROOT / "RESEARCH.md").write_text(f"""# Research programs
+
+[⬅ Back to the main page](./)
+
+Paid summer research for undergraduates. You spend 8 to 11 weeks on one project with a mentor, usually at another school or a national lab. Many take first- and second-years with no experience.
+
+{checked}Dates and rules change, so read the program's own page before you apply.
+
+{table_}
+
+## Find more
+
+Hundreds of other programs aren't on this list. Search [NSF's REU sites](https://www.nsf.gov/funding/initiatives/reu/students) for "computer science", and look at [ETAP](https://etap.nsf.gov), the form many of them use. REU programs paid for by NSF take U.S. citizens, nationals and permanent residents.
+
+**On a student visa?** Look for programs that say they take international students, and ask professors at your own school. The [F-1 guide](guides/international.md) covers what you need before you start.
+
+## How to apply
+
+1. **Ask for letters first.** Most programs want one or two. Give people at least two weeks, your resume and the deadline.
+2. **Apply to about five.** Pick two that are hard to get into and three that fit your classes so far.
+3. **Say why this one.** Name one project or mentor from the program's page and what you'd like to learn. The [message templates in Networking](guides/networking.md#professors) can help.
+4. **No experience?** Say what you've done in class and what you did when you got stuck. That's what they're asking.
+{past}
+""", encoding="utf-8")
+    (ROOT / "_data").mkdir(exist_ok=True)
+    (ROOT / "_data" / "programs.json").write_text(json.dumps(
+        [{"name": p["name"], "url": safe_url(p["url"]), "deadline": p["deadline"], "open_to": p["open_to"]} for p in still_open if p.get("today") != "False"],
+        ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return len(still_open)
+
+
 def unverified_count(rows):
     """Rows the last run couldn't re-check (shown with the totals, so a reader isn't handed a
     headline count that quietly includes postings which may already have closed)."""
@@ -387,6 +443,8 @@ def main():
         f"# 🆕 New this week\n\n[⬅ Back to the main page](./) · {len(new)} posted in the last 7 days · updated {checked}\n\n"
         f"**Click a job title to open the company's application page.**\n\n{LEGEND}\n\n{FILTER_SLOT}\n\n{new_section(new)}\n\n{DISCLAIMER}\n", encoding="utf-8")
 
+    research = write_research((load_yaml(DATA / "research.yaml", {}) or {}).get("programs") or [])
+
     track_counts = {slug: len(track_rows(rows, slug)) for slug, _ in TRACKS}
     term_counts = {k: sum(1 for r in rows if k in terms(r["title"])) for k in ("co_op", "fall", "spring", "part_time")}
     track_table = "\n".join(f"| [{name}](track-{slug}.md) | {track_counts[slug]:,} |" for slug, name in TRACKS)
@@ -414,6 +472,7 @@ Last updated **{checked}**.
 | 🎓 **[New grad](NEW_GRAD.md)** | {counts.get("new_grad", 0):,} full-time roles for graduating students |
 | 🌱 **[Early programs](EARLY.md)** | For freshmen and sophomores. {early_note} |
 | 🆕 **[New this week](NEW_THIS_WEEK.md)** | {len(new):,} roles posted in the last 7 days |
+| 🔬 **[Research programs](RESEARCH.md)** | {research} paid summer programs with their deadlines |
 
 ### Find jobs by track
 
@@ -440,6 +499,8 @@ Every row links straight to the company's application page. Postings are tagged 
 | 🐙 **[GitHub](guides/github.md)** | You need to set up GitHub or make your repos look good |
 | 💼 **[LinkedIn](guides/linkedin.md)** | You need a LinkedIn profile or want to reach alumni |
 | 🌍 **[International students](guides/international.md)** | You're on an F-1 visa: CPT, OPT, and how to read sponsorship answers |
+| 📚 **[Hard classes](guides/hard-classes.md)** | A CS class is going badly, or you're about to take one that has a reputation |
+| 🧭 **[After graduation](guides/after-graduation.md)** | You've graduated, or will soon, and don't have an offer |
 | 🧰 **[Resources](guides/resources.md)** | You want free courses, communities, scholarships, and tools |
 
 ## ℹ️ About

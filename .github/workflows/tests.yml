@@ -7,7 +7,7 @@ on:
   pull_request:
   push:
     branches: [main]
-    paths: ["scripts/**", "tests/**", "requirements.txt", ".github/workflows/**"]
+    paths: ["scripts/**", "tests/**", "assets/js/**", "guides/**", "*.html", "_data/plan.json", "data/research.yaml", "requirements.txt", ".github/workflows/**"]
 
 permissions:
   contents: read

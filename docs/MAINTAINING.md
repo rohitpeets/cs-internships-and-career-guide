@@ -17,6 +17,12 @@ python -m pytest -q
 
 **Renew hand-added postings.** Each one has an `expires` date and leaves the board after it. About once a month, on the laptop, run `python scripts/recheck_manual.py`, then commit `data/manual.yaml`. Postings still live get 30 more days, dead ones are removed, and any it can't read are left as they are (`--dry-run` only reports).
 
+**Update research programs.** Every December, open each link in `data/research.yaml`, copy the new `deadline`, `pay` and `who`, and set `checked` to that day. Programs move to "Closed for this year" by themselves after the deadline.
+
+**Change the plan.** The tasks on the plan and Today pages are in `_data/plan.json`. `at` lists the terms a task belongs to (`y1f` is first-year fall, `u` is summer), `p` is its priority (1 comes first), `core` tasks are kept for late starters, and a task has either `hours` or `weekly` hours. The rules that fit tasks to a student's time are in `assets/js/plan.js`. Keep each `id`: students' saved progress uses it.
+
+**What students save.** Plans and applications stay in the student's own browser (`tiwik.plan` and `tiwik.apps`). Nothing reaches us, so we can't recover a lost one.
+
 **Turn on the visitor counter.** Create a free site at goatcounter.com and put its code in `goatcounter:` in `_config.yml`. It sends only the page path, with no cookies, and skips visitors who have Do Not Track or Global Privacy Control on.
 
 **Add a company.** Find its job board link and add one line to `data/companies.yaml`:

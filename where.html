@@ -1,73 +1,83 @@
 ---
 layout: default
-title: "Your 30-day plan"
-description: "Answer four questions and get a plan for your next 30 days, plus a quick check for when applications aren't working."
+title: "Your plan"
+description: "Answer five quick questions and get a semester-by-semester plan for landing a CS internship or first job, sized to the hours you have."
+script: plan.js
 ---
 {% assign s = site.data.stats %}
-<div class="planner-page" id="planner-root"
-  data-base="{{ '/' | relative_url }}"
-  data-early="{{ s.early | default: 0 }}"
-  data-internships="{{ s.internships | default: 0 }}"
-  data-new-grad="{{ s.new_grad | default: 0 }}"
-  data-new-week="{{ s.new_week | default: 0 }}"
-  data-co-op="{{ s.terms.co_op | default: 0 }}"
-  data-fall="{{ s.terms.fall | default: 0 }}"
-  data-spring="{{ s.terms.spring | default: 0 }}"
-  data-part-time="{{ s.terms.part_time | default: 0 }}">
+<div class="planner-page" id="planner-root" data-base="{{ '/' | relative_url }}">
 
-<h1>Your 30-day plan</h1>
-<p class="lead">Answer four questions. You'll get 2 to 4 things to do in the next 30 days and the job lists that fit you. Nothing is saved or sent anywhere.</p>
+<h1>Your plan</h1>
+<p class="lead">Answer five questions and get a plan from now until you graduate, sized to the hours you have.</p>
 
 <noscript>
-  <p class="callout">This planner needs JavaScript. The same advice is in the <a href="{{ '/guides/#where-are-you' | relative_url }}">"Where are you?" table in Start here</a>.</p>
+  <p class="callout">The planner needs JavaScript. The same advice is in the <a href="{{ '/guides/timeline.html' | relative_url }}">4-year timeline</a>.</p>
 </noscript>
 
-<form class="planner" id="planner" aria-describedby="planner-help">
-  <p id="planner-help" class="visually-hidden">Your plan updates below as you answer.</p>
+<details class="setup" id="setup" open>
+<summary id="setup-label">Set up your plan</summary>
+<form class="planner" id="planner">
+  <fieldset class="q">
+    <legend>When do you graduate?</legend>
+    <label class="field"><span class="visually-hidden">Graduation term</span><select name="grad" id="grad" required></select></label>
+    <p class="hint">Not sure? Pick your best guess. You can change it any time.</p>
+  </fieldset>
 
   <fieldset class="q">
-    <legend><span class="qn" aria-hidden="true">1</span> What year are you?</legend>
+    <legend>What kind of work are you aiming for?</legend>
     <div class="choices">
-      <label class="choice"><input type="radio" name="year" value="fr"> <span>Freshman</span></label>
-      <label class="choice"><input type="radio" name="year" value="so"> <span>Sophomore</span></label>
-      <label class="choice"><input type="radio" name="year" value="jr"> <span>Junior</span></label>
-      <label class="choice"><input type="radio" name="year" value="sr"> <span>Senior</span></label>
-      <label class="choice"><input type="radio" name="year" value="late"> <span>Transfer, or started late</span></label>
+      <label class="choice"><input type="radio" name="goal" value="software" required> <span>Software</span></label>
+      <label class="choice"><input type="radio" name="goal" value="data"> <span>Data and ML</span></label>
+      <label class="choice"><input type="radio" name="goal" value="other"> <span>Security, IT, hardware or embedded</span></label>
+      <label class="choice"><input type="radio" name="goal" value="unsure"> <span>Not sure yet</span></label>
     </div>
   </fieldset>
 
   <fieldset class="q">
-    <legend><span class="qn" aria-hidden="true">2</span> How many hours a week can you spare for this?</legend>
+    <legend>How many hours a week can you spare, outside class and work?</legend>
     <div class="choices">
-      <label class="choice"><input type="radio" name="hours" value="low"> <span>Under 5</span></label>
-      <label class="choice"><input type="radio" name="hours" value="mid"> <span>5 to 10</span></label>
-      <label class="choice"><input type="radio" name="hours" value="high"> <span>10 or more</span></label>
+      <label class="choice"><input type="radio" name="hours" value="3" required> <span>About 3</span></label>
+      <label class="choice"><input type="radio" name="hours" value="6"> <span>About 6</span></label>
+      <label class="choice"><input type="radio" name="hours" value="10"> <span>10 or more</span></label>
     </div>
   </fieldset>
 
   <fieldset class="q">
-    <legend><span class="qn" aria-hidden="true">3</span> Have you taken Data Structures?</legend>
+    <legend>What have you done already?</legend>
     <div class="choices">
-      <label class="choice"><input type="radio" name="ds" value="yes"> <span>Yes</span></label>
-      <label class="choice"><input type="radio" name="ds" value="no"> <span>Not yet</span></label>
+      <label class="choice"><input type="checkbox" name="have" value="ds"> <span>Taken Data Structures</span></label>
+      <label class="choice"><input type="checkbox" name="have" value="project"> <span>Finished a project</span></label>
+      <label class="choice"><input type="checkbox" name="have" value="resume"> <span>Written a resume</span></label>
+      <label class="choice"><input type="checkbox" name="have" value="intern"> <span>Had an internship or research role</span></label>
     </div>
+    <p class="hint">None of these? That's fine. Leave them blank.</p>
   </fieldset>
 
   <fieldset class="q">
-    <legend><span class="qn" aria-hidden="true">4</span> Any internship, research or similar tech work so far?</legend>
+    <legend>Are you on a student visa?</legend>
     <div class="choices">
-      <label class="choice"><input type="radio" name="exp" value="none"> <span>None yet</span></label>
-      <label class="choice"><input type="radio" name="exp" value="some"> <span>Some</span></label>
+      <label class="choice"><input type="radio" name="visa" value="" checked> <span>No, or I'd rather not say</span></label>
+      <label class="choice"><input type="radio" name="visa" value="yes"> <span>Yes</span></label>
     </div>
+    <p class="hint">This only adds a step about work permission and hides programs that need U.S. citizenship.</p>
   </fieldset>
-</form>
 
-<section class="result" id="plan" aria-labelledby="plan-title">
-  <h2 id="plan-title">Your next 30 days</h2>
-  <div id="plan-out" aria-live="polite">
-    <p class="result-empty">Your plan shows up here.</p>
+  <div class="setup-actions">
+    <button type="submit" class="btn primary" id="build">Build my plan</button>
+    <p class="hint">Your answers stay in this browser. Nothing is sent anywhere, and there's no account.</p>
   </div>
+</form>
+</details>
+
+<section id="plan" aria-labelledby="plan-title" hidden>
+  <h2 id="plan-title" tabindex="-1">From now to graduation</h2>
+  <p id="plan-summary"></p>
+  <p><a class="btn primary" href="{{ '/today.html' | relative_url }}">See what to do today</a></p>
+  <nav id="ribbon" class="ribbon" aria-label="Terms in your plan"></nav>
+  <div id="terms"></div>
+  <p class="forget"><button type="button" class="link-btn" id="forget">Delete my plan from this browser</button></p>
 </section>
+<p id="plan-status" class="visually-hidden" role="status"></p>
 
 <section class="lanes-mini" aria-labelledby="lanes-title">
   <h2 id="lanes-title">Lists by track</h2>
@@ -100,118 +110,13 @@ description: "Answer four questions and get a plan for your next 30 days, plus a
 </section>
 
 </div>
-
+<script type="application/json" id="plan-data">{{ site.data.plan | jsonify }}</script>
 <script>
 (function () {
-  var root = document.getElementById('planner-root');
-  var base = root.getAttribute('data-base') || '/';
-  function num(k) { var n = parseInt(root.getAttribute('data-' + k), 10); return isNaN(n) ? 0 : n; }
+  var base = document.getElementById('planner-root').getAttribute('data-base') || '/';
   function url(p) { return p.charAt(0) === '#' ? p : base + p; }
   function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function link(p, label) { return '<a href="' + esc(url(p)) + '">' + esc(label) + '</a>'; }
-
-  // Each action: [what to do, how / why, link path, link label]
-  var A = {
-    resume: ['Make (or update) a one-page resume.', 'Class projects, part-time jobs and clubs all count. Plain format, no objective line.', 'guides/resume.html', 'Resume guide'],
-    project: ['Start one small project you can explain line by line.', 'Build something that annoys you or a friend. Finish a small version in 2 to 4 weeks before adding features.', 'guides/projects.html', 'Projects guide'],
-    people: ['Talk to one professor and one upperclassman.', 'Bring one question to office hours. Ask an upperclassman how they found their first role.', 'guides/networking.html', 'Networking guide'],
-    codeStart: ['Start easy coding problems, 2 or 3 a week.', 'Use the language from your classes. You don\'t need Data Structures to begin.', 'guides/interviews.html', 'Interviews guide'],
-    codePrep: ['Build up to about 5 timed coding problems a week.', 'Time yourself and say your thinking out loud, like in a real interview. Hardware and security roles test differently; check your track.', 'guides/interviews.html', 'Interviews guide'],
-    early: ['Apply to 5 roles open to first- and second-years.', 'Early programs, research (REUs) and local companies all count. Aim for any internship by the end of sophomore year, then move up.', 'guides/#where-are-you', 'What fits your year'],
-    weekly: ['Apply to 10 to 15 roles a week.', 'Ask for referrals first, then apply to the closest deadlines. Tailor only your top picks.', 'guides/applying.html', 'Applying guide'],
-    sprint: ['Do the 6-week catch-up plan.', 'One resume, one project, a steady applying routine, in that order. Late is normal; plenty of students start here.', 'guides/applying.html#behind-start-here', 'Behind? Start here'],
-    gov: ['Look at government, defense and regional employers.', 'Federal, lab and defense roles often open September to December, and clearances take months, so apply early. Banks, insurers, energy and healthcare hire steadily too.', 'track-gov.html', 'Government jobs list'],
-    offterm: ['Look at co-op, fall, spring and part-time roles.', 'Fewer students apply for them than for summer, and they count just as much on a resume.', 'INTERNSHIPS.html', 'Internships list'],
-    fair: ['Use your career center and Handshake.', 'Go to one career fair or employer event this month. Transfer student? Meet your new career center in your first weeks.', 'guides/networking.html', 'Networking guide'],
-    returnOffer: ['Ask about a return offer.', 'Message your past manager now. Starting an internship? In week 1, ask what it takes to get an offer.', 'guides/timeline.html#return-offers', 'Return offers'],
-    newgrad: ['Apply to new-grad roles every week.', 'Big companies fill many of these in the fall. Smaller and local employers keep hiring through spring.', 'NEW_GRAD.html', 'New grad list'],
-    stories: ['Prepare 3 stories and one project you can defend.', 'A problem you solved, a conflict, a mistake you fixed. Know every line of your best project.', 'guides/interviews.html', 'Interviews guide'],
-    funnel: ['Sent 40 or more applications? Run the funnel check.', 'It tells you whether the resume, the coding tests or the interviews are the problem.', '#funnel', 'Funnel check below'],
-    tracks: ['Pick a track.', 'Software, embedded, hardware, security, IT, data and government each prep a bit differently.', 'guides/tracks.html', 'Career tracks guide']
-  };
-
-  function actions(a) {
-    var ds = a.ds === 'yes', some = a.exp === 'some', list;
-    switch (a.year) {
-      case 'fr': list = some ? ['resume', 'early', 'people', ds ? 'codePrep' : 'codeStart']
-                             : ['resume', 'project', 'people', ds ? 'early' : 'codeStart']; break;
-      case 'so': list = some ? ['weekly', 'resume', ds ? 'codePrep' : 'codeStart', 'tracks']
-                             : ['resume', 'project', 'early', ds ? 'codePrep' : 'codeStart']; break;
-      case 'jr': list = some ? ['weekly', ds ? 'codePrep' : 'codeStart', 'returnOffer', 'funnel']
-                             : ['sprint', 'weekly', ds ? 'codePrep' : 'tracks', 'gov']; break;
-      case 'sr': list = some ? ['returnOffer', 'newgrad', ds ? 'stories' : 'tracks', 'funnel']
-                             : ['newgrad', 'gov', 'fair', ds ? 'funnel' : 'tracks']; break;
-      default:   list = some ? ['fair', 'offterm', 'weekly', ds ? 'codePrep' : 'tracks']
-                             : ['sprint', 'fair', 'offterm', ds ? 'codePrep' : 'tracks'];
-    }
-    var n = a.hours === 'low' ? 2 : a.hours === 'mid' ? 3 : 4;
-    return list.slice(0, n);
-  }
-
-  function count(n) { return n > 0 ? ' (' + n + ' open)' : ''; }
-  function lists(a) {
-    var out = [], early = num('early');
-    var terms = num('co-op') + num('fall') + num('spring') + num('part-time');
-    if (a.year === 'fr' || a.year === 'so') {
-      out.push(early > 0 ? link('EARLY.html', 'Early programs') + count(early)
-                         : link('EARLY.html', 'Early programs') + ' (none open right now; check back monthly)');
-      out.push(link('INTERNSHIPS.html', 'Internships') + count(num('internships')) + ', many of which take any year');
-    } else if (a.year === 'jr') {
-      out.push(link('INTERNSHIPS.html', 'Internships') + count(num('internships')));
-      out.push(link('NEW_THIS_WEEK.html', 'New this week') + count(num('new-week')) + ', to apply before the crowd');
-    } else if (a.year === 'sr') {
-      out.push(link('NEW_GRAD.html', 'New grad') + count(num('new-grad')));
-      out.push(link('NEW_THIS_WEEK.html', 'New this week') + count(num('new-week')));
-    } else {
-      out.push(link('INTERNSHIPS.html', 'Internships') + count(num('internships')) + (terms > 0 ? ', including ' + terms + ' co-op, fall, spring or part-time roles' : ''));
-      out.push(link('NEW_THIS_WEEK.html', 'New this week') + count(num('new-week')));
-    }
-    out.push(link('#lanes-title', 'Lists by track') + ' if you want embedded, hardware, security, IT, data or government work');
-    return out;
-  }
-
-  var form = document.getElementById('planner');
-  var out = document.getElementById('plan-out');
-  var names = ['year', 'hours', 'ds', 'exp'];
-
-  function answers() {
-    var a = {};
-    names.forEach(function (n) { var c = form.querySelector('input[name="' + n + '"]:checked'); if (c) a[n] = c.value; });
-    return a;
-  }
-
-  function render() {
-    var a = answers(), missing = names.filter(function (n) { return !a[n]; }).length;
-    if (missing) {
-      out.innerHTML = '<p class="result-empty">' + (missing === 4 ? 'Your plan shows up here.'
-        : missing + ' more question' + (missing > 1 ? 's' : '') + ' to go.') + '</p>';
-      return;
-    }
-    var html = '<ol class="plan-steps">';
-    actions(a).forEach(function (k) {
-      var x = A[k];
-      html += '<li><strong>' + esc(x[0]) + '</strong> ' + esc(x[1]) + ' ' + link(x[2], x[3]) + '</li>';
-    });
-    html += '</ol>';
-    if (a.hours === 'low') html += '<p class="note">Short on time is fine. Two items done well beat four half-done. Even 1 hour of applying and 2 of building a week adds up over a semester.</p>';
-    html += '<h3>Lists to check</h3><ul class="plan-lists">';
-    lists(a).forEach(function (l) { html += '<li>' + l + '</li>'; });
-    html += '</ul>';
-    out.innerHTML = html;
-  }
-
-  var KEY = 'where-am-i';
-  form.addEventListener('change', function () {
-    render();
-    try { localStorage.setItem(KEY, JSON.stringify(answers())); } catch (e) {}
-  });
-  try {
-    var saved = JSON.parse(localStorage.getItem(KEY) || '{}');
-    names.forEach(function (n) {
-      if (saved && saved[n]) { var r = form.querySelector('input[name="' + n + '"][value="' + saved[n] + '"]'); if (r) r.checked = true; }
-    });
-  } catch (e) {}
-  render();
 
   // Funnel check
   var ff = document.getElementById('funnel-form');

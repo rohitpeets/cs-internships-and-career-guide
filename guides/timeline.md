@@ -32,7 +32,7 @@ You can skip rungs and apply to all three at once.
 **Spring**
 - [ ] Write your first [resume](resume.md).
 - [ ] Build one small [project](projects.md), ideally with a friend.
-- [ ] Apply to summer research programs (REUs) and campus jobs. REU deadlines are usually January to March, so look in the fall. (REUs need U.S. citizenship, permanent residency, or national status.)
+- [ ] Apply to [summer research programs](../RESEARCH.md) (REUs) and campus jobs. REU deadlines are usually January to March, so look in the fall. (REUs need U.S. citizenship, permanent residency, or national status.)
 - [ ] Easy coding start: solve one easy problem a week in the language from your class.
 
 **Summer**

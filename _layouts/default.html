@@ -15,6 +15,9 @@
     <script>(function(){document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark')t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
     <link rel="stylesheet" href="{{ '/assets/css/site.css?v=' | append: site.github.build_revision | relative_url }}">
     <script src="{{ '/assets/js/site.js?v=' | append: site.github.build_revision | relative_url }}" defer></script>
+    {%- if page.script %}
+    <script src="{{ page.script | prepend: '/assets/js/' | append: '?v=' | append: site.github.build_revision | relative_url }}" defer></script>
+    {%- endif %}
     {%- if site.goatcounter and site.goatcounter != "" %}
     <meta name="visit-counter" content="{{ site.goatcounter | escape }}">
     {%- endif %}
@@ -29,9 +32,10 @@
         </a>
         <div class="header-actions">
           <nav class="nav" aria-label="Main">
-            <a href="{{ '/where.html' | relative_url }}"{% if u == '/where.html' %} aria-current="page"{% endif %}>30-day plan</a>
+            <a href="{{ '/today.html' | relative_url }}"{% if u == '/today.html' or u == '/where.html' %} aria-current="page"{% endif %}>My plan</a>
             <a href="{{ '/INTERNSHIPS.html' | relative_url }}"{% if u contains 'INTERNSHIPS' %} aria-current="page"{% endif %}>Internships</a>
             <a href="{{ '/NEW_GRAD.html' | relative_url }}"{% if u contains 'NEW_GRAD' %} aria-current="page"{% endif %}>New grad</a>
+            <a href="{{ '/tracker.html' | relative_url }}"{% if u == '/tracker.html' %} aria-current="page"{% endif %}>Tracker</a>
             <a href="{{ '/guides/' | relative_url }}"{% if u contains '/guides/' and u != '/guides/resources.html' %} aria-current="page"{% endif %}>Guides</a>
             <a href="{{ '/guides/resources.html' | relative_url }}"{% if u == '/guides/resources.html' %} aria-current="page"{% endif %}>Resources</a>
             <a href="https://github.com/rohitpeets/cs-internships-and-career-guide">GitHub</a>

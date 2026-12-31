@@ -18,6 +18,7 @@ Last updated **2026-12-31**.
 | 🎓 **[New grad](NEW_GRAD.md)** | 94 full-time roles for graduating students |
 | 🌱 **[Early programs](EARLY.md)** | For freshmen and sophomores. 3 open right now |
 | 🆕 **[New this week](NEW_THIS_WEEK.md)** | 27 roles posted in the last 7 days |
+| 🔬 **[Research programs](RESEARCH.md)** | 15 paid summer programs with their deadlines |
 
 ### Find jobs by track
 
@@ -50,6 +51,8 @@ Every row links straight to the company's application page. Postings are tagged 
 | 🐙 **[GitHub](guides/github.md)** | You need to set up GitHub or make your repos look good |
 | 💼 **[LinkedIn](guides/linkedin.md)** | You need a LinkedIn profile or want to reach alumni |
 | 🌍 **[International students](guides/international.md)** | You're on an F-1 visa: CPT, OPT, and how to read sponsorship answers |
+| 📚 **[Hard classes](guides/hard-classes.md)** | A CS class is going badly, or you're about to take one that has a reputation |
+| 🧭 **[After graduation](guides/after-graduation.md)** | You've graduated, or will soon, and don't have an offer |
 | 🧰 **[Resources](guides/resources.md)** | You want free courses, communities, scholarships, and tools |
 
 ## ℹ️ About

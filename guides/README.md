@@ -16,6 +16,9 @@ Short, practical guides for CS and CE students at any U.S. school — written fo
 - [GitHub](github.md): set up your account and make repos easy to check.
 - [LinkedIn](linkedin.md): a profile recruiters and alumni can find.
 - [International students](international.md): CPT, OPT, and how to read sponsorship wording on an F-1 visa.
+- [Hard classes](hard-classes.md): discrete math, data structures, algorithms, operating systems, and what to do if you fail one.
+- [After graduation](after-graduation.md): a weekly plan and nearby jobs if you graduate without an offer.
+- [Research programs](../RESEARCH.md): paid summer research and when each one closes.
 - [Resources](resources.md): communities, programs, free courses, and tools.
 - [Job board](../INTERNSHIPS.md): current internships; new-grad roles and early programs are on the main page.
 
