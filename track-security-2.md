@@ -1,6 +1,6 @@
 # Security
 
-[⬅ Back to the main page](./) · 157 open · page 2 of 2 · updated 2026-12-30
+[⬅ Back to the main page](./) · 139 open · page 2 of 2 · updated 2026-12-31
 
 <div class="pager-bar" markdown="1" data-stem="track-security" data-page="2" data-total="2">
 
@@ -40,28 +40,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (150)
+## Internships (132)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| OCC | [Year-Round Intern - Application Security](https://theocc.wd5.myworkdayjobs.com/careers/job/Dallas-TX/Year-Round-Intern---Application-Security_REQ-4838) | Dallas, TX | ⚠ unverified<br>⏳ 60+ days | Sep 18 |
-| Bass Pro Shops | [Cybersecurity Intern Summer 2027](https://basspro.wd1.myworkdayjobs.com/careers/job/Springfield-MO-Bass-Pro-Shops-Base-Camp/Cybersecurity-Intern-Summer-2027_R267444) | Springfield, MO \(Bass Pro Shops Base Camp\) | 🎓 3.0+ GPA<br>⏳ 60+ days | Sep 16 |
-| Inmar Intelligence | [Information Security Internships, Summer 2027](https://inmar.wd1.myworkdayjobs.com/inmarcareers/job/Headquarters-Winston-Salem-NC/Information-Security-Internships--Summer-2027_JY2627635)<br><sub>“Candidates must have authorization to work in the U.S. without the need for employer sponsorship now or in the future.”</sub> | Headquarters, Winston Salem, NC | 🛂❌ no sponsor<br>⚠ unverified<br>⏳ 60+ days | Sep 15 |
-| Navy Federal | [Summer Associate Internship \(Product Security Engineer\)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32619) | Vienna, VA | ⏳ 60+ days | Sep 15 |
-| Navy Federal Credit Union | [Summer Associate Internship \(Product Security Engineer\)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32619) | Vienna, VA | ⏳ 60+ days | Sep 15 |
-| Texas Instruments | [Information Technology Intern – Security](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017626)<br><sub>“Texas Instruments will not sponsor job applicants for visas or work authorization for this position.”</sub> | Dallas, TX | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>⚠ unverified<br>⏳ 60+ days | Sep 15 |
-| Tencent | [Cyber Security Engineer Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Cyber-Security-Engineer-Intern_R108141-2) | US-California-Palo Alto | ⚠ unverified<br>⏳ 60+ days | Sep 14 |
-| Oshkosh Corporation | [Cyber Security Intern](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Oshkosh-Wisconsin-United-States/Cyber-Security-Intern_R50267)<br><sub>“Applicants for these positions may need to be "U.S. Persons," as defined in these regulations.”</sub> | Oshkosh, WI | 🗽 citizens<br>⚠ unverified<br>⏳ 60+ days | Sep 11 |
-| Vanguard | [College to Corporate IT Internship - Risk &amp; Security - Analyst \(NC\)](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/College-to-Corporate-IT-Internship---Risk---Security---Analyst---NC-_181764)<br><sub>“Vanguard does not offer visa sponsorship for this role”</sub> | Charlotte, NC | 🛂❌ no sponsor<br>⏳ 60+ days | Sep 11 |
-| Vanguard | [College to Corporate IT Internship - Risk &amp; Security - Analyst \(PA\)](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Risk---Security---Analyst---PA-_181762)<br><sub>“Vanguard does not offer visa sponsorship for this role”</sub> | Malvern, PA | 🛂❌ no sponsor<br>⚠ unverified<br>⏳ 60+ days | Sep 11 |
-| Danaher Corporation | [IT Security Intern](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Coralville-Iowa-United-States/IT-Security-Intern_R1316663) | Coralville, IA | ⏳ 60+ days | Sep 10 |
-| Navy Federal | [Summer Associate Internship \(Information Security Analyst\)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32378) | Vienna, VA | ⏳ 60+ days | Sep 9 |
-| Navy Federal | [Summer Associate Internship \(Zero Trust Information Security Analyst\)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32304) | Vienna, VA | ⚠ unverified<br>⏳ 60+ days | Sep 9 |
-| Navy Federal Credit Union | [Summer Associate Internship \(Information Security Analyst\)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32378) | Vienna, VA | ⏳ 60+ days | Sep 9 |
-| Navy Federal Credit Union | [Summer Associate Internship \(Zero Trust Information Security Analyst\)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32304) | Vienna, VA | ⚠ unverified<br>⏳ 60+ days | Sep 9 |
-| Auto-Owners Insurance | [IT Security Engineer Internship - Summer 2027](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/IT-Security-Engineer-Internship---Summer-2027_R_14477)<br><sub>“\*Please note that the ability to work in the U.S. without current or future sponsorship is a requirement.”</sub> | Lansing, MI | 🛂❌ no sponsor<br>⏳ 60+ days | Sep 8 |
-| HP | [Software Product Security Engineer Intern](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Software-Product-Security-Engineer-Intern_UNI4740-1)<br><sub>“This opportunity is intended for conversion to a full-time role that will not offer work authorization sponsorship in the future \(full-time…”</sub> | Spring, TX | 🛂❌ no sponsor<br>⏳ 60+ days | Sep 7 |
-| Schonfeld | [2027 Cybersecurity Operations Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171696) | New York, NY | ⏳ 60+ days | Sep 4 |
 | Genuine Parts Company | [GRC/Cybersecurity Analyst Intern](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/GRC-Cybersecurity-Analyst-Intern_R26_0000029137) | Birmingham, AL | ⏳ 60+ days | Sep 1 |
 | Vanguard | [College to Corporate IT Internship - Risk &amp; Security - Engineer](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/DallasFt-Worth-TX/College-to-Corporate-IT-Internship---Risk---Security---Engineer_181851) | Dallas/Ft. Worth, TX | ⏳ 60+ days | Aug 31 |
 | Penn State University | [Cyber Security Engineer Intern](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Cybersecurity-Assurance-Intern_REQ_0000081843-1)<br><sub>“You must be a U.S. citizen to apply.”</sub> | Penn State University Park | 🗽 citizens<br>🔒 clearance<br>⏳ 60+ days | Aug 27 |

@@ -1,10 +1,10 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1845 open · page 4 of 16 · updated 2026-12-30
+[⬅ Back to the main page](./) · 1621 open · page 4 of 14 · updated 2026-12-31
 
-<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="4" data-total="16">
+<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="4" data-total="14">
 
-[‹ Prev](INTERNSHIPS-3.md) [1](INTERNSHIPS.md) [2](INTERNSHIPS-2.md) [3](INTERNSHIPS-3.md) **4** [5](INTERNSHIPS-5.md) … [16](INTERNSHIPS-16.md) [Next ›](INTERNSHIPS-5.md)
+[‹ Prev](INTERNSHIPS-3.md) [1](INTERNSHIPS.md) [2](INTERNSHIPS-2.md) [3](INTERNSHIPS-3.md) **4** [5](INTERNSHIPS-5.md) … [14](INTERNSHIPS-14.md) [Next ›](INTERNSHIPS-5.md)
 
 </div>
 
@@ -38,6 +38,20 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Rockwell Automation | [Intern, Firmware and Software Test Development](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/Intern--Firmware-and-Software-Test-Development_R26-7568)<br><sub>“Legal authorization to work in the U.S. We will not sponsor individuals for employment visas, now or in the future, for this job opening.”</sub> | Mequon, WI | 🛂❌ no sponsor<br>🎓 2.8+ GPA | Dec 3 |
+| Solidigm | [AI Software Engineer Intern](https://jobs.smartrecruiters.com/Solidigm/744000165085689-ai-software-engineer-intern) | Longmont, CO |  | Dec 3 |
+| Thales | [Internship / Graduation assignment: Software &amp; Real-Time 3D Visualization](https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Internship---Graduation-assignment--Software---Real-Time-3D-Visualization_R0350520) | Hengelo |  | Dec 3 |
+| Toyota Research Institute | [Robotics Intern, Tactile Sensing](https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149) | Cambridge, MA |  | Dec 3 |
+| Westfield | [Data Science Intern \(Summer 2027\)](https://fa-exdv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12079) | Westfield Center, OH |  | Dec 3 |
+| AbbVie | [2027 Biologics Analytical R&amp;D Intern - Data Science \(AI/ML\) Applications](https://jobs.smartrecruiters.com/AbbVie/3743990017189496-2027-biologics-analytical-r-d-intern-data-science-ai-ml-applications) | North Chicago, IL |  | Dec 2 |
+| Bloomberg Industry Group | [Engineering Intern - AI Enablement](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---AI-Enablement_145846) | Arlington, VA - 1801 S Bell \(INDG\) |  | Dec 2 |
+| Booz Allen | [Enterprise Cybersecurity Execution Intern](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Enterprise-Cybersecurity-Education-and-Execution-Intern_R0249071)<br><sub>“Due to the nature of work performed within this facility, U.S. citizenship is required.”</sub> | McLean, VA | 🗽 citizens<br>⚠ unverified | Dec 2 |
+| Bosch Group | [AI Research Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164843655-ai-research-intern) | Pittsburgh, PA |  | Dec 2 |
+| Charter Manufacturing | [IT Support Technician Intern \(Year-Round\)](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Dura-Bar---Woodstock-IL/IT-Support-Technician-Intern--Year-Round-_R07769) | Charter Dura-Bar - Woodstock, IL | 🎓 2.8+ GPA | Dec 2 |
+| City Utilities of Springfield | [IT Database Admin Intern](https://cityutilities.wd5.myworkdayjobs.com/Careers/job/Springfield-MO/IT-Database-Admin-Intern_R26_480) | Springfield, MO |  | Dec 2 |
+| KLA | [Computer Vision / Algorithm Engineering Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019) | Milpitas, CA |  | Dec 2 |
+| M&amp;T Bank | [Technology Intern - Summer 2027](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627) | Buffalo, NY | 🎓 3.0+ GPA | Dec 2 |
+| Minitab | [DevOps Software Engineering Intern](https://job-boards.greenhouse.io/minitab/jobs/8222281003) | State College, PA |  | Dec 2 |
 | Motorola Solutions | [Cyber Security - 2027 Summer Internship \(Chicago Hybrid\)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Cyber-Security---2027-Summer-Internship--Chicago-Hybrid-_R71344)<br><sub>“Employer work permit sponsorship is not available for this position.”</sub> | Chicago, IL | 🛂❌ no sponsor | Dec 2 |
 | Rivian and Volkswagen Group Technologies | [Data Engineering Intern - AI &amp; Analytics \(May/June - December 2027\)](https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c) | Palo Alto, CA |  | Dec 2 |
 | Rivian and Volkswagen Group Technologies | [Software Engineering Intern - Applications, Infotainment &amp; Mobile \(May/June - December 2027\)](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4) | Irvine, CA |  | Dec 2 |
@@ -45,8 +59,8 @@
 | Samsung Research America | [2027 Summer Intern, AI Wireless Research](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002) | Berkeley Heights, NJ |  | Dec 2 |
 | Tapestry | [Data Analyst Intern](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950) | Jacksonville, Florida, USA \(Jacksonville\) |  | Dec 2 |
 | Trimble Inc | [Telecom Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Telecom-Intern_R58202-1) | US - CO, Westminster |  | Dec 2 |
-| ABB | [AI Engineering, Business Systems Intern- Summer 2027](https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714) | USA, NC, Cary |  | Dec 1 |
-| ABB | [AI Engineering, ERP Intern- Summer 2027](https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711) | USA, NC, Cary |  | Dec 1 |
+| ABB | [AI Engineering, Business Systems Intern- Summer 2027](https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714) | USA, NC, Cary | ⚠ unverified | Dec 1 |
+| ABB | [AI Engineering, ERP Intern- Summer 2027](https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711) | USA, NC, Cary | ⚠ unverified | Dec 1 |
 | Amentum | [DOD SkillBridge Intern - Software Engineering](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-TX-Houston/DOD-SkillBridge-Intern---Software-Engineering_R0176161) | US-TX-Houston | 🏛 gov | Dec 1 |
 | Applied Materials | [2027 Summer - Quantum Technology Engineer Intern](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2027-Summer---Quantum-Technology-Engineer-Intern_R2635036) | Santa Clara,CA | 🎓 3.0+ GPA | Dec 1 |
 | ASML | [Internship - Software Engineer](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214) | San Diego, CA |  | Dec 1 |
@@ -61,7 +75,7 @@
 | Samsung Semiconductor | [Intern, AI Storage Systems Engineering](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003) | San Jose, CA |  | Dec 1 |
 | SharkNinja | [Summer 2027: AI Sharks Applied AI &amp; Analytics Intern \(May to August\)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006) | Needham, MA |  | Dec 1 |
 | Skydio | [Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 \(HQ\)](https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb) | San Mateo, CA |  | Dec 1 |
-| State Street | [Software Engineer Internship - Full-time \(Jan - June 2027\)](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer-Internship---Full-time--Jan---June-2027-_R-801732) | Quincy, MA |  | Dec 1 |
+| State Street | [Software Engineer Internship - Full-time \(Jan - June 2027\)](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer-Internship---Full-time--Jan---June-2027-_R-801732) | Quincy, MA | ⚠ unverified | Dec 1 |
 | Tencent | [Data Science Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Data-Science-Intern_R108213) | US-California-Palo Alto |  | Dec 1 |
 | Texas Instruments | [Machine Learning Research Engineering Intern - Kilby Labs](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020328) | Dallas, TX | 🎓 3.0+ GPA | Dec 1 |
 | The Toro Company | [Automation Engineering Intern - The Toro Company](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Automation-Engineering-Intern---The-Toro-Company_JR18010)<br><sub>“We are unable to sponsor or take over sponsorship of a school/employment or any other visa, regardless of expiration date, now or in the fut…”</sub> | Bloomington, MN | 🛂❌ no sponsor | Dec 1 |
@@ -85,21 +99,14 @@
 | Texas Instruments | [Systems Engineering Intern - Edge AI](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332) | Dallas, TX | 🎓 3.0+ GPA | Nov 30 |
 | Toyota Research Institute | [Robotics Intern, Mobile Manipulation](https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72) | Los Altos, CA |  | Nov 30 |
 | Travelers | [Data Science Leadership Development Program \(DSLDP\) Intern](https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1) | CT - Hartford |  | Nov 30 |
-| Trimble Inc | [Firmware Engineering Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163) | US - OH, Dayton |  | Nov 30 |
+| Trimble Inc | [Firmware Engineering Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163) | US - OH, Dayton | ⚠ unverified | Nov 30 |
 | TruStage | [Information Technology - Technology Compliance Internship \(Hybrid - Madison WI\)](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Madison-WI/Information-Technology---Technology-Compliance-Internship--Hybrid---Madison-WI-_R-012375) | Madison, WI |  | Nov 30 |
-| Trimble Inc | [Software Engineering Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/Software-Engineering-Intern_R58214)<br><sub>“Visa sponsorship is not available for this position.”</sub> | US - OR, Lake Oswego | 🛂❌ no sponsor<br>⚠ unverified | Nov 29 |
-| Procter &amp; Gamble | [Data Engineer Internship \(m/f/x\)](https://pg.wd5.myworkdayjobs.com/1000/job/JIJONA-PLANT/Data-Engineer-Internship--m-f-x-_R000156073) | JIJONA PLANT |  | Nov 27 |
+| Procter &amp; Gamble | [Data Engineer Internship \(m/f/x\)](https://pg.wd5.myworkdayjobs.com/1000/job/JIJONA-PLANT/Data-Engineer-Internship--m-f-x-_R000156073) | JIJONA PLANT | ⚠ unverified | Nov 27 |
 | Thales | [Cryptography Bill of Material \(CBOM\) and Post-Quantum Cryptography \(PQC\) Internship \(6 months full time\)](https://thales.wd3.myworkdayjobs.com/Careers/job/Praha/Cryptography-Bill-of-Material--CBOM--and-Post-Quantum-Cryptography--PQC--Internship--6-months-full-time-_R0340929-1) | Praha |  | Nov 26 |
-| AeroVironment | [Cyber Internship](https://avav.wd1.myworkdayjobs.com/AVAV/job/Sunrise-FL/Cyber-Internship_9430)<br><sub>“U.S. Citizenship required.”</sub> | Sunrise, FL | 🗽 citizens<br>🎓 3.0+ GPA<br>⚠ unverified | Nov 25 |
-| ASML | [Internship-Timing and Energy Software](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Diego-CA-USA/Internship-Timing-and-Energy-Software_J-00358478) | San Diego, CA | ⚠ unverified | Nov 25 |
 | BHE | [Intern - Telecom Engineering](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006130) | Des Moines, IA |  | Nov 25 |
 | BHE \(Berkshire Hathaway Energy\) | [Intern - Telecom Engineering](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10006130) | Des Moines, IA |  | Nov 25 |
 | Carrier | [Software &amp; Controls Engineering Intern - Summer](https://carrier.wd5.myworkdayjobs.com/jobs/job/CAN05-CCS-Charlotte-5900-Northwoods-Business-Parkway-Charlotte-NC-28269-USA/Software---Controls-Engineering-Intern---Summer_30222979)<br><sub>“Must be eligible to work in the United States without sponsorship.”</sub> | CAN05: CCS-Charlotte, 5900 Northwoods Busines… | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>⚠ unverified | Nov 25 |
 | First Bank &amp; Trust | [Data Analyst Intern](https://bankeasy.wd5.myworkdayjobs.com/bank-easy-job-openings/job/Brookings-SD-East/Data-Analyst-Intern_R-100864)<br><sub>“FBT will not sponsor, renew, or extend immigration visas for this position.”</sub> | Brookings, SD \(East\) | 🛂❌ no sponsor<br>⚠ unverified | Nov 25 |
-| Generac Power Systems | [Consumer Experience Data Analyst Intern](https://generac.wd5.myworkdayjobs.com/External/job/Pewaukee-WI---USA/Consumer-Experience-Data-Analyst-Intern_JR17206) | Pewaukee, WI - | ⚠ unverified | Nov 25 |
-| Idaho National Laboratory | [Cyber-Informed Engineering - Engineering Use Case and Model Development Intern - Spring 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2412) | Idaho Falls, ID | 🎓 3.0+ GPA<br>🌱 spring<br>⚠ unverified | Nov 25 |
-| Idaho National Laboratory | [Cyber-Informed Engineering - Engineering Use Case and Model Development Intern - Summer 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2413) | Idaho Falls, ID | 🎓 3.0+ GPA<br>⚠ unverified | Nov 25 |
-| Marvell Technology | [Applied AI/ML Research Scientist Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Applied-AI-ML-Research-Scientist-Intern_2603847-1) | Santa Clara, CA | ⚠ unverified | Nov 25 |
 | NVIDIA | [AI and Quant DevTech Engineering Intern – Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517) | US, CA, Santa Clara |  | Nov 25 |
 | NVIDIA | [Compiler Software Engineering Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607) | US, WA, Redmond |  | Nov 25 |
 | NVIDIA | [Deep Learning Scientist Intern, LLM, Multimodal and Agentic AI - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Scientist-Intern--LLM--Multimodal-and-Agentic-AI---Summer-2027_JR2027548) | US, CA, Santa Clara |  | Nov 25 |
@@ -120,22 +127,16 @@
 | QuEra Computing, Inc | [Internship – Data Management](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008) | Boston, MA |  | Nov 25 |
 | Regeneron | [2027 Summer Intern Data Privacy](https://regeneron.wd1.myworkdayjobs.com/US_Only_University_Relations_Career/job/SLEEPY-HOLLOW/XMLNAME-2027-Summer-Intern-Data-Privacy_R53313-2) | SLEEPY HOLLOW |  | Nov 25 |
 | Regeneron Pharmaceuticals | [2027 Summer Intern Data Privacy](https://regeneron.wd1.myworkdayjobs.com/Careers/job/SLEEPY-HOLLOW/XMLNAME-2027-Summer-Intern-Data-Privacy_R53313) | SLEEPY HOLLOW |  | Nov 25 |
-| Revvity | [Software Engineering Intern, In Vivo Imaging](https://revvity.wd103.myworkdayjobs.com/External/job/Morrisville/Software-Engineering-Intern--In-Vivo-Imaging_JR-046080) | Morrisville | ⚠ unverified | Nov 25 |
-| Signet Jewelers | [Software Engineering Intern- Digital Commerce](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Irving-TX/Software-Engineering-Intern--Digital-Commerce_REQ_84709) | Support Center - Irving, TX | ⚠ unverified | Nov 25 |
-| White Cap | [Corporate Intern - Information Security](https://whitecap.wd1.myworkdayjobs.com/Careers/job/Atlanta_30360/Corporate-Intern---Information-Security_WCJR-036638) | Atlanta\_30360 | ⚠ unverified | Nov 25 |
 | White Cap | [Corporate Intern - Product Data Management](https://whitecap.wd1.myworkdayjobs.com/Careers/job/Corporate-Intern---Product-Data-Management_WCJR-036650) |  |  | Nov 25 |
 | ASML | [Internship - Data Analyst](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Jose-CA-USA/Internship---Data-Analyst_J-00355833) | San Jose, CA | 🎓 3.0+ GPA | Nov 24 |
 | ATC | [Intern - Cyber Security Summer 2027](https://atcllc.wd5.myworkdayjobs.com/atcllc/job/Pewaukee-WI/Intern---Cyber-Security-Summer-2027_R0003307) | Pewaukee, WI | ⚠ unverified | Nov 24 |
 | Camping World | [AI Intern](https://campingworld.wd5.myworkdayjobs.com/Jobs/job/Lincolnshire-IL/AI-Intern_26_09088) | Lincolnshire, IL |  | Nov 24 |
 | Carpenter Technology Corporation | [Business Continuity Data Analyst &amp; Reporting Intern](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Business-Continuity-Data-Analyst---Reporting-Intern_27047)<br><sub>“Applicants MUST be US Citizens or Green Card Holders due to Carpenter’s government contracts.”</sub> | Reading, PA | 🗽 citizens<br>🎓 3.0+ GPA<br>⚠ unverified | Nov 24 |
 | Carrier | [Digital Technology Intern - Summer](https://carrier.wd5.myworkdayjobs.com/jobs/job/CAF77-CCS---CIB-13995-Pasteur-Boulevard-Palm-Beach-Gardens-FL-33418-USA/Digital-Technology-Intern---Summer_30222631)<br><sub>“Must be eligible to work in the US without sponsorship”</sub> | CAF77: CCS - CIB, 13995 Pasteur Boulevard, Pa… | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>⚠ unverified | Nov 24 |
-| Cboe Global Markets | [Software Engineer Intern \(C++\)](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Kansas-City-MO/Software-Engineer-Intern--C---_R-4726)<br><sub>“This position is not eligible for visa sponsorship.”</sub> | Kansas City, MO | 🛂❌ no sponsor<br>⚠ unverified | Nov 24 |
 | Danaher Corporation | [IT Data Analyst Intern](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Brea-California-United-States/IT-Data-Analyst-Intern_R1316675) | Brea, CA |  | Nov 24 |
 | Encova Insurance | [Intern, Security Operations](https://encova.wd1.myworkdayjobs.com/Search/job/Ohio/Intern--Security-Operations_R002146) | OH | ⚠ unverified | Nov 24 |
-| General Motors | [2027 Summer Intern – Software Verification Engineer, AV/AI Platform](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Software-Verification-Engineer--AV-AI-Platform_JR-202621697) | Warren, MI | ⚠ unverified | Nov 24 |
 | Hewlett Packard Enterprise | [Firmware Engineering Security Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Firmware-Engineering-Intern_1214254) | Sunnyvale, CA |  | Nov 24 |
 | Hitachi | [Information Technology Internship](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Holland-Michigan-United-States/Information-Technology-Internship_R0152887) | Holland, MI |  | Nov 24 |
-| Intel Corporation | [Design Verification Intern 2027](https://intel.wd1.myworkdayjobs.com/External/job/US-Colorado-Fort-Collins/Design-Verification-Intern-2027_JR0287646) | US, Colorado, Fort Collins | ⚠ unverified | Nov 24 |
 | KLA | [PLM BI &amp; Analytics Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Intern---PLM-BI---Analytics_2641568) | Ann Arbor, MI |  | Nov 24 |
 | Lightmatter | [Design Verification, Intern Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5493962008?gh_jid=5493962008) | Boston, MA |  | Nov 24 |
 | Lightmatter | [Design Verification, Intern Summer 2027](https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008) | Mountain View, CA |  | Nov 24 |
@@ -148,20 +149,19 @@
 | UMB Bank | [IT Quantum Intern](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/IT-Quantum-Intern_R-9840)<br><sub>“Work Visa sponsorship is not available for this position.”</sub> | Kansas City MO | 🛂❌ no sponsor | Nov 24 |
 | WSP | [Geographic Information Systems Science Intern - Summer 2027](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99829) | Denver, CO |  | Nov 24 |
 | Amgen | [Grad Intern - siRNA Stability and Data Science \(Summer 2027\)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---Thousand-Oaks/Grad-Intern---siRNA-Stability-and-Data-Science--Summer-2027-_R-261404) | US - California - Thousand Oaks |  | Nov 23 |
-| ASML | [Internship-Data &amp; AI, Controls](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Diego-CA-USA/Internship-Data---AI--Controls_J-00357861) | San Diego, CA | ⚠ unverified | Nov 23 |
-| ASML | [Internship/Co-Op: AI Engineer](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Jose-CA-USA/Internship-Co-Op--AI-Engineer_J-00358477) | San Jose, CA | 🔄 co-op<br>⚠ unverified | Nov 23 |
-| ASML | [Internship/Co-Op: AI Engineer](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Diego-CA-USA/Internship-Co-Op--AI-Engineer_J-00358475) | San Diego, CA | 🔄 co-op<br>⚠ unverified | Nov 23 |
-| Badger Meter | [Business Analytics Intern](https://badgermeter.wd5.myworkdayjobs.com/US_CareerSite/job/US---WI---Milwaukee-HQ/Business-Analytics-Intern_4677) | US - WI - Milwaukee HQ | ⚠ unverified | Nov 23 |
 | Barclays | [Markets Quantitative Analyst Summer Internship Program 2028 New York](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Markets-Quantitative-Analyst-Summer-Internship-Program-2028-New-York_JR-0000139049) | New York, 745 7th Avenue | 🎓 3.4+ GPA | Nov 23 |
 | Cadence Design Systems | [Software Engineering Intern - Circuit Simulation](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251) | AUSTIN |  | Nov 23 |
 | Children's Wisconsin | [Neurophysiology Tech Intern - Current END Program - Milwaukee](https://cwi.wd1.myworkdayjobs.com/CW_Careers/job/Milwaukee-WI/Neurophysiology-Tech-Intern---Current-END-Program---Milwaukee_R17208-1) | Milwaukee, WI |  | Nov 23 |
-| Entegris | [Cyber Threat Analyst Co-Op - Spring 2027](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Chaska-MN/Cyber-Threat-Analyst-Co-Op_REQ-14505) | Chaska, MN | 🔄 co-op<br>🌱 spring<br>⚠ unverified | Nov 23 |
 | Federal Home Loan Bank of Indianapolis | [Data Platform Engineer Intern](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Data-Platform-Engineer-Intern_R646) | Indianapolis |  | Nov 23 |
-| FormFactor Inc | [AI/ML Engineering Intern](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/AI-ML-Engineering-Intern_JR101434) | Livermore, CA | ⚠ unverified | Nov 23 |
+| GrayMatter Robotics | [Robotics Engineering Intern: Systems &amp; Applications - Winter '27 - January Start](https://jobs.ashbyhq.com/graymatter-robotics/347cbb66-c542-4c41-bdfc-3f9fa242b20b) | Los Angeles - HQ |  | Nov 23 |
+| Great American Insurance Group | [Predictive Analytics Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Predictive-Analytics-Intern---Summer-2027_R9904)<br><sub>“Applicants must be authorized to work in the United States without the need for current or future sponsorship.”</sub> | Cincinnati, OH \(USA\) | 🛂❌ no sponsor | Nov 23 |
+| ITW | [Software or Computer Engineer Intern - Summer 2027](https://itw.wd5.myworkdayjobs.com/External/job/Fairmont---56031/Software-or-Computer-Engineer-Intern---Summer-2027_JR11356) | Fairmont - 56031 |  | Nov 23 |
+| Jabil | [IT Programmer Analyst Intern](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/IT-Programmer-Analyst-Intern_J2472386) | Florence, KY |  | Nov 23 |
+| Legrand Slovenija | [IT/IS Intern](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1921) | Canonsburg, PA |  | Nov 23 |
 
-<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="4" data-total="16">
+<div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="4" data-total="14">
 
-[‹ Prev](INTERNSHIPS-3.md) [1](INTERNSHIPS.md) [2](INTERNSHIPS-2.md) [3](INTERNSHIPS-3.md) **4** [5](INTERNSHIPS-5.md) … [16](INTERNSHIPS-16.md) [Next ›](INTERNSHIPS-5.md)
+[‹ Prev](INTERNSHIPS-3.md) [1](INTERNSHIPS.md) [2](INTERNSHIPS-2.md) [3](INTERNSHIPS-3.md) **4** [5](INTERNSHIPS-5.md) … [14](INTERNSHIPS-14.md) [Next ›](INTERNSHIPS-5.md)
 
 </div>
 
