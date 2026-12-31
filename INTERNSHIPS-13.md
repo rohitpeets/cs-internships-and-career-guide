@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1621 open · page 13 of 14 · updated 2026-12-31
+[⬅ Back to the main page](./) · 1622 open · page 13 of 14 · updated 2026-12-31
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="13" data-total="14">
 
@@ -40,6 +40,7 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Newrez | [2027 Summer Internship - Investor Reporting Data Systems](https://newrez.wd1.myworkdayjobs.com/NRZ/job/TX-Coppell/XMLNAME-2027-Summer-Internship---Investor-Reporting-Data-Systems_R10352)<br><sub>“Newrez does not consider visa sponsorship for early career prorgram opportunities.”</sub> | TX, Coppell | 🛂❌ no sponsor<br>🧭 data<br>⏳ 60+ days | Sep 1 |
 | Pella | [IT Infrastructure Intern - Summer 2027](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/253297) | Pella, IA | 🧭 IT<br>⏳ 60+ days | Sep 1 |
 | Pella Windows &amp; Doors | [IT Infrastructure Intern - Summer 2027](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Pella-Careers/job/253297) | Pella, IA | 🧭 IT<br>⏳ 60+ days | Sep 1 |
 | Tarrant Regional Water District | [Summer 2027 Infrastructure Engineering Intern \(T036\)](https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Infrastructure-Engineering-Intern--T036-_JR100218) | Fort Worth, TX | 🧭 IT<br>⏳ 60+ days | Sep 1 |
@@ -159,7 +160,6 @@
 | IMC | [Deep Learning Research Intern - Summer 2027 - New York](https://job-boards.eu.greenhouse.io/imc/jobs/4907430101)<br><sub>“Current university student pursuing a PhD, Master's or Bachelor's degree in Computer Science, Machine Learning, Artificial Intelligence, Mat…”</sub> | NY | 📅 grads 2027/2028<br>🧭 data<br>⏳ 60+ days | Jul 1 |
 | IMC | [Quantitative Research Intern \(BS/MS\) - Summer 2027](https://job-boards.eu.greenhouse.io/imc/jobs/4907399101)<br><sub>“Current university student graduating between September 2027 – July 2028 that is pursuing a Bachelor's or Master's degree in Mathematics, En…”</sub> | Chicago | 📅 grads 2027/2028<br>🧭 software<br>⏳ 60+ days | Jul 1 |
 | Mayo Clinic | [AI/ML Intern - Radiation Oncology](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/385703)<br><sub>“This vacancy is not eligible for sponsorship/we will not sponsor or transfer visas for this position.”</sub> | Rochester, MN | 🛂❌ no sponsor<br>🧭 data<br>⚠ unverified<br>⏳ 60+ days | Jun 25 |
-| Palantir Technologies | [Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial](https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3)<br><sub>“For USG: An active U.S. security clearance, or eligibility and willingness to obtain one, is required”</sub> | Chicago, IL | 🔒 clearance<br>🧭 software<br>⏳ 60+ days | Jun 24 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="13" data-total="14">
 

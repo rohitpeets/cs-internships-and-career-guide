@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1621 open · page 2 of 14 · updated 2026-12-31
+[⬅ Back to the main page](./) · 1622 open · page 2 of 14 · updated 2026-12-31
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="2" data-total="14">
 
@@ -40,6 +40,7 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Leidos | [Network Orchestration and Analytics Engineering Intern](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Network-Orchestration-and-Analytics-Engineering-Intern_R-00198788)<br><sub>“U.S. citizenship required.”</sub> | 6314 Remote/Teleworker | 🗽 citizens<br>🔒 secret<br>🧭 data<br>🌐 remote | Dec 18 |
 | Micron Technology | [Intern - SSD Firmware](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR120703) | San Jose, CA | 🧭 embedded | Dec 18 |
 | Moog Inc | [Intern, Design Engineering - Embedded Systems](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086) | Blacksburg, VA | 🎓 3.0+ GPA<br>🧭 embedded | Dec 18 |
 | Nokia | [Quantum Optics and RF Hardware Intern](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42799) |  | 🧭 hardware | Dec 18 |
@@ -53,7 +54,7 @@
 | Thomson Reuters | [Software Engineer Co-Op](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Rochester-New-York/Software-Engineer-Co-Op_JREQ203587)<br><sub>“Ability to obtain and maintain a U.S. national security clearance”</sub> | United States of America, Rochester, NY | 🔒 clearance<br>🔄 co-op<br>🧭 software | Dec 18 |
 | Trimble Inc | [Technical Support Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CA-San-Diego/Intern-Undergraduate---Non-Technical_R58224) | US - CA, San Diego | 🧭 IT | Dec 18 |
 | Camping World | [IT Support Intern](https://campingworld.wd5.myworkdayjobs.com/Jobs/job/Lincolnshire-IL-HHC/IT-Support-Intern_26_09289) | Lincolnshire, IL \(HHC\) | 🧭 IT | Dec 17 |
-| Genentech | [2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering \(Operational Intelligence\)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Co-Op---AI-Evaluation-and-Test-Engineering--Operational-Intelligence-_202612-132329) | South San Francisco | 🔄 co-op<br>🧭 data | Dec 17 |
+| Genentech | [2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering \(Operational Intelligence\)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Co-Op---AI-Evaluation-and-Test-Engineering--Operational-Intelligence-_202612-132329) | South San Francisco | 🔄 co-op<br>🧭 data<br>⚠ unverified | Dec 17 |
 | Hitachi | [Robotics Intern](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119) | Novi, MI | 🧭 software | Dec 17 |
 | Idaho National Laboratory | [Linux System &amp; Cloud Administrator Intern- Spring 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2450) | Idaho Falls, ID | 🎓 3.0+ GPA<br>🌱 spring<br>🧭 IT | Dec 17 |
 | ITW | [DevOps Summer Intern 2027](https://itw.wd5.myworkdayjobs.com/External/job/Remote-FL---Job-Posting-Location-Only/DevOps-Summer-Intern-2027_JR11780) | Remote FL - Job Posting Location Only | 🧭 IT<br>🌐 remote | Dec 17 |
@@ -77,7 +78,7 @@
 | Amazon | [NLP Engineer Intern - Summer 2027, Artificial General Intelligence](https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence) | Boston, MA | 🧭 data | Dec 16 |
 | Anduril Industries | [2027 Software Engineer Intern - Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007)<br><sub>“Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required…”</sub> | Washington, DC | 🗽 citizens<br>🧭 software | Dec 16 |
 | Arch Insurance Group Inc | [Loss Management IT Intern](https://archgroup.wd1.myworkdayjobs.com/Careers/job/Greensboro-NC-United-States-of-America/Loss-Management-IT-Intern_R26_1138) | Greensboro, NC | 🧭 IT | Dec 16 |
-| ASML | [Internship - Data Science &amp; Computer Vision](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796)<br><sub>“You must be work authorized in the United States without the need for employer sponsorship.”</sub> | San Diego, CA | 🛂❌ no sponsor<br>🧭 data | Dec 16 |
+| ASML | [Internship - Data Science &amp; Computer Vision](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796)<br><sub>“You must be work authorized in the United States without the need for employer sponsorship.”</sub> | San Diego, CA | 🛂❌ no sponsor<br>🧭 data<br>⚠ unverified | Dec 16 |
 | Camping World | [Data Analyst Intern](https://campingworld.wd5.myworkdayjobs.com/Jobs/job/Chicago-IL/Data-Analyst-Intern_26_09300) | Chicago, IL | 🧭 data<br>⚠ unverified | Dec 16 |
 | CareSource | [2027 Summer Internship Program - AI Healthcare Operations](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) | Remote | 🧭 data<br>🌐 remote<br>⚠ unverified | Dec 16 |
 | Catalent Pharma Solutions | [Analytics Intern](https://catalent.wd1.myworkdayjobs.com/External/job/Kansas-City-MO/Analytics-Intern_0098468) | Kansas City, MO | 🧭 data | Dec 16 |
@@ -159,7 +160,6 @@
 | Ryan | [Summer 2027 Intern, Software Engineering](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Summer-2027-Intern--Software-Engineering_R0020806-1) |  | 🧭 software | Dec 14 |
 | Schweitzer Engineering Laboratories \(SEL\) | [IT Technician Intern](https://selinc.wd1.myworkdayjobs.com/SEL/job/Indiana---West-Lafayette/IT-Technician-Intern_2026-25247) | Indiana - West Lafayette | 🧭 IT | Dec 14 |
 | Skydio | [Wireless Software Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639) | San Mateo, CA | 🧭 software | Dec 14 |
-| Trimble Inc | [Hardware/Software Test Engineer Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Hardware-Software-Test-Engineer-Intern_R58763)<br><sub>“Work Authorization: Visa sponsorship is not available for this position.”</sub> | US - OH, Dayton | 🛂❌ no sponsor<br>🧭 hardware | Dec 14 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="2" data-total="14">
 

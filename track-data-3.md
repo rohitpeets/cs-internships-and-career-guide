@@ -1,6 +1,6 @@
 # Data and ML
 
-[⬅ Back to the main page](./) · 514 open · page 3 of 5 · updated 2026-12-31
+[⬅ Back to the main page](./) · 515 open · page 3 of 5 · updated 2026-12-31
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="3" data-total="5">
 
@@ -42,10 +42,11 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (507)
+## Internships (508)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Samsung Semiconductor | [Intern, ML Compiler \(Kernel Auto-Tuning\)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203052003) | San Jose, CA | 🧭 data | Nov 13 |
 | ServiceNow | [AI Identity Intern](https://jobs.smartrecruiters.com/ServiceNow/744000161594249-ai-identity-intern) | Kirkland, WA | 🧭 data<br>⚠ unverified | Nov 13 |
 | Tapestry | [Summer IT, Digital &amp; Data Analytics Internship](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-IT--Digital---Data-Analytics-Internship_JR20965)<br><sub>“Please note: Visa sponsorship is not offered for this position.”</sub> | New York, New York, USA \(Corporate Headquarte… | 🛂❌ no sponsor<br>🧭 data | Nov 13 |
 | Walmart | [Summer 2027 Corporate Intern: Last Mile Delivery Data Science Intern](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Last-Mile-Delivery-Data-Science-Intern_R-2686435) | \(USA\) Together Building AR Bentonville Home O… | 🧭 data | Nov 13 |
@@ -165,7 +166,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Cambridge Investment Research, Inc | [Data Engineering Intern](https://cir.wd108.myworkdayjobs.com/CIR_External_Career_Site/job/Phoenix-AZ/Data-Engineering-Intern_R-2025-221) | Phoenix, AZ | 🧭 data<br>⏳ 60+ days | Oct 19 |
 | Legend Biotech US | [Data Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4745118005) | Bridgewater, NJ | 🧭 data<br>⏳ 60+ days | Oct 19 |
 | Maricopa Association of Governments \(MAG\) | [Socioeconomic Data Intern](https://azmag.wd108.myworkdayjobs.com/magcareers/job/Phoenix-AZ/Socioeconomic-Data-Intern_JR24) | Phoenix, AZ | 🧭 data<br>⚠ unverified<br>⏳ 60+ days | Oct 19 |
-| Nissan Motor Corporation | [Applied AI &amp; Business Innovation Intern - Summer 2027 - Franklin, TN](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Applied-AI---Business-Innovation-Intern---Summer-2027---Franklin--TN_R00214225) | Franklin, Tennessee - | 🎓 3.0+ GPA<br>🧭 data<br>⏳ 60+ days | Oct 19 |
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="3" data-total="5">
 

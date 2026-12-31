@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1621 open · page 12 of 14 · updated 2026-12-31
+[⬅ Back to the main page](./) · 1622 open · page 12 of 14 · updated 2026-12-31
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="12" data-total="14">
 
@@ -40,6 +40,7 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Inmar Intelligence | [Software Engineering Internships, Summer 2027](https://inmar.wd1.myworkdayjobs.com/inmarcareers/job/Headquarters-Winston-Salem-NC/Software-Engineering-Internships--Summer-2027_JY2627638)<br><sub>“Candidates must have authorization to work in the U.S. without the need for employer sponsorship now or in the future.”</sub> | Headquarters, Winston Salem, NC | 🛂❌ no sponsor<br>🧭 software<br>⏳ 60+ days | Sep 15 |
 | Navy Federal | [Summer Associate Internship \(Product Security Engineer\)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32619) | Vienna, VA | 🧭 security<br>⚠ unverified<br>⏳ 60+ days | Sep 15 |
 | Navy Federal Credit Union | [Summer Associate Internship \(Product Security Engineer\)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32619) | Vienna, VA | 🧭 security<br>⚠ unverified<br>⏳ 60+ days | Sep 15 |
 | NJM Insurance Group | [IT QA Automation Intern](https://njm.wd1.myworkdayjobs.com/njm/job/NJM---Trenton/IT-QA-Automation-Intern_R2008283) | NJM - Trenton | 🎓 3.0+ GPA<br>🧭 IT<br>⚠ unverified<br>⏳ 60+ days | Sep 15 |
@@ -159,7 +160,6 @@
 | IAT Insurance Group | [Network Operations Internship](https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Cheshire-CT/Network-Operations-Internship_JR100371)<br><sub>“To qualify, applicants must be authorized to work in the United States and must not require VISA sponsorship, now or in the future, for empl…”</sub> | Cheshire CT | 🛂❌ no sponsor<br>🧭 IT<br>⏳ 60+ days | Sep 1 |
 | IAT Insurance Group | [System Administrator Internship](https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Newark-NJ/System-Administrator-Internship_JR100415)<br><sub>“To qualify, applicants must be authorized to work in the United States and must not require VISA sponsorship, now or in the future, for empl…”</sub> | Newark NJ | 🛂❌ no sponsor<br>🧭 IT<br>⏳ 60+ days | Sep 1 |
 | IAT Insurance Group | [Tier 2 IT Support Internship](https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Naperville-IL/Tier-2-IT-Support-Internship_JR100400)<br><sub>“Must be authorized to work in the United States without visa sponsorship by employer, now or in the future.”</sub> | Naperville IL | 🛂❌ no sponsor<br>🧭 IT<br>⏳ 60+ days | Sep 1 |
-| Newrez | [2027 Summer Internship - Investor Reporting Data Systems](https://newrez.wd1.myworkdayjobs.com/NRZ/job/TX-Coppell/XMLNAME-2027-Summer-Internship---Investor-Reporting-Data-Systems_R10352)<br><sub>“Newrez does not consider visa sponsorship for early career prorgram opportunities.”</sub> | TX, Coppell | 🛂❌ no sponsor<br>🧭 data<br>⏳ 60+ days | Sep 1 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="12" data-total="14">
 

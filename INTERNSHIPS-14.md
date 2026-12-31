@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1621 open · page 14 of 14 · updated 2026-12-31
+[⬅ Back to the main page](./) · 1622 open · page 14 of 14 · updated 2026-12-31
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="14" data-total="14">
 
@@ -40,6 +40,7 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Palantir Technologies | [Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial](https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3)<br><sub>“For USG: An active U.S. security clearance, or eligibility and willingness to obtain one, is required”</sub> | Chicago, IL | 🔒 clearance<br>🧭 software<br>⏳ 60+ days | Jun 24 |
 | Campbell's | [Agentic AI Engineer Co-Op](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---Remote/Agentic-AI-Engineer-Co-Op_Req-66015) | USA - Remote | 🔄 co-op<br>🧭 data<br>🌐 remote<br>⏳ 60+ days | Jun 16 |
 | Campbell's | [Business Analyst \(Co-op\), DA&amp;AI](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---Remote/Business-Analyst--Co-op---DA-AI_Req-65914) | USA - Remote | 🔄 co-op<br>🧭 data<br>🌐 remote<br>⏳ 60+ days | Jun 12 |
 | Campbell's | [Data Engineer - Operational Support \(Co-op\)](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---NJ---Camden/Data-Engineer---Operational-Support--Co-op-_Req-65842) | USA - NJ - Camden | 🔄 co-op<br>🧭 data<br>⏳ 60+ days | Jun 12 |

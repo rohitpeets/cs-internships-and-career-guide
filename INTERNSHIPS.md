@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1621 open · page 1 of 14 · updated 2026-12-31
+[⬅ Back to the main page](./) · 1622 open · page 1 of 14 · updated 2026-12-31
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="1" data-total="14">
 
@@ -40,6 +40,7 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Samsung Research America | [2027 Summer Intern, AI Wireless Research](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002) | 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 | 🧭 data | Dec 31 |
 | Walmart | [Summer 2027 Corporate Intern: APD Automation Engineer](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170)<br><sub>“IMMIGRATION SPONSORSHIP IS NOT AVAILABLE FOR THIS ROLE”</sub> | \(USA\) Together Building AR Bentonville Home O… | 🛂❌ no sponsor<br>🧭 software | Dec 31 |
 | Hylant | [Summer 2027 Information Technology Intern](https://hylant.wd503.myworkdayjobs.com/Hylant/job/OH---Toledo/Summer-2027-Information-Technology-Intern_JR2026-123) | OH - Toledo | 🎓 3.0+ GPA<br>🧭 IT | Dec 30 |
 | Moog Inc | [Intern, Software Engineering](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102) | Torrance, CA | 🎓 3.0+ GPA<br>🧭 software | Dec 30 |
@@ -159,7 +160,6 @@
 | HP | [Software and Engineering Intern Roles - Imaging and Print](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1)<br><sub>“This opportunity is intended for conversion to a full-time role that will not offer work authorization sponsorship in the future \(full-time…”</sub> | Corvallis, OR | 🛂❌ no sponsor<br>🧭 software | Dec 18 |
 | Hunkemöller | [Internship IT - Information Security](https://hkm.wd3.myworkdayjobs.com/Hunkemoller_External_Career_Site/job/Headquarters-International/Internship-IT---Cybersecurity_JR78539) | Headquarters International | 🧭 security | Dec 18 |
 | Idaho National Laboratory | [Cybersecurity Awareness Program Intern - Summer 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2502) | Idaho Falls, ID | 🎓 3.0+ GPA<br>🧭 security | Dec 18 |
-| Leidos | [Network Orchestration and Analytics Engineering Intern](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Network-Orchestration-and-Analytics-Engineering-Intern_R-00198788)<br><sub>“U.S. citizenship required.”</sub> | 6314 Remote/Teleworker | 🗽 citizens<br>🔒 secret<br>🧭 data<br>🌐 remote | Dec 18 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="1" data-total="14">
 

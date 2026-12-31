@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1621 open · page 4 of 14 · updated 2026-12-31
+[⬅ Back to the main page](./) · 1622 open · page 4 of 14 · updated 2026-12-31
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="4" data-total="14">
 
@@ -40,6 +40,7 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Rivian and Volkswagen Group Technologies | [Software Engineering Intern - Vehicle Controls \(May/June - December 2027\)](https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4) | Irvine, CA | 🧭 software | Dec 3 |
 | Rockwell Automation | [Intern, Firmware and Software Test Development](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/Intern--Firmware-and-Software-Test-Development_R26-7568)<br><sub>“Legal authorization to work in the U.S. We will not sponsor individuals for employment visas, now or in the future, for this job opening.”</sub> | Mequon, WI | 🛂❌ no sponsor<br>🎓 2.8+ GPA<br>🧭 embedded | Dec 3 |
 | Solidigm | [AI Software Engineer Intern](https://jobs.smartrecruiters.com/Solidigm/744000165085689-ai-software-engineer-intern) | Longmont, CO | 🧭 software | Dec 3 |
 | Thales | [Internship / Graduation assignment: Software &amp; Real-Time 3D Visualization](https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Internship---Graduation-assignment--Software---Real-Time-3D-Visualization_R0350520) | Hengelo | 🧭 software | Dec 3 |
@@ -66,7 +67,7 @@
 | Amentum | [DOD SkillBridge Intern - Software Engineering](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-TX-Houston/DOD-SkillBridge-Intern---Software-Engineering_R0176161) | US-TX-Houston | 🏛 gov<br>🧭 software | Dec 1 |
 | Applied Materials | [2027 Summer - Quantum Technology Engineer Intern](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2027-Summer---Quantum-Technology-Engineer-Intern_R2635036) | Santa Clara,CA | 🎓 3.0+ GPA<br>🧭 software | Dec 1 |
 | ASML | [Internship - Software Engineer](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214) | San Diego, CA | 🧭 software | Dec 1 |
-| ASML | [Internship-Firmware Engineer](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390) | San Jose, CA | 🧭 embedded | Dec 1 |
+| ASML | [Internship-Firmware Engineer](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390) | San Jose, CA | 🧭 embedded<br>⚠ unverified | Dec 1 |
 | AT&amp;T | [Cybersecurity Internship](https://att.wd1.myworkdayjobs.com/ATTCollege/job/Middletown-New-Jersey/Cybersecurity-Internship_R-128917)<br><sub>“AT&amp;T will not sponsor applicants for work visas of any kind for this position.”</sub> | Middletown, NJ | 🛂❌ no sponsor<br>🧭 security | Dec 1 |
 | Constellation Brands | [Intern, Data Governance](https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers/job/Rochester-New-York/Intern--Data-Governance_R-41818) | Rochester, NY | 🧭 data | Dec 1 |
 | Crane Company | [Intern Data Analytics - IT programs](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977)<br><sub>“Where the position requires such access only US Persons will be considered.”</sub> | Lynnwood, WA | 🗽 citizens<br>🎓 3.1+ GPA<br>🧭 data | Dec 1 |
@@ -159,7 +160,6 @@
 | Great American Insurance Group | [Predictive Analytics Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Predictive-Analytics-Intern---Summer-2027_R9904)<br><sub>“Applicants must be authorized to work in the United States without the need for current or future sponsorship.”</sub> | Cincinnati, OH \(USA\) | 🛂❌ no sponsor<br>🧭 data | Nov 23 |
 | ITW | [Software or Computer Engineer Intern - Summer 2027](https://itw.wd5.myworkdayjobs.com/External/job/Fairmont---56031/Software-or-Computer-Engineer-Intern---Summer-2027_JR11356) | Fairmont - 56031 | 🧭 software | Nov 23 |
 | Jabil | [IT Programmer Analyst Intern](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/IT-Programmer-Analyst-Intern_J2472386) | Florence, KY | 🧭 IT | Nov 23 |
-| Legrand Slovenija | [IT/IS Intern](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1921) | Canonsburg, PA | 🧭 IT | Nov 23 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="4" data-total="14">
 

@@ -1,6 +1,6 @@
 # Data and ML
 
-[⬅ Back to the main page](./) · 514 open · page 2 of 5 · updated 2026-12-31
+[⬅ Back to the main page](./) · 515 open · page 2 of 5 · updated 2026-12-31
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="2" data-total="5">
 
@@ -42,10 +42,11 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (507)
+## Internships (508)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| KLA | [Installation OpEx Intern - Systems Modernization &amp; AI Analytics](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Installation-OpEx-Intern---Systems-Modernization---AI-Analytics_2643745) | Ann Arbor, MI | 🧭 data | Dec 8 |
 | Marmon Holdings | [AI Development Intern, Data Services Intern](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1) | Chicago, IL | 🧭 data | Dec 8 |
 | Marvell Technology | [Machine Learning Engineer Intern, BS/MS - Summer 2027](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Machine-Learning-Engineer-Intern--BS-MS---Summer-2027_2604989) | Santa Clara, CA | 🧭 data | Dec 8 |
 | Procter &amp; Gamble | [IT Internship Program: Analytics &amp; Data Engineering](https://pg.wd5.myworkdayjobs.com/1000/job/Moscow/IT-Internship-Program--Analytics---Data-Engineering_R000160982)<br><sub>“No immigration sponsorship is available for this position.”</sub> | Moscow | 🛂❌ no sponsor<br>🧭 data<br>⚠ unverified | Dec 8 |
@@ -165,7 +166,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Carrier | [Data Analytics Intern - Summer](https://carrier.wd5.myworkdayjobs.com/jobs/job/CAI23-Carrier-Indianapolis-7310-West-Morris-Street-Indianapolis-IN-46231-USA/Data-Analytics-Intern---Summer_30220000)<br><sub>“Must be eligible to work in the US without sponsorship”</sub> | CAI23: Carrier-Indianapolis, 7310 West Morris… | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🧭 data<br>⚠ unverified | Nov 13 |
 | Direct Supply | [AI Engineer Intern](https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/AI-Engineer-Intern_REQ-2026-2553) | Milwaukee, WI | 🧭 data | Nov 13 |
 | Martin Marietta | [Intern, Data Scientist](https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Data-Scientist_JR024144-1) | Raleigh, NC | 🧭 data | Nov 13 |
-| Samsung Semiconductor | [Intern, ML Compiler \(Kernel Auto-Tuning\)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203052003) | San Jose, CA | 🧭 data | Nov 13 |
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="2" data-total="5">
 

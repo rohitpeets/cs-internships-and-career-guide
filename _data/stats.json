@@ -1,19 +1,19 @@
 {
   "updated": "2026-12-31",
   "laptop_updated": "2026-12-31",
-  "internships": 1621,
-  "new_grad": 94,
+  "internships": 1622,
+  "new_grad": 95,
   "early": 3,
-  "new_week": 27,
-  "total": 1718,
+  "new_week": 28,
+  "total": 1720,
   "boards": 1083,
   "tracks": {
     "software": 652,
     "embedded": 67,
-    "hardware": 111,
+    "hardware": 112,
     "security": 139,
     "it": 235,
-    "data": 514,
+    "data": 515,
     "gov": 200
   },
   "terms": {

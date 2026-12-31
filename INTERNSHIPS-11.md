@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1621 open · page 11 of 14 · updated 2026-12-31
+[⬅ Back to the main page](./) · 1622 open · page 11 of 14 · updated 2026-12-31
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="11" data-total="14">
 
@@ -40,6 +40,7 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Oceaneering | [CyberSecurity SOC Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11594) | Houston, TX | 🎓 3.0+ GPA<br>🧭 security<br>⏳ 60+ days | Sep 29 |
 | RF-SMART | [Service Delivery Intern \(IT Helpdesk\) - Summer 2027](https://job-boards.greenhouse.io/rfsmart/jobs/5425409008)<br><sub>“Employer does not sponsor applicants for employment visa status \(e.g. H-1B visa status\).”</sub> | Jacksonville, FL | 🛂❌ no sponsor<br>🧭 IT<br>⏳ 60+ days | Sep 29 |
 | RosaicLabs | [Software Engineering - Intern](https://jobs.lever.co/rosaiclabs/740b53d3-dd36-41fb-b49c-ab7f97505aa8) | Santa Clara, CA | 🧭 software<br>⏳ 60+ days | Sep 29 |
 | SouthState Bank | [Summer 2027 IT Business Office Intern \(Columbia-Hybrid\)](https://southstatebank.wd5.myworkdayjobs.com/External/job/Columbia-Gervais/Summer-2027-IT-Business-Office-Intern--Columbia-Hybrid-_R-06296) | Columbia Gervais | 🧭 IT<br>⏳ 60+ days | Sep 29 |
@@ -92,7 +93,7 @@
 | General Motors | [2027 Summer Intern - Digital Product: Software Engineering](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Product--Software-Engineering_JR-202620546) | Warren, MI | 🧭 software<br>⏳ 60+ days | Sep 23 |
 | Hewlett Packard Enterprise | [Cloud Developer Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Cloud-Developer-Intern_1215274-1) | Aguadilla, Puerto Rico, Puerto Rico | 🧭 software<br>⏳ 60+ days | Sep 23 |
 | Hewlett Packard Enterprise | [Software Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Software-Intern_1215275-1) | Aguadilla, Puerto Rico, Puerto Rico | 🧭 software<br>⏳ 60+ days | Sep 23 |
-| Insulet Corporation | [Intern, DevOps Engineer: June-August 2027 \(Onsite\)](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/San-Diego-California/Intern--DevOps-Engineer--June-August-2027--Onsite-_REQ-2026-18202)<br><sub>“Candidates must have authorization to work in the U.S. without current or future sponsorship needs.”</sub> | San Diego, CA | 🛂❌ no sponsor<br>🧭 IT<br>⏳ 60+ days | Sep 23 |
+| Insulet Corporation | [Intern, DevOps Engineer: June-August 2027 \(Onsite\)](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/San-Diego-California/Intern--DevOps-Engineer--June-August-2027--Onsite-_REQ-2026-18202)<br><sub>“Candidates must have authorization to work in the U.S. without current or future sponsorship needs.”</sub> | San Diego, CA | 🛂❌ no sponsor<br>🧭 IT<br>⚠ unverified<br>⏳ 60+ days | Sep 23 |
 | Marvell Technology | [Security Verification/Validation Engineer Intern, BS - Summer 2027](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Chandler-AZ/Security-Verification-Validation-Engineer-Intern--BS---Summer-2027_2604148-1) | Chandler, AZ | 🧭 security<br>⏳ 60+ days | Sep 23 |
 | Oceaneering | [C++ Software Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11514) | Austin, TX | 🎓 2.5+ GPA<br>🧭 software<br>⏳ 60+ days | Sep 23 |
 | ZipRecruiter | [Software Engineer - Intern](https://job-boards.greenhouse.io/ziprecruiter/jobs/8180455)<br><sub>“Currently enrolled in a full-time, Computer Science degree-seeking program or related technical field with an expected graduation date betwe…”</sub> | Santa Monica, CA | 📅 grads 2027/2028<br>🧭 software<br>⏳ 60+ days | Sep 23 |
@@ -159,7 +160,6 @@
 | Dallas Fort Worth International Airport | [2027 Undergraduate Internship - Geospatial Data](https://dfwairport.wd5.myworkdayjobs.com/External/job/DFW-Intl-Airport-Board/XMLNAME-2027-Undergraduate-Internship---Geospatial-Data_JR102119-1)<br><sub>“However, we are not able to sponsor visas for this position at this time.”</sub> | DFW Intl. Airport Board | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🧭 data<br>⏳ 60+ days | Sep 15 |
 | Dallas Fort Worth International Airport | [2027 Undergraduate Internship - Infrastructure Engineering](https://dfwairport.wd5.myworkdayjobs.com/External/job/Airport-Headquarters/XMLNAME-2027-Undergraduate-Internship---Infrastructure-Engineering_JR102112)<br><sub>“However, we are not able to sponsor visas for this position at this time.”</sub> | Airport Headquarters | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🧭 IT<br>⏳ 60+ days | Sep 15 |
 | Hilcorp | [I-26135 - Information Technology Intern - Summer 2027](https://hec.wd5.myworkdayjobs.com/CollegeRecruiting/job/Houston-TX/I-26135---Information-Technology-Intern---Summer-2027_R006420-2) | Houston, TX | 🧭 IT<br>⏳ 60+ days | Sep 15 |
-| Inmar Intelligence | [Software Engineering Internships, Summer 2027](https://inmar.wd1.myworkdayjobs.com/inmarcareers/job/Headquarters-Winston-Salem-NC/Software-Engineering-Internships--Summer-2027_JY2627638)<br><sub>“Candidates must have authorization to work in the U.S. without the need for employer sponsorship now or in the future.”</sub> | Headquarters, Winston Salem, NC | 🛂❌ no sponsor<br>🧭 software<br>⏳ 60+ days | Sep 15 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="11" data-total="14">
 

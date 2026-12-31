@@ -1,6 +1,6 @@
 # New Grad
 
-[⬅ Back to the main page](./) · 94 open · updated 2026-12-31
+[⬅ Back to the main page](./) · 95 open · updated 2026-12-31
 
 **Click a job title to open the company's application page.**
 
@@ -40,11 +40,13 @@
 | Amentum | [Entry Level Software Engineer](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0148259)<br><sub>“Note: US Citizenship is required to maintain a Secret”</sub> | US-VA-Dahlgren | 🗽 citizens<br>🧭 software | Dec 21 |
 | Leidos | [Entry Level Radar Signal Processing Engineer](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Entry-Level-Radar-Signal-Processing-Engineer_R-00199648) | Huntsville, AL | 🧭 software | Dec 21 |
 | Exol | [New Grad- Software Engineer, Integrated Testing](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Software-Engineer--Integrated-Testing_R8497) | USA Wilmington, MA - ITC | 🧭 software<br>⚠ unverified | Dec 17 |
+| Amazon | [Cloud Hardware Engineer, AWS - Early Career \(2027\)](https://www.amazon.jobs/en/jobs/10627335/cloud-hardware-engineer-aws-early-career-2027) | Seattle, WA | 🧭 hardware | Dec 16 |
 | SAIC | [Entry-Level Java Developer](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619997)<br><sub>“Citizenship – Must be a US Citizen.”</sub> | Ashburn, VA | 🗽 citizens<br>🔒 public trust<br>🧭 software<br>⚠ unverified | Dec 14 |
 | SpaceX | [New Graduate Software Engineer \(Starshield\)](https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002)<br><sub>“ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a \(i\) U.S. citizen or national, \(ii\) U.S. lawful, per…”</sub> | Hawthorne, CA | 📜 ITAR<br>🔒 top secret<br>📅 grads 2027<br>🧭 software | Dec 11 |
 | Amentum | [Software \(FSW\) Requirements Engineer \(Early Career\) ES3](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-AL-Huntsville/Software--FSW--Requirements-Engineer--Early-Career--ES3_R0175863)<br><sub>“Proof of U.S. Citizenship is required.”</sub> | US-AL-Huntsville | 🗽 citizens<br>🧭 software | Dec 10 |
 | General Motors | [Software Engineer AV HIL Platform and Services \(Early Career\)](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139) | Sunnyvale, CA | 🧭 software | Dec 4 |
 | Marsh McLennan | [Entry-level Data Analyst \(Excel, PowerBI\)](https://mmc.wd1.myworkdayjobs.com/MMC/job/Norwich---Willow/Entry-level-Data-Analyst--Excel--PowerBI-_R_370451) | Norwich - Willow | 🧭 data | Dec 4 |
+| Adobe | [2027 University Graduate - Machine Learning Engineer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575) | San Jose | 🧭 data | Dec 2 |
 | Verkada | [Embedded Software Engineer - University Graduate 2027](https://job-boards.greenhouse.io/verkada/jobs/5298961007)<br><sub>“We do sponsor and take over sponsorship of employment visas for this role.”</sub> | San Mateo, CA | 🛂✅ sponsors<br>📅 grads 2027<br>🧭 embedded | Dec 1 |
 | Marvell Technology | [Software/Firmware Engineer - Early Career \(Dec 2026/Jan 2027 Start\)](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2) | Santa Clara, CA | 🧭 embedded | Nov 30 |
 | Blue Origin | [Additive Machine Programmer I \(Early Career\)](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Additive-Machine-Programmer-I--Early-Career-_R74547)<br><sub>“Must be a U.S. citizen or national, U.S. permanent resident \(current Green Card holder\), or lawfully admitted into the U.S. as a refugee or…”</sub> | Greater Seattle Area | 🗽 citizens<br>🧭 software | Nov 25 |
@@ -66,8 +68,7 @@
 | Relling | [Robotics Software Engineer, New Grad](https://jobs.ashbyhq.com/Relling/a31f91ae-30f9-4e36-b9d2-2cb74c398d2e) | San Francisco | 🧭 software<br>⏳ 60+ days | Oct 2 |
 | IMC | [Software Engineer, Early Career](https://job-boards.eu.greenhouse.io/imc/jobs/4796143101)<br><sub>“Students and recent grads should apply to our 2027 Graduate Software Engineer role.”</sub> | Chicago | 📅 grads 2027<br>🧭 software<br>⏳ 60+ days | Sep 30 |
 | SpaceX | [New Graduate Engineer, Software \(Starfall\)](https://boards.greenhouse.io/spacex/jobs/8854394002?gh_jid=8854394002)<br><sub>“ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a \(i\) U.S. citizen or national, \(ii\) U.S. lawful, per…”</sub> | Hawthorne, CA | 📜 ITAR<br>📅 grads 2027<br>🧭 software<br>⏳ 60+ days | Sep 28 |
-| Adobe | [2027 University Graduate - Machine Learning Engineer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085) | San Jose | 🧭 data<br>⏳ 60+ days | Sep 24 |
-| Adobe | [2027 University Graduate - Software Engineer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Software-Engineer_R172083) | San Jose | 🧭 software<br>⏳ 60+ days | Sep 24 |
+| Adobe | [2027 University Graduate - Software Engineer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Software-Engineer_R172083) | San Jose | 🧭 software<br>⚠ unverified<br>⏳ 60+ days | Sep 24 |
 | Voloridge Investment Management | [Quantitative Developer - New University Graduate](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4419326009) | Jupiter, FL | 🧭 software<br>⏳ 60+ days | Sep 24 |
 | ZipRecruiter | [Software Engineer - New Grad](https://job-boards.greenhouse.io/ziprecruiter/jobs/8127108)<br><sub>“Currently enrolled in a full-time, Computer Science degree-seeking program or related technical field with an expected graduation date in 20…”</sub> | Santa Monica, CA | 📅 grads 2027<br>🧭 software<br>⏳ 60+ days | Sep 24 |
 | Anduril Industries | [2027 Early Career Firmware Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5246141007?gh_jid=5246141007)<br><sub>“Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required…”</sub> | Costa Mesa, CA | 🗽 citizens<br>🧭 embedded<br>⏳ 60+ days | Sep 22 |

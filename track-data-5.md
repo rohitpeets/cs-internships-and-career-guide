@@ -1,6 +1,6 @@
 # Data and ML
 
-[⬅ Back to the main page](./) · 514 open · page 5 of 5 · updated 2026-12-31
+[⬅ Back to the main page](./) · 515 open · page 5 of 5 · updated 2026-12-31
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="5" data-total="5">
 
@@ -42,10 +42,11 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (507)
+## Internships (508)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| BNY Mellon | [2027 BNY Summer Internship Program - Engineering \(Data Science\) - New York, NY](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/81240)<br><sub>“Does not require sponsorship for employment visa status \(now or in the future\) in the country where applying.”</sub> | New York, NY | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🧭 data<br>⚠ unverified<br>⏳ 60+ days | Aug 24 |
 | BNY Mellon | [2027 BNY Summer Internship Program - Engineering \(Data Science\) - Pittsburgh, PA](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/81241)<br><sub>“Does not require sponsorship for employment visa status \(now or in the future\) in the country where applying.”</sub> | Pittsburgh, PA | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🧭 data<br>⚠ unverified<br>⏳ 60+ days | Aug 24 |
 | C3.ai | [Data Science - Intern \(Summer 2027\)](https://job-boards.greenhouse.io/c3ascend/jobs/8738917002) | Redwood City, CA | 🧭 data<br>⏳ 60+ days | Aug 21 |
 | Mosaic | [Artificial Intelligence Co-Op/Intern - Spring 2027](https://mosaic.wd5.myworkdayjobs.com/mosaic/job/US---Tampa-FL-Lithia-area/Artificial-Intelligence-Co-Op-Intern---Spring-2027_64729) | US - Tampa, FL \(Lithia area\) | 🎓 2.8+ GPA<br>🔄 co-op<br>🌱 spring<br>🧭 data<br>⚠ unverified<br>⏳ 60+ days | Aug 20 |
@@ -80,8 +81,8 @@ The track comes from the words in the job title, so a few jobs may land in the w
 |---|---|---|---|---|
 | Databricks | [AI FDE \(Forward Deployed Engineer\) - New Grad \(2027\)](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002)<br><sub>“You will graduate by Spring 2027 with a degree in a quantitative discipline such as Computer Science, Engineering, Mathematics, Statistics,…”</sub> | New York City, New York; San Francisco, CA | 📅 grads 2027<br>🧭 data | Dec 23 |
 | Marsh McLennan | [Entry-level Data Analyst \(Excel, PowerBI\)](https://mmc.wd1.myworkdayjobs.com/MMC/job/Norwich---Willow/Entry-level-Data-Analyst--Excel--PowerBI-_R_370451) | Norwich - Willow | 🧭 data | Dec 4 |
+| Adobe | [2027 University Graduate - Machine Learning Engineer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575) | San Jose | 🧭 data | Dec 2 |
 | Olsson | [Entry-Level Power Systems Studies Engineer - Data Centers](https://job-boards.greenhouse.io/olsson/jobs/5446995008) | Overland Park, KS | 🧭 data<br>⏳ 60+ days | Oct 7 |
-| Adobe | [2027 University Graduate - Machine Learning Engineer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085) | San Jose | 🧭 data<br>⏳ 60+ days | Sep 24 |
 | ID.me University Recruiting | [Summer 2027 - Data Scientist \(New Grad\)](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986505003)<br><sub>“Graduating in May/ June 2027 pursuing a Master's degree in Data Science, Applied Mathematics, Statistics, Computer Science, or related quant…”</sub> | Mountain View, CA | 📅 grads 2027<br>🧭 data<br>⏳ 60+ days | Sep 8 |
 | Snowflake | [AI Research Scientist, New Grad – Agents &amp; Reinforcement Learning](https://jobs.ashbyhq.com/snowflake/1bad12df-f443-426f-9d09-e96fc780d698) | US-WA-Bellevue | 🧭 data<br>⏳ 60+ days | Sep 3 |
 | LPL Financial Holdings | [New Grad 2027 - Data Engineer](https://lplfinancial.wd1.myworkdayjobs.com/University/job/Fort-MillCharlotte/New-Grad---2027---Data-Engineering_R-052493-1) | Fort Mill/Charlotte | 🧭 data<br>⏳ 60+ days | Aug 18 |

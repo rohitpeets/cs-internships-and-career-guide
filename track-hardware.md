@@ -1,6 +1,6 @@
 # Hardware and chips
 
-[⬅ Back to the main page](./) · 111 open · updated 2026-12-31
+[⬅ Back to the main page](./) · 112 open · updated 2026-12-31
 
 Chip design, FPGA and ASIC work, and design verification. New to this track? Read the [Hardware and chips section of the Career tracks guide](guides/tracks.md#hardware-and-chips).
 
@@ -149,10 +149,11 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Etched | [DFT Intern](https://jobs.ashbyhq.com/Etched/5f1f5739-3b58-467c-b351-ff183c94d96d) | San Jose | 🧭 hardware<br>⏳ 60+ days | Apr 13 |
 | Penn State University | [Electronic Systems and Hardware Co-Op](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Warminster-PA/Electronic-Systems-and-Hardware-Co-Op_REQ_0000066567-1)<br><sub>“You will be subject to a government security investigation and you must be a U.S. citizen to apply.”</sub> | Warminster, PA | 🗽 citizens<br>🔄 co-op<br>🧭 hardware<br>⏳ 60+ days | Apr 28 |
 
-## New grad (3)
+## New grad (4)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Amazon | [Cloud Hardware Engineer, AWS - Early Career \(2027\)](https://www.amazon.jobs/en/jobs/10627335/cloud-hardware-engineer-aws-early-career-2027) | Seattle, WA | 🧭 hardware | Dec 16 |
 | Freeform | [FPGA Engineer \(New Grad Summer 2027\)](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8016243003) | Los Angeles, CA \(On-site\) | 🧭 hardware<br>⏳ 60+ days | Oct 7 |
 | Blue Origin | [ASIC Engineer - Early Career](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/ASIC-Engineer---Early-Career_R70802)<br><sub>“Applicants for employment at Blue Origin must be a U.S. citizen or national, U.S. permanent resident \(i.e. current Green Card holder\), or la…”</sub> | Greater Seattle Area | 🗽 citizens<br>🧭 hardware<br>⏳ 60+ days | Aug 20 |
 | Quantiq | [Hardware Developer- New Graduate](https://job-boards.greenhouse.io/quantiq/jobs/4280673009) | Chicago, IL | 🧭 hardware<br>⏳ 60+ days | Jun 11 |

@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1621 open · page 3 of 14 · updated 2026-12-31
+[⬅ Back to the main page](./) · 1622 open · page 3 of 14 · updated 2026-12-31
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="3" data-total="14">
 
@@ -40,11 +40,12 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Trimble Inc | [Hardware/Software Test Engineer Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Hardware-Software-Test-Engineer-Intern_R58763)<br><sub>“Work Authorization: Visa sponsorship is not available for this position.”</sub> | US - OH, Dayton | 🛂❌ no sponsor<br>🧭 hardware | Dec 14 |
 | ASML | [Internship- CS DUV Field Service Engineer](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Austin-TX-USA/Internship--CS-DUV-Field-Service-Engineer_J-00359936) | Austin, TX | 🧭 software | Dec 13 |
 | General Motors | [2027 Summer Intern – Software Engineer, AV/AI Platform](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696) | GM Automation - Sunnyvale - GM Automation - S… | 🧭 software | Dec 13 |
 | Amazon | [Application-Specific Integrated Circut \(ASIC\) Engineer Intern - Summer 2027, Project Leo](https://www.amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo)<br><sub>“Export Control Requirement: Due to applicable export control laws and regulations, candidates must be a U.S. citizen or national, U.S. perma…”</sub> | Redmond, WA | 🗽 citizens<br>🧭 hardware | Dec 11 |
-| ASML | [Internship - AI Supply Planning Intern](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Diego-CA-USA/Internship---AI-Supply-Planning-Intern_J-00358893) | San Diego, CA | 🧭 data | Dec 11 |
-| ASML | [Internship-EUV Software Engineer](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439) | San Diego, CA | 🧭 software | Dec 11 |
+| ASML | [Internship - AI Supply Planning Intern](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Diego-CA-USA/Internship---AI-Supply-Planning-Intern_J-00358893) | San Diego, CA | 🧭 data<br>⚠ unverified | Dec 11 |
+| ASML | [Internship-EUV Software Engineer](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439) | San Diego, CA | 🧭 software<br>⚠ unverified | Dec 11 |
 | Base Power Company | [Hardware Engineering Intern](https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4)<br><sub>“- Current junior or senior in an undergraduate program, or a graduate student, in Engineering, Physics, Math, or a related technical field.”</sub> | San Carlos, CA | 📅 grads 2027/2028<br>🧭 hardware | Dec 11 |
 | Eulerity | [Web Development Engineer Intern](https://job-boards.greenhouse.io/eulerity/jobs/4735861006)<br><sub>“Graduating December 2026 or May 2027 from a Bachelor's degree program in Computer Science or a closely related field.”</sub> | New York, NY | 📅 grads 2027<br>🧭 software | Dec 11 |
 | Genuine Parts Company | [Technology Intern – Cybersecurity - Summer 2027](https://genpt.wd1.myworkdayjobs.com/Careers/job/USA-GPC-Windy-Hill/Technology-Intern---Cybersecurity---Summer-2027_R26_0000040766) | USA GPC Windy Hill | 🎓 3.6+ GPA<br>🧭 security | Dec 11 |
@@ -159,7 +160,6 @@
 | Oshkosh Corporation | [Supply Chain Data Analytics Intern \(Year Round\)](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Greenville-Wisconsin-United-States/Intelligent-Supply-Chain-Intern--Year-Round-_R49907)<br><sub>“Applicants for these positions may need to be "U.S. Persons," as defined in these regulations.”</sub> | Greenville, WI | 🗽 citizens<br>🧭 data | Dec 3 |
 | Procter &amp; Gamble | [IT Intern Medellin - January 2027](https://pg.wd5.myworkdayjobs.com/1000/job/MEDELLIN-PLANT/IT-Intern-Medellin---January-2027_R000163297) | MEDELLIN PLANT | 🧭 IT | Dec 3 |
 | Rivian and Volkswagen Group Technologies | [Software Engineering Intern - Connected Systems \(May/June - December 2027\)](https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6) | Irvine, CA | 🧭 software | Dec 3 |
-| Rivian and Volkswagen Group Technologies | [Software Engineering Intern - Vehicle Controls \(May/June - December 2027\)](https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4) | Irvine, CA | 🧭 software | Dec 3 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="3" data-total="14">
 

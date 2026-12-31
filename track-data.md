@@ -1,6 +1,6 @@
 # Data and ML
 
-[⬅ Back to the main page](./) · 514 open · page 1 of 5 · updated 2026-12-31
+[⬅ Back to the main page](./) · 515 open · page 1 of 5 · updated 2026-12-31
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="1" data-total="5">
 
@@ -42,10 +42,11 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (507)
+## Internships (508)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Samsung Research America | [2027 Summer Intern, AI Wireless Research](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002) | 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 | 🧭 data | Dec 31 |
 | Tucson Electric Power | [Student Intern, IS Enterprise Data &amp; Analytics - 1](https://tep.wd1.myworkdayjobs.com/TEP/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---1_JR597) | Tucson, AZ - Downtown | 🧭 data | Dec 30 |
 | Tucson Electric Power | [Student Intern, IS Enterprise Data &amp; Analytics - 2](https://tep.wd1.myworkdayjobs.com/TEP/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---2_JR598) | Tucson, AZ - Downtown | 🧭 data | Dec 30 |
 | Parsons Corporation | [AI/ML Engineering Intern Summer 2027](https://parsons.wd5.myworkdayjobs.com/Search/job/US---VA-Centreville/AI-ML-Engineering-Intern-Summer-2027_R188194)<br><sub>“What Required Skills You'll Bring: Must be a US Citizen”</sub> | US - VA, Centreville | 🗽 citizens<br>🎓 3.0+ GPA<br>🧭 data | Dec 29 |
@@ -94,14 +95,14 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Sompo International | [Data Governance Intern](https://endurance.wd103.myworkdayjobs.com/SompoInternational/job/New-York-City-New-York/Data-Governance-Intern_R4820) | New York City, NY | 🎓 3.0+ GPA<br>🧭 data<br>⚠ unverified | Dec 18 |
 | Tanium | [AI Data Scientist Intern - Summer 2027](https://job-boards.greenhouse.io/tanium/jobs/8176472)<br><sub>“In accordance with Department of Defense requirements, applicants for this role must be a U.S. citizen, national, or resident pursuant to 8…”</sub> | Durham, NC \(Hybrid\); Emeryville, CA \(Hybrid\) | 🗽 citizens<br>📅 grads 2027<br>🎓 3.5+ GPA<br>🧭 data | Dec 18 |
 | The Church of Jesus Christ of Latter-day Saints | [Business and Data Analyst \(Full time, Paid Intern\) - Special Projects Department](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/378586) | Salt Lake City, UT | 🧭 data | Dec 18 |
-| Genentech | [2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering \(Operational Intelligence\)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Co-Op---AI-Evaluation-and-Test-Engineering--Operational-Intelligence-_202612-132329) | South San Francisco | 🔄 co-op<br>🧭 data | Dec 17 |
+| Genentech | [2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering \(Operational Intelligence\)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Co-Op---AI-Evaluation-and-Test-Engineering--Operational-Intelligence-_202612-132329) | South San Francisco | 🔄 co-op<br>🧭 data<br>⚠ unverified | Dec 17 |
 | Nokia | [Bell Labs AI-RAN Systems Intern](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891) |  | 🧭 data | Dec 17 |
 | Nokia | [Bell Labs Applied AI/ML Research Solutions Intern](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941) |  | 🧭 data | Dec 17 |
 | State Street | [State Street Product Team - Data Intelligence - Summer Internship 2027](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) | Boston, MA | 🧭 data<br>⚠ unverified | Dec 17 |
 | Vertiv | [AI Intern \(January 2027\)](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061) | Huntsville, AL | 🧭 data<br>⚠ unverified | Dec 17 |
 | Airbus | [Short-term Internship - Support &amp; Services Data Analyst](https://ag.wd3.myworkdayjobs.com/Airbus/job/Grand-Prairie-TX/Short-term-Internship---Support---Services-Data-Analyst_JR10465376)<br><sub>“Must be US Person under ITAR definition \(U.S. Citizen, green card holder or person covered under our existing ITAR license\).”</sub> | Grand Prairie, TX | 🗽 citizens<br>🧭 data | Dec 16 |
 | Amazon | [NLP Engineer Intern - Summer 2027, Artificial General Intelligence](https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence) | Boston, MA | 🧭 data | Dec 16 |
-| ASML | [Internship - Data Science &amp; Computer Vision](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796)<br><sub>“You must be work authorized in the United States without the need for employer sponsorship.”</sub> | San Diego, CA | 🛂❌ no sponsor<br>🧭 data | Dec 16 |
+| ASML | [Internship - Data Science &amp; Computer Vision](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796)<br><sub>“You must be work authorized in the United States without the need for employer sponsorship.”</sub> | San Diego, CA | 🛂❌ no sponsor<br>🧭 data<br>⚠ unverified | Dec 16 |
 | Camping World | [Data Analyst Intern](https://campingworld.wd5.myworkdayjobs.com/Jobs/job/Chicago-IL/Data-Analyst-Intern_26_09300) | Chicago, IL | 🧭 data<br>⚠ unverified | Dec 16 |
 | CareSource | [2027 Summer Internship Program - AI Healthcare Operations](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) | Remote | 🧭 data<br>🌐 remote<br>⚠ unverified | Dec 16 |
 | Catalent Pharma Solutions | [Analytics Intern](https://catalent.wd1.myworkdayjobs.com/External/job/Kansas-City-MO/Analytics-Intern_0098468) | Kansas City, MO | 🧭 data | Dec 16 |
@@ -138,7 +139,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Genentech | [2027 Summer Intern – AI Biology and Translation \(AIBT\)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology---AI-ML-for-Single-Cell-Cancer-Biology--AIBT-_202612-131211-1) | South San Francisco | 🧭 data<br>⚠ unverified | Dec 14 |
 | Genentech | [2027 Summer Machine Learning Scientist Intern - AI for Drug Discovery \(AIDD\)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Machine-Learning-Scientist-Intern---AI-for-Drug-Discovery--AIDD-_202612-130852) | South San Francisco | 🧭 data<br>⚠ unverified | Dec 14 |
 | KLA | [Software Engineering Intern – Tooling Analytics &amp; Automation](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517)<br><sub>“Authorized to work in the US \(no immigration sponsorship available\)”</sub> | Ann Arbor, MI | 🛂❌ no sponsor<br>🧭 data | Dec 14 |
-| ASML | [Internship - AI Supply Planning Intern](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Diego-CA-USA/Internship---AI-Supply-Planning-Intern_J-00358893) | San Diego, CA | 🧭 data | Dec 11 |
+| ASML | [Internship - AI Supply Planning Intern](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Diego-CA-USA/Internship---AI-Supply-Planning-Intern_J-00358893) | San Diego, CA | 🧭 data<br>⚠ unverified | Dec 11 |
 | NVIDIA | [AI Operations Technical Program Management Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Operations-Technical-Program-Management-Intern---Summer-2027_JR2031058) | US, CA, Santa Clara | 🧭 data | Dec 11 |
 | Thornton Tomasetti | [AI &amp; Computer Vision Intern](https://tt.wd503.myworkdayjobs.com/ThorntonTomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675) | New York, NY | 🧭 data | Dec 11 |
 | Toyota Research Institute | [Human-Centered AI Research Intern, Human Computer Interaction](https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e) | Los Altos, CA | 🧭 data | Dec 11 |
@@ -165,7 +166,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | AbbVie | [2027 RDQA AI Tools Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017319561-2027-rdqa-ai-tools-intern)<br><sub>“Expected graduation date between December 2027 – July 2028”</sub> | North Chicago, IL | 📅 grads 2027/2028<br>🧭 data | Dec 8 |
 | Amazon | [Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, &amp; Test, Vehicle Design &amp; Test, Prime Air-Dev](https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev) | Seattle, WA | 🧭 data | Dec 8 |
 | Generac Power Systems | [Intern AI Engineering](https://generac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/Intern-AI-Engineering_JR17511)<br><sub>“This position is not available to candidates who require H-1B, OPT, or other employment-based sponsorship.”</sub> | Waukesha, WI - | 🛂❌ no sponsor<br>🚫 no CPT/OPT<br>🧭 data | Dec 8 |
-| KLA | [Installation OpEx Intern - Systems Modernization &amp; AI Analytics](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Installation-OpEx-Intern---Systems-Modernization---AI-Analytics_2643745) | Ann Arbor, MI | 🧭 data | Dec 8 |
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="1" data-total="5">
 

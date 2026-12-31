@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1621 open · page 7 of 14 · updated 2026-12-31
+[⬅ Back to the main page](./) · 1622 open · page 7 of 14 · updated 2026-12-31
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="7" data-total="14">
 
@@ -40,6 +40,7 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Legrand Slovenija | [Firmware Engineering Intern](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1809) | Reno, NV | 🧭 embedded | Nov 5 |
 | NBCUniversal | [NBC Sports Bay Area &amp; California - Programming Intern - Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000159947792-nbc-sports-bay-area-california-programming-intern-summer-2027)<br><sub>“Must be presently authorized to work for any employer in the United States and must not require work visa sponsorship from NBCUniversal now…”</sub> | San Francisco, CA | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🧭 software | Nov 5 |
 | Neogen Corporation | [MFG Internship - Clean-Trace Launch Performance Characterization and Technical Support](https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Lansing-MI/MFG-Internship---Clean-Trace-Launch-Performance-Characterization-and-Technical-Support_REQ-11227) | Lansing, MI | 🧭 IT<br>⚠ unverified | Nov 5 |
 | Novacore | [Business Analytics Intern](https://nsminc.wd1.myworkdayjobs.com/Novacore_Careers/job/Conshohocken-PA/Business-Analytics-Intern_JR-000105) | Conshohocken-PA | 🧭 data | Nov 5 |
@@ -71,8 +72,8 @@
 | FHLBank Chicago | [Summer Internship - Cybersecurity](https://fhlbc.wd1.myworkdayjobs.com/Search/job/Chicago/Summer-Internship---Cybersecurity_R2600513) | Chicago | 🎓 3.0+ GPA<br>🧭 security<br>⚠ unverified | Nov 3 |
 | GE Vernova | [Software Engineering Intern](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Software-Engineering-Intern_R5057006-2)<br><sub>“We will be unable to sponsor individuals for employment visas, now or in the future, for these roles.”</sub> |  | 🛂❌ no sponsor<br>🧭 software | Nov 3 |
 | Hewlett Packard Enterprise | [Hardware Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Westford-Massachusetts-United-States-of-America/Hardware-Engineering-Intern_1214170) | Westford, MA | 🧭 hardware | Nov 3 |
-| HP | [Software Engineering Intern, AIML Platform - HP IQ](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--AIML-Platform---HP-IQ_UNI4800-1) | San Francisco, CA | 🧭 software | Nov 3 |
-| HP | [Software Engineering Intern, Product &amp; Developer Productivity - HP IQ](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803-1) | San Francisco, CA | 🧭 software | Nov 3 |
+| HP | [Software Engineering Intern, AIML Platform - HP IQ](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--AIML-Platform---HP-IQ_UNI4800-1) | San Francisco, CA | 🧭 software<br>⚠ unverified | Nov 3 |
+| HP | [Software Engineering Intern, Product &amp; Developer Productivity - HP IQ](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803-1) | San Francisco, CA | 🧭 software<br>⚠ unverified | Nov 3 |
 | Insmed Incorporated | [Summer Intern – Cybersecurity Operations &amp; AI Automation](https://insmed.wd504.myworkdayjobs.com/EXTERNAL/job/NJ-Corporate-Headquarters/Summer-Intern---Cybersecurity-Operations---AI-Automation_R3894) | NJ Corporate Headquarters | 🧭 security | Nov 3 |
 | KLA | [Machine Learning Engineer Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-Intern_2641562-1) | Milpitas, CA | 🧭 data | Nov 3 |
 | LSEG | [Intern - Quantitative Services](https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/Boston-Massachusetts/Intern---Quantitative-Services_R0124310-2) | Boston, MA | 🧪 OA<br>🧭 software<br>⚠ unverified | Nov 3 |
@@ -159,7 +160,6 @@
 | Venerable | [IT Internship - Summer 2027](https://venerable.wd5.myworkdayjobs.com/venerablecareers/job/PA-West-Chester---Dunwoody-Dr/IT-Internship---Summer-2027_REQ778) | PA-West Chester - Dunwoody Dr | 🎓 3.5+ GPA<br>🧭 IT<br>⏳ 60+ days | Oct 29 |
 | Vestmark Internship Program | [Cloud Engineer Co-op](https://job-boards.greenhouse.io/internrecruiting/jobs/8310712) | Wakefield, MA \(Hybrid\) | 🔄 co-op<br>🧭 IT<br>⏳ 60+ days | Oct 29 |
 | Walmart | [R-2690844 \(USA\) Corporate Intern: Market Strategy Data Science Intern](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Always-AR-Bentonville-Home-Office/R-2690844--USA--Corporate-Intern---Market-Strategy-Data-Science-Intern_R-2690844) | \(USA\) Always AR Bentonville Home Office | 🧭 data<br>⏳ 60+ days | Oct 29 |
-| Allegion | [Summer Intern - Software Systems Engineering](https://allegion.wd5.myworkdayjobs.com/careers/job/Golden-CO/Summer-Intern---Software-Systems-Engineering_JR37395-1)<br><sub>“The company does not intend to provide sponsorship for employment visa status \(e.g., H-1B, TN, etc.\) for this employment position.”</sub> | Golden, CO | 🛂❌ no sponsor<br>🧭 software<br>⚠ unverified<br>⏳ 60+ days | Oct 28 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="7" data-total="14">
 
