@@ -1,6 +1,6 @@
 # Government and defense
 
-[⬅ Back to the main page](./) · 200 open · page 1 of 2 · updated 2026-12-31
+[⬅ Back to the main page](./) · 195 open · page 1 of 2 · updated 2027-01-01
 
 <div class="pager-bar" markdown="1" data-stem="track-gov" data-page="1" data-total="2">
 
@@ -42,7 +42,7 @@ A posting is on this page if its title names government, a national lab or defen
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (172)
+## Internships (167)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
@@ -127,7 +127,6 @@ A posting is on this page if its title names government, a national lab or defen
 | Astranis | [Embedded Software Developer, Network/Payload Intern \(Summer 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4704569006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco | 🗽 citizens<br>🧭 embedded | Nov 10 |
 | Motorola Solutions | [Software System Technologist Intern \(Summer 2027 Internship\)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Software-System-Technologist-Intern--Summer-2027-Internship-_R70511)<br><sub>“Employer work permit sponsorship is not available for this position.”</sub> | Allen, TX \(TX139\) | 🛂❌ no sponsor<br>🔒 clearance<br>🧭 software | Nov 10 |
 | Pivotal Aero | [Internship, Software Engineering \(Summer 2027\)](https://jobs.lever.co/pivotal/3a80913d-886a-4d22-bf5e-9a011b157ec4)<br><sub>“Must be a U.S. citizen or permanent resident”</sub> | Palo Alto, CA | 🗽 citizens<br>🧭 software | Nov 9 |
-| Astranis | [Embedded Software Developer, Network/Payload Intern \(Winter 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4704571006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco | 🗽 citizens<br>🧭 embedded | Nov 6 |
 | Booz Allen | [Systems Administrator - Summer Intern](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Annapolis-Junction-MD/Systems-Administrator---Summer-Intern_R0252406)<br><sub>“Ability to obtain a TS/SCI clearance with a polygraph”</sub> | Annapolis Junction, MD | 🔒 ts/sci + poly<br>🧭 IT | Nov 6 |
 | Booz Allen | [Design and Verification Engineer Intern](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Beavercreek-OH/Design-and-Verification-Engineer-Intern_R0252482)<br><sub>“Ability to obtain a Secret clearance”</sub> | Beavercreek, OH | 🔒 secret<br>🧭 hardware | Nov 5 |
 | LLNL | [Critical Infrastructure Analysis Undergraduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990016610426-critical-infrastructure-analysis-undergraduate-intern-cyber-and-critical-infrastructure-summer-institute-summer-2027)<br><sub>“However, this position involves U.S. Export Control; this work must be performed by a U.S. person \(U.S. citizen, U.S. lawful permanent resid…”</sub> | Livermore, CA | 🗽 citizens<br>🔒 clearance<br>📅 grads 2027<br>🎓 3.0+ GPA<br>🧭 security | Nov 4 |
@@ -163,9 +162,10 @@ A posting is on this page if its title names government, a national lab or defen
 | Voyager Technologies | [2027 Software Engineering Intern](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4423330009)<br><sub>“To conform to U.S. Government space technology export regulations, including the International Traffic in Arms Regulations \(ITAR\) you must b…”</sub> | Long Beach | 🗽 citizens<br>🧭 software<br>⏳ 60+ days | Sep 28 |
 | Amazon | [Software Development Engineer Intern - Summer 2027 \(USA\) , Amazon Dedicated Cloud \(ADC\)](https://www.amazon.jobs/en/jobs/10559746/software-development-engineer-intern-summer-2027-usa-amazon-dedicated-cloud-adc)<br><sub>“This position requires that the candidate selected must be a US Citizen and obtain and maintain a security clearance at the TS/SCI with poly…”</sub> | Seattle, WA | 🗽 citizens<br>🔒 ts/sci + poly<br>📅 grads 2027/2028/2029<br>🧭 software<br>⏳ 60+ days | Sep 24 |
 | Astranis | [FPGA Intern \(Summer 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4704805006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco | 🗽 citizens<br>🧭 hardware<br>⏳ 60+ days | Sep 23 |
-| Astranis | [FPGA Intern \(Winter 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4704803006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco | 🗽 citizens<br>🧭 hardware<br>⏳ 60+ days | Sep 23 |
 | Astranis | [Flight Software Intern \(Summer 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4704598006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco | 🗽 citizens<br>🧭 software<br>⏳ 60+ days | Sep 22 |
-| Astranis | [Flight Software Intern \(Winter 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4704595006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco | 🗽 citizens<br>🧭 software<br>⏳ 60+ days | Sep 22 |
+| Astranis | [Software Engineer Backend Intern \(Summer 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4705214006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco, CA | 🗽 citizens<br>🧭 software<br>⏳ 60+ days | Sep 22 |
+| Acron Aviation | [Software Engineer Intern - St. Pete Site](https://jobs.lever.co/acronaviation/19dbac7d-b4fb-4d21-9247-dc610bf55fed)<br><sub>“To comply with these requirements, applicants must qualify as a US Person.”</sub> | St Petersburg, FL | 🗽 citizens<br>🧭 software<br>⏳ 60+ days | Sep 18 |
+| Church &amp; Dwight | [AI Developer Co-op - Graduate Program \(9 Months\)](https://churchdwight.wd1.myworkdayjobs.com/chdcareers/job/USA-Ewing-NJ/AI-Developer-Co-op---Graduate-Program--9-Months-_R2026-15686)<br><sub>“· US work authorization required; candidates must be a U.S. citizen, permanent resident, or green card holder.”</sub> | USA, Ewing, NJ | 🗽 citizens<br>🔄 co-op<br>🧭 software<br>⚠ unverified<br>⏳ 60+ days | Sep 17 |
 
 <div class="pager-bar" markdown="1" data-stem="track-gov" data-page="1" data-total="2">
 

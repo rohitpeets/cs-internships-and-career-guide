@@ -1,6 +1,6 @@
 # Data and ML
 
-[⬅ Back to the main page](./) · 515 open · page 4 of 5 · updated 2026-12-31
+[⬅ Back to the main page](./) · 514 open · page 4 of 5 · updated 2027-01-01
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="4" data-total="5">
 
@@ -42,7 +42,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (508)
+## Internships (507)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
@@ -125,7 +125,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | LLNL | [Data Science Institute Undergraduate Student Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990015289136-data-science-institute-undergraduate-student-intern-summer-2027)<br><sub>“Security Clearance”</sub> | Livermore, CA | 🔒 clearance<br>📅 grads 2027<br>🎓 3.0+ GPA<br>🧭 data<br>⏳ 60+ days | Sep 16 |
 | NCR Atleos | [Data Science Intern](https://ncratleos.wd1.myworkdayjobs.com/ext_contractors/job/ATLANTA-GA-USA/Data-Science-Intern_R1154686-1) | ATLANTA, GA | 🧭 data<br>⏳ 60+ days | Sep 16 |
 | Oshkosh Corporation | [Supply Chain Intern - Data Analytics &amp; AI](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Hagerstown-Maryland-United-States/Supply-Chain-Intern---Data-Analytics---AI_R49953-1)<br><sub>“Applicants for these positions may need to be "U.S. Persons," as defined in these regulations.”</sub> | Hagerstown, MD | 🗽 citizens<br>🧭 data<br>⏳ 60+ days | Sep 16 |
-| Toyota Research Institute | [Human-Centered AI Research Intern, Causal Reasoning Models \(Winter 2027\)](https://jobs.lever.co/tri/6433edb6-76be-409f-9a73-9b9d9c207f9f) | Los Altos, CA | 🧭 data<br>⏳ 60+ days | Sep 16 |
 | Aspen Technology | [Data Science Intern - Summer 2027 - Bedford, MA](https://aspentech.wd5.myworkdayjobs.com/AspenTech/job/Bedford-Massachusetts/Data-Science-Intern---Summer-2027---Bedford--MA_R9459)<br><sub>“Individuals with temporary visas such as E, F-1\(including those with OPT or CPT\) , H-1, H-2, L-1, B, J or TN, or who need sponsorship for wo…”</sub> | Bedford, MA | 🛂❌ no sponsor<br>🧭 data<br>⏳ 60+ days | Sep 15 |
 | Dallas Fort Worth International Airport | [2027 Undergraduate Internship - Geospatial Data](https://dfwairport.wd5.myworkdayjobs.com/External/job/DFW-Intl-Airport-Board/XMLNAME-2027-Undergraduate-Internship---Geospatial-Data_JR102119-1)<br><sub>“However, we are not able to sponsor visas for this position at this time.”</sub> | DFW Intl. Airport Board | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🧭 data<br>⏳ 60+ days | Sep 15 |
 | Ramp | [Applied Scientist Intern](https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956)<br><sub>“- B.S., M.S. or Ph.D. Student: currently pursuing a degree in Data Science, Computer Science, Math, Physics, Economics, Statistics, or other…”</sub> | New York, NY \(HQ\) | 📅 grads 2027/2028/2029<br>🧭 data<br>⏳ 60+ days | Sep 15 |
@@ -166,6 +165,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | BNY | [2027 BNY Summer Internship Program - Engineering \(Data Science\) - Pittsburgh, PA](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81241)<br><sub>“Does not require sponsorship for employment visa status \(now or in the future\) in the country where applying.”</sub> | Pittsburgh, PA | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🧭 data<br>⚠ unverified<br>⏳ 60+ days | Aug 24 |
 | BNY Mellon | [2027 BNY Summer Internship Program - Engineering \(Data Science\) - Jersey City, NJ](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/81238)<br><sub>“Does not require sponsorship for employment visa status \(now or in the future\) in the country where applying.”</sub> | Jersey City, NJ | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🧭 data<br>⚠ unverified<br>⏳ 60+ days | Aug 24 |
 | BNY Mellon | [2027 BNY Summer Internship Program - Engineering \(Data Science\) - Lake Mary, FL](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/81239)<br><sub>“Does not require sponsorship for employment visa status \(now or in the future\) in the country where applying.”</sub> | Lake Mary, FL | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🧭 data<br>⚠ unverified<br>⏳ 60+ days | Aug 24 |
+| BNY Mellon | [2027 BNY Summer Internship Program - Engineering \(Data Science\) - New York, NY](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/81240)<br><sub>“Does not require sponsorship for employment visa status \(now or in the future\) in the country where applying.”</sub> | New York, NY | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🧭 data<br>⚠ unverified<br>⏳ 60+ days | Aug 24 |
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="4" data-total="5">
 

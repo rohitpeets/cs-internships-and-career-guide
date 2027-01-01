@@ -1,6 +1,6 @@
 # 🆕 New this week
 
-[⬅ Back to the main page](./) · 28 posted in the last 7 days · updated 2026-12-31
+[⬅ Back to the main page](./) · 21 posted in the last 7 days · updated 2027-01-01
 
 **Click a job title to open the company's application page.**
 
@@ -34,6 +34,7 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Amazon | [Cloud Hardware Development Engineer intern, Summer 2027](https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027)<br><sub>“- Currently enrolled, a Bachelor's or Master's degree in Electrical Engineering, Computer Engineering, Mechanical Engineering, Materials Sci…”</sub> | Seattle, WA | 📅 grads 2027/2028/2029<br>🧭 hardware | Dec 31 |
 | Samsung Research America | [2027 Summer Intern, AI Wireless Research](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002) | 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 | 🧭 data | Dec 31 |
 | Walmart | [Summer 2027 Corporate Intern: APD Automation Engineer](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170)<br><sub>“IMMIGRATION SPONSORSHIP IS NOT AVAILABLE FOR THIS ROLE”</sub> | \(USA\) Together Building AR Bentonville Home O… | 🛂❌ no sponsor<br>🧭 software | Dec 31 |
 | Exol | [New Grad- Robotics Controls Engineer](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807) | USA Wilmington, MA - HQ | 🧭 software | Dec 30 |
@@ -54,14 +55,7 @@
 | CareSource | [Workforce Analytics Department Intern](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766) | Dayton WFH | 🧭 data | Dec 28 |
 | Exol | [Intern- Robot Perception](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robot-Perception_R7964) | USA Wilmington, MA - HQ | 🧭 software | Dec 28 |
 | Genentech | [2027 Summer Intern - Applied AI for In Vivo Scientific Workflows](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248) | South San Francisco | 🧭 data | Dec 28 |
-| Bosch Group | [Digital Projects &amp; Analytics Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168893289-digital-projects-analytics-intern) | Beograd, RS | 🧭 data | Dec 24 |
-| Cummins | [Information Technology Co-op Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444399) | Columbus, IN | 🎓 2.5+ GPA<br>🔄 co-op<br>🧭 IT | Dec 24 |
-| Cummins | [Information Technology Summer Internship Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444402) | Columbus, IN | 🎓 2.5+ GPA<br>🧭 IT | Dec 24 |
-| Cummins | [Technical Information Systems - Co-Op Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444436) | Columbus, IN | 🎓 2.5+ GPA<br>🔄 co-op<br>🧭 IT | Dec 24 |
-| Fox Corporation | [Summer 2027 FOX Technology Internship Program - Los Angeles, CA](https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Summer-2027-FOX-Technology-Internship-Program---Los-Angeles--CA_R50033966) | Los Angeles, CA | 🧭 software | Dec 24 |
-| General Dynamics Information Technology | [Summer 2027 Cloud Services Internship](https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Chantilly/Summer-2027-Cloud-Services-Internship_RQ233855-1)<br><sub>“Sponsorship is not available for this role.”</sub> | USA VA Chantilly | 🛂❌ no sponsor<br>🗽 citizens<br>🧭 IT | Dec 24 |
-| JLL | [Data Center Engineering &amp; Project Management Summer 2027 Internship - Bear, DE](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Bear-DE/Data-Center-Engineering---Project-Management-Summer-2027-Internship---Bear--DE_REQ556266-1)<br><sub>“This position does not provide visa sponsorship.”</sub> | Bear, DE | 🛂❌ no sponsor<br>🧭 IT | Dec 24 |
 
-_28 postings were posted this week. This list shows up to 3 per company; the rest are in the [internships](INTERNSHIPS.md) and [new grad](NEW_GRAD.md) lists._
+_21 postings were posted this week. This list shows up to 3 per company; the rest are in the [internships](INTERNSHIPS.md) and [new grad](NEW_GRAD.md) lists._
 
 _Listings and tags are generated automatically from employers' postings and can be wrong or out of date. Always read the full posting._

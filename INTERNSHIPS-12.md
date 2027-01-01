@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1622 open · page 12 of 14 · updated 2026-12-31
+[⬅ Back to the main page](./) · 1615 open · page 12 of 14 · updated 2027-01-01
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="12" data-total="14">
 
@@ -40,12 +40,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Inmar Intelligence | [Software Engineering Internships, Summer 2027](https://inmar.wd1.myworkdayjobs.com/inmarcareers/job/Headquarters-Winston-Salem-NC/Software-Engineering-Internships--Summer-2027_JY2627638)<br><sub>“Candidates must have authorization to work in the U.S. without the need for employer sponsorship now or in the future.”</sub> | Headquarters, Winston Salem, NC | 🛂❌ no sponsor<br>🧭 software<br>⏳ 60+ days | Sep 15 |
-| Navy Federal | [Summer Associate Internship \(Product Security Engineer\)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32619) | Vienna, VA | 🧭 security<br>⚠ unverified<br>⏳ 60+ days | Sep 15 |
-| Navy Federal Credit Union | [Summer Associate Internship \(Product Security Engineer\)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32619) | Vienna, VA | 🧭 security<br>⚠ unverified<br>⏳ 60+ days | Sep 15 |
-| NJM Insurance Group | [IT QA Automation Intern](https://njm.wd1.myworkdayjobs.com/njm/job/NJM---Trenton/IT-QA-Automation-Intern_R2008283) | NJM - Trenton | 🎓 3.0+ GPA<br>🧭 IT<br>⚠ unverified<br>⏳ 60+ days | Sep 15 |
-| NJM Insurance Group | [IT Workstation Support Intern](https://njm.wd1.myworkdayjobs.com/njm/job/NJM---Trenton/IT-Workstation-Support--Intern_R2008273) | NJM - Trenton | 🎓 3.0+ GPA<br>🧭 IT<br>⚠ unverified<br>⏳ 60+ days | Sep 15 |
-| NOV | [Software Engineering Intern](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/44449) | Houston, TX | 🧭 software<br>⏳ 60+ days | Sep 15 |
 | NYISO Internship Program | [Intern - IT Service Delivery](https://job-boards.greenhouse.io/nyisointernships/jobs/5236071007) | Rensselaer, NY | 🧭 IT<br>⏳ 60+ days | Sep 15 |
 | Penn State University | [Embedded Systems and Hardware Co-Op](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Warminster-PA/Embedded-Systems-and-Hardware-Co-Op_REQ_0000066566-2)<br><sub>“You will be subject to a government security investigation, and you must be a U.S. citizen to apply.”</sub> | Warminster, PA | 🗽 citizens<br>🔒 clearance<br>🔄 co-op<br>🧭 embedded<br>⏳ 60+ days | Sep 15 |
 | Ramp | [Applied Scientist Intern](https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956)<br><sub>“- B.S., M.S. or Ph.D. Student: currently pursuing a degree in Data Science, Computer Science, Math, Physics, Economics, Statistics, or other…”</sub> | New York, NY \(HQ\) | 📅 grads 2027/2028/2029<br>🧭 data<br>⏳ 60+ days | Sep 15 |
@@ -160,6 +154,12 @@
 | IAT Insurance Group | [Network Operations Internship](https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Cheshire-CT/Network-Operations-Internship_JR100371)<br><sub>“To qualify, applicants must be authorized to work in the United States and must not require VISA sponsorship, now or in the future, for empl…”</sub> | Cheshire CT | 🛂❌ no sponsor<br>🧭 IT<br>⏳ 60+ days | Sep 1 |
 | IAT Insurance Group | [System Administrator Internship](https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Newark-NJ/System-Administrator-Internship_JR100415)<br><sub>“To qualify, applicants must be authorized to work in the United States and must not require VISA sponsorship, now or in the future, for empl…”</sub> | Newark NJ | 🛂❌ no sponsor<br>🧭 IT<br>⏳ 60+ days | Sep 1 |
 | IAT Insurance Group | [Tier 2 IT Support Internship](https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Naperville-IL/Tier-2-IT-Support-Internship_JR100400)<br><sub>“Must be authorized to work in the United States without visa sponsorship by employer, now or in the future.”</sub> | Naperville IL | 🛂❌ no sponsor<br>🧭 IT<br>⏳ 60+ days | Sep 1 |
+| Newrez | [2027 Summer Internship - Investor Reporting Data Systems](https://newrez.wd1.myworkdayjobs.com/NRZ/job/TX-Coppell/XMLNAME-2027-Summer-Internship---Investor-Reporting-Data-Systems_R10352)<br><sub>“Newrez does not consider visa sponsorship for early career prorgram opportunities.”</sub> | TX, Coppell | 🛂❌ no sponsor<br>🧭 data<br>⏳ 60+ days | Sep 1 |
+| Pella | [IT Infrastructure Intern - Summer 2027](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/253297) | Pella, IA | 🧭 IT<br>⏳ 60+ days | Sep 1 |
+| Pella Windows &amp; Doors | [IT Infrastructure Intern - Summer 2027](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Pella-Careers/job/253297) | Pella, IA | 🧭 IT<br>⏳ 60+ days | Sep 1 |
+| Tarrant Regional Water District | [Summer 2027 Infrastructure Engineering Intern \(T036\)](https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Infrastructure-Engineering-Intern--T036-_JR100218) | Fort Worth, TX | 🧭 IT<br>⏳ 60+ days | Sep 1 |
+| Vanguard | [College to Corporate IT Internship - Application Development \(TX\)](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/DallasFt-Worth-TX/College-to-Corporate-IT-Internship---Application-Development---TX-_181846)<br><sub>“Vanguard does not offer visa sponsorship for this role”</sub> | Dallas/Ft. Worth, TX | 🛂❌ no sponsor<br>🎓 3.2+ GPA<br>🧭 IT<br>⏳ 60+ days | Sep 1 |
+| Vermeer | [Embedded Software Engineer Internship Summer 2027](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---Corporate-Office/Embedded-Software-Engineer-Internship-Summer-2027_REQ-22165) | Pella, Iowa, USA - Corporate Office | 🧭 embedded<br>⏳ 60+ days | Sep 1 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="12" data-total="14">
 

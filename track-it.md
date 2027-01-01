@@ -1,6 +1,6 @@
 # IT and networking
 
-[⬅ Back to the main page](./) · 235 open · page 1 of 2 · updated 2026-12-31
+[⬅ Back to the main page](./) · 235 open · page 1 of 2 · updated 2027-01-01
 
 <div class="pager-bar" markdown="1" data-stem="track-it" data-page="1" data-total="2">
 
@@ -103,7 +103,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Elkay Manufacturing | [IT Infrastructure &amp; AI Enablement Intern \(Summer 2027\)](https://elkay.wd1.myworkdayjobs.com/Elkay_External/job/Milwaukee-WI/IT-Infrastructure-Intern--Summer-2027-_REQ-020160) | Milwaukee, WI | 🧭 IT<br>⚠ unverified | Nov 19 |
 | Analog Devices | [Information Technology Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Information-Technology-Intern_R269552) | US, MA, Wilmington | 🧭 IT | Nov 18 |
 | TruStage | [Information Technology - Quality Engineering Intern \(Hybrid\)](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Madison-WI/Information-Technology---Quality-Engineering-Intern--Hybrid-_R-012330) | Madison, WI | 🧭 IT | Nov 17 |
-| Aflac | [2027 Global Investments \(NY\) Information Technology Intern](https://careers.aflac.com/job/New-York-City-2027-Global-Investments-%28NY%29-Information-Technology-Intern-NY-10005/1443293300/) | New York, NY | 🧭 IT | — |
+| Aflac | [2027 Global Investments \(NY\) Information Technology Intern](https://careers.aflac.com/job/New-York-City-2027-Global-Investments-%28NY%29-Information-Technology-Intern-NY-10005/1443293300/) | New York, NY | 🧭 IT<br>⚠ unverified | — |
 | Corning | [Science &amp; Technology - HPC DevOps Engineer Intern - Summer 2027](https://corningjobs.corning.com/job/Corning-Science-&-Technology-HPC-DevOps-Engineer-Intern-Summer-2027-NY-14831/1448743700/) | City of Corning, NY | 🧭 IT | — |
 | Eaton | [Early Career Internship Program: Information Technology](https://eaton.eightfold.ai/careers/job/687239381332-early-career-internship-program-information-technology-raleigh-north-carolina-usa-27615) | Raleigh, NC | 🧭 IT | — |
 | Huntington Ingalls Industries | [SPRING 2027 IT CO-OP](https://careers.huntingtoningalls.com/job/Newport-News-SPRING-2027-IT-CO-OP-Virg/1434270100/) | Newport News, VA | 🔄 co-op<br>🌱 spring<br>🧭 IT | — |
@@ -137,7 +137,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Dover Corporation | [Intern, IT Leadership Development Program](https://dover.wd103.myworkdayjobs.com/Dover/job/Downers-Grove-Illinois-USA/Intern--IT-Leadership-Development-Program_JR102548) | Downers Grove, IL | 🧭 IT | Nov 2 |
 | Veterinary Emergency Group \(VEG\) | [Intern IT Support Specialist I - White Plains, NY](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6233349004?gh_jid=6233349004) | VEG Headquarters, White Plains, NY | 🧭 IT | Nov 2 |
 | Zoox | [Information Technology &amp; Applications Intern \[Summer 2027\]](https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558)<br><sub>“Expected to graduate between Fall 2027 and Summer 2028, and enrolled at an accredited college or university throughout the internship”</sub> | Foster City, CA | 📅 grads 2027/2028<br>🧭 IT | Nov 2 |
-| Splish Splash Water Park | [Adventureland Park - IT Support Intern](https://hfecorp.wd503.myworkdayjobs.com/palace_jobs/job/Adventureland-3200-Adventureland-drive-Altoona--IA-50009-United-States-of-America/Adventureland-Park---IT-Support-Intern_JR107889) | Adventureland, 3200 Adventureland drive, Alto… | 🧭 IT | Nov 1 |
+| Splish Splash Water Park | [Adventureland Park - IT Support Intern](https://hfecorp.wd503.myworkdayjobs.com/palace_jobs/job/Adventureland-3200-Adventureland-drive-Altoona--IA-50009-United-States-of-America/Adventureland-Park---IT-Support-Intern_JR107889) | Adventureland, 3200 Adventureland drive, Alto… | 🧭 IT<br>⏳ 60+ days | Nov 1 |
 | Garda Capital Partners | [Infrastructure Engineer Intern](https://job-boards.greenhouse.io/gardacp/jobs/6239821004) | Wayzata, MN | 🧭 IT<br>⏳ 60+ days | Oct 30 |
 | Great American Insurance Group | [IT Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/IT-Intern---Summer-2027_R9816-1) | Cincinnati, OH \(USA\) | 🎓 3.2+ GPA<br>🧭 IT<br>⏳ 60+ days | Oct 30 |
 | Hunt | [IT Business Analyst Intern - Summer 2027](https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1100) | Dallas, TX | 🎓 3.0+ GPA<br>🧭 IT<br>⏳ 60+ days | Oct 30 |

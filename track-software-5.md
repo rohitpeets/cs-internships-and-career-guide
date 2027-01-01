@@ -1,6 +1,6 @@
 # Software
 
-[⬅ Back to the main page](./) · 652 open · page 5 of 6 · updated 2026-12-31
+[⬅ Back to the main page](./) · 648 open · page 5 of 6 · updated 2027-01-01
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="5" data-total="6">
 
@@ -42,12 +42,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (581)
+## Internships (579)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Genuine Parts Company | [Cloud Developer Intern](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Cloud-Developer-Intern_R26_0000029133) | Birmingham, AL | 🧭 software<br>⏳ 60+ days | Sep 1 |
-| Genuine Parts Company | [Customer Software Development Intern](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Customer-Software-Development-Intern_R26_0000029135) | Birmingham, AL | 🧭 software<br>⏳ 60+ days | Sep 1 |
 | Genuine Parts Company | [Platform Engineering Intern](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Platform-Engineering-Intern_R26_0000029141) | Birmingham, AL | 🧭 software<br>⏳ 60+ days | Sep 1 |
 | Genuine Parts Company | [Software Developer Intern](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Software-Developer-Intern_R26_0000029140) | Birmingham, AL | 🧭 software<br>⏳ 60+ days | Sep 1 |
 | Hermeus | [Software Engineering Intern \(HIL\) - Spring/Summer 2027](https://jobs.lever.co/hermeus/d87ed913-affc-475e-b721-c5b5f11c3c7b)<br><sub>“The person hired will have access to information and items subject to U.S. export controls, and therefore, must either be a “U.S. person” as…”</sub> | Atlanta, GA | 🗽 citizens<br>🎓 3.0+ GPA<br>🌱 spring<br>🧭 software<br>⏳ 60+ days | Sep 1 |
@@ -148,7 +146,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Palantir Technologies | [Software Engineer, Internship](https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c)<br><sub>“Active US Security clearance, or eligibility and willingness to obtain a US Security clearance.”</sub> | Palo Alto, CA | 🔒 clearance<br>📅 grads 2028<br>🧭 software<br>⏳ 60+ days | Jul 1 |
 | Palantir Technologies | [Software Engineer, Internship - Privacy &amp; Civil Liberties Engineering](https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b)<br><sub>“Must be planning on graduating in 2027.”</sub> | New York, NY | 📅 grads 2027<br>🧭 software<br>⏳ 60+ days | Oct 6 |
 
-## New grad (71)
+## New grad (69)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
@@ -171,6 +169,8 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Affirm | [Analyst, Early Career \(Full Stack\)](https://job-boards.greenhouse.io/affirm/jobs/8039471003)<br><sub>“Please note that visa sponsorship is not available for this position.”</sub> | New York, New York, United States; San Franci… | 🛂❌ no sponsor<br>🧭 software<br>⏳ 60+ days | Oct 21 |
 | Palantir Technologies | [Software Engineer, New Grad - Query Engines](https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac) | New York, NY | 🧭 software<br>⏳ 60+ days | Oct 19 |
 | CACI International | [Web Application Developer – Early Career](https://caci.wd1.myworkdayjobs.com/External/job/Chantilly-VA-US/Web-Application-Developer---Early-Career_333158) | Chantilly, VA | 🧭 software<br>⏳ 60+ days | Oct 7 |
+| Affirm | [Software Engineer, Early Career \(NYC\)](https://job-boards.greenhouse.io/affirm/jobs/8008649003) | New York, NY | 🧭 software<br>⏳ 60+ days | Oct 6 |
+| Affirm | [Software Engineer, Early Career \(SF\)](https://job-boards.greenhouse.io/affirm/jobs/8010617003) | San Francisco, CA | 🧭 software<br>⏳ 60+ days | Oct 6 |
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="5" data-total="6">
 

@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1622 open · page 10 of 14 · updated 2026-12-31
+[⬅ Back to the main page](./) · 1615 open · page 10 of 14 · updated 2027-01-01
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="10" data-total="14">
 
@@ -40,7 +40,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Blue Cross Blue Shield of Michigan | [2027 Summer Intern - Service Analytics &amp; Insights](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14781) | Detroit, MI | 🎓 3.0+ GPA<br>🧭 data<br>⏳ 60+ days | Oct 8 |
 | DoorDash USA | [Software Engineer, Intern - Labs \(Summer 2027\)](https://job-boards.greenhouse.io/doordashusa/jobs/8263774)<br><sub>“You are pursuing a B.S. or M.S. Degree in Computer Science or equivalent, have no more than 2 years of full-time work experience, and are gr…”</sub> | San Francisco, CA | 📅 grads 2027/2028<br>🧭 software<br>⏳ 60+ days | Oct 8 |
 | GlobalFoundries | [APL Quantum Intern \(Summer 2027\)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/APL-Quantum-Intern--Summer-2027-_JR-2604434) | USA - New York - Malta | 🎓 3.0+ GPA<br>🧭 software<br>⏳ 60+ days | Oct 8 |
 | Hewlett Packard Enterprise | [ASIC Verification/Design Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Roseville-California-United-States-of-America/ASIC-Verification-Design-Engineering-Intern_1214211) | Roseville, CA | 🧭 hardware<br>⏳ 60+ days | Oct 8 |
@@ -160,6 +159,7 @@
 | Hewlett Packard Enterprise | [Electrical Hardware Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Hardware-Engineering-Intern_1213421) | Spring, TX | 🧭 hardware<br>⏳ 60+ days | Sep 29 |
 | Honeywell | [Spring 2027 Artificial Intelligence/Machine Learning Co-Op](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158958)<br><sub>“Candidates must be authorized to legally work in the United States without current or future sponsorship requirements.”</sub> |  | 🛂❌ no sponsor<br>🔄 co-op<br>🌱 spring<br>🧭 data<br>⏳ 60+ days | Sep 29 |
 | Honeywell | [Spring 2027 Software Engineering Co-op](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158957)<br><sub>“Candidates must be authorized to legally work in the United States without current or future sponsorship requirements.”</sub> |  | 🛂❌ no sponsor<br>🔄 co-op<br>🌱 spring<br>🧭 software<br>⏳ 60+ days | Sep 29 |
+| Oceaneering | [CyberSecurity SOC Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11594) | Houston, TX | 🎓 3.0+ GPA<br>🧭 security<br>⏳ 60+ days | Sep 29 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="10" data-total="14">
 

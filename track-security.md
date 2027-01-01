@@ -1,6 +1,6 @@
 # Security
 
-[⬅ Back to the main page](./) · 139 open · page 1 of 2 · updated 2026-12-31
+[⬅ Back to the main page](./) · 139 open · page 1 of 2 · updated 2027-01-01
 
 <div class="pager-bar" markdown="1" data-stem="track-security" data-page="1" data-total="2">
 

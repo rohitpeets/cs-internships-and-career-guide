@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1622 open · page 1 of 14 · updated 2026-12-31
+[⬅ Back to the main page](./) · 1615 open · page 1 of 14 · updated 2027-01-01
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="1" data-total="14">
 
@@ -40,6 +40,7 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Amazon | [Cloud Hardware Development Engineer intern, Summer 2027](https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027)<br><sub>“- Currently enrolled, a Bachelor's or Master's degree in Electrical Engineering, Computer Engineering, Mechanical Engineering, Materials Sci…”</sub> | Seattle, WA | 📅 grads 2027/2028/2029<br>🧭 hardware | Dec 31 |
 | Samsung Research America | [2027 Summer Intern, AI Wireless Research](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002) | 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 | 🧭 data | Dec 31 |
 | Walmart | [Summer 2027 Corporate Intern: APD Automation Engineer](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170)<br><sub>“IMMIGRATION SPONSORSHIP IS NOT AVAILABLE FOR THIS ROLE”</sub> | \(USA\) Together Building AR Bentonville Home O… | 🛂❌ no sponsor<br>🧭 software | Dec 31 |
 | Hylant | [Summer 2027 Information Technology Intern](https://hylant.wd503.myworkdayjobs.com/Hylant/job/OH---Toledo/Summer-2027-Information-Technology-Intern_JR2026-123) | OH - Toledo | 🎓 3.0+ GPA<br>🧭 IT | Dec 30 |
@@ -159,7 +160,6 @@
 | GM Financial | [Intern - Software Development Engineer](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496) | Irving, TX | 🎓 3.0+ GPA<br>🧭 software | Dec 18 |
 | HP | [Software and Engineering Intern Roles - Imaging and Print](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1)<br><sub>“This opportunity is intended for conversion to a full-time role that will not offer work authorization sponsorship in the future \(full-time…”</sub> | Corvallis, OR | 🛂❌ no sponsor<br>🧭 software | Dec 18 |
 | Hunkemöller | [Internship IT - Information Security](https://hkm.wd3.myworkdayjobs.com/Hunkemoller_External_Career_Site/job/Headquarters-International/Internship-IT---Cybersecurity_JR78539) | Headquarters International | 🧭 security | Dec 18 |
-| Idaho National Laboratory | [Cybersecurity Awareness Program Intern - Summer 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2502) | Idaho Falls, ID | 🎓 3.0+ GPA<br>🧭 security | Dec 18 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="1" data-total="14">
 

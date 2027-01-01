@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1622 open · page 14 of 14 · updated 2026-12-31
+[⬅ Back to the main page](./) · 1615 open · page 14 of 14 · updated 2027-01-01
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="14" data-total="14">
 
@@ -40,12 +40,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Palantir Technologies | [Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial](https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3)<br><sub>“For USG: An active U.S. security clearance, or eligibility and willingness to obtain one, is required”</sub> | Chicago, IL | 🔒 clearance<br>🧭 software<br>⏳ 60+ days | Jun 24 |
-| Campbell's | [Agentic AI Engineer Co-Op](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---Remote/Agentic-AI-Engineer-Co-Op_Req-66015) | USA - Remote | 🔄 co-op<br>🧭 data<br>🌐 remote<br>⏳ 60+ days | Jun 16 |
-| Campbell's | [Business Analyst \(Co-op\), DA&amp;AI](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---Remote/Business-Analyst--Co-op---DA-AI_Req-65914) | USA - Remote | 🔄 co-op<br>🧭 data<br>🌐 remote<br>⏳ 60+ days | Jun 12 |
-| Campbell's | [Data Engineer - Operational Support \(Co-op\)](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---NJ---Camden/Data-Engineer---Operational-Support--Co-op-_Req-65842) | USA - NJ - Camden | 🔄 co-op<br>🧭 data<br>⏳ 60+ days | Jun 12 |
-| Campbell's | [Data Engineer – Agentic AI &amp; ML Ops \(Co-op\)](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---NJ---Camden/Data-Engineer---Agentic-AI---ML-Ops--Co-op-_Req-65843) | USA - NJ - Camden | 🔄 co-op<br>🧭 data<br>⏳ 60+ days | Jun 12 |
-| Campbell's | [Data Engineer, DA&amp;AI Co-Op](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---NJ---Camden/Data-Engineer--DA-AI-Co-Op_Req-65837) | USA - NJ - Camden | 🔄 co-op<br>🧭 data<br>⏳ 60+ days | Jun 12 |
 | Campbell's | [Data Science Intern](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---NJ---Camden/Data-Science-Intern_Req-65845) | USA - NJ - Camden | 🧭 data<br>⏳ 60+ days | Jun 12 |
 | Voloridge Investment Management | [Quantitative Research Intern 2027](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4226247009) | Jupiter, FL | 🧭 software<br>⏳ 60+ days | Jun 11 |
 | Anduril Industries | [2027 Software Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007)<br><sub>“Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required…”</sub> | Atlanta, Georgia, United States; Boston, Mass… | 🗽 citizens<br>🧭 software<br>⏳ 60+ days | Jun 10 |
@@ -68,7 +62,6 @@
 | Palantir Technologies | [Forward Deployed Software Engineer, Internship - US Government](https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e)<br><sub>“Must be planning on graduating in 2027.”</sub> | Honolulu, HI | 🏛 gov<br>📅 grads 2027<br>🧭 software<br>⏳ 60+ days | Dec 11 |
 | First Quality | [INTERN OR CO-OP - Analytics Engineer](https://firstquality.wd5.myworkdayjobs.com/FIRSTQUALITY/job/US-SC-Anderson/INTERN-OR-CO-OP---Analytics-Engineer_R9813) | US SC Anderson | 🎓 3.2+ GPA<br>🔄 co-op<br>🧭 data<br>⏳ 60+ days | Dec 8 |
 | Marmon Holdings | [Data Engineering Intern OR Student Co-Op](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Milwaukee-WI/Data-Engineering-Intern-OR-Student-Co-Op_JR0000037453-1) | Milwaukee, WI | 🔄 co-op<br>🧭 data<br>⏳ 60+ days | Sep 18 |
-| Figure | [Firmware Engineering Intern \[Winter 2027\]](https://job-boards.greenhouse.io/figureai/jobs/4601309006) | San Jose, CA | 🧭 embedded<br>⏳ 60+ days | Sep 12 |
 | Seven Research | [Algorithmic Developer - Summer Intern](https://job-boards.greenhouse.io/sevenresearch/jobs/4895082008) | NY | 🧭 software<br>⏳ 60+ days | Aug 26 |
 | Seven Research | [Core Developer - Summer Intern](https://job-boards.greenhouse.io/sevenresearch/jobs/4895047008) | NY | 🧭 software<br>⏳ 60+ days | Aug 26 |
 | Seven Research | [Deep Learning Researcher - Summer Intern](https://job-boards.greenhouse.io/sevenresearch/jobs/4895007008) | NY | 🧭 data<br>⏳ 60+ days | Aug 26 |

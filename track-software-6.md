@@ -1,6 +1,6 @@
 # Software
 
-[⬅ Back to the main page](./) · 652 open · page 6 of 6 · updated 2026-12-31
+[⬅ Back to the main page](./) · 648 open · page 6 of 6 · updated 2027-01-01
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="6" data-total="6">
 
@@ -42,12 +42,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## New grad (71)
+## New grad (69)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Affirm | [Software Engineer, Early Career \(NYC\)](https://job-boards.greenhouse.io/affirm/jobs/8008649003) | New York, NY | 🧭 software<br>⏳ 60+ days | Oct 6 |
-| Affirm | [Software Engineer, Early Career \(SF\)](https://job-boards.greenhouse.io/affirm/jobs/8010617003) | San Francisco, CA | 🧭 software<br>⏳ 60+ days | Oct 6 |
 | Belvedere Trading | [Quantitative Researcher - Entry Level 2027](https://jobs.lever.co/belvederetrading/337314ee-4de5-4b96-a419-1b9287a7df68) | Chicago, IL | 🧭 software<br>⏳ 60+ days | Oct 5 |
 | Relling | [Robotics Software Engineer, New Grad](https://jobs.ashbyhq.com/Relling/a31f91ae-30f9-4e36-b9d2-2cb74c398d2e) | San Francisco | 🧭 software<br>⏳ 60+ days | Oct 2 |
 | IMC | [Software Engineer, Early Career](https://job-boards.eu.greenhouse.io/imc/jobs/4796143101)<br><sub>“Students and recent grads should apply to our 2027 Graduate Software Engineer role.”</sub> | Chicago | 📅 grads 2027<br>🧭 software<br>⏳ 60+ days | Sep 30 |
@@ -63,7 +61,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | SpaceX | [New Graduate Engineer, Software \(Starship\)](https://boards.greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002)<br><sub>“ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a \(i\) U.S. citizen or national, \(ii\) U.S. lawful, per…”</sub> | Hawthorne, CA | 📜 ITAR<br>📅 grads 2027<br>🎓 3.5+ GPA<br>🧭 software<br>⏳ 60+ days | Sep 8 |
 | Scale AI | [Software Engineer - New Grad](https://job-boards.greenhouse.io/scaleai/jobs/4730836005)<br><sub>“A graduation date in Fall 2026 or Spring 2027 with a Bachelor's degree \(or equivalent\) in a relevant field \(Computer Science, EECS, Computer…”</sub> | San Francisco, CA | 📅 grads 2027<br>🧭 software<br>⏳ 60+ days | Sep 4 |
 | Anduril Industries | [2027 Early Career Flight Software Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5228868007?gh_jid=5228868007)<br><sub>“Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required…”</sub> | Costa Mesa, CA | 🗽 citizens<br>🧭 software<br>⏳ 60+ days | Sep 2 |
-| Mach Industries | [December 2026 New Graduate Engineer, Software / GNC](https://job-boards.greenhouse.io/machindustries/jobs/4390274009)<br><sub>“ITAR Requirements”</sub> | Huntington Beach, CA | 📜 ITAR<br>📅 grads 2027<br>🧭 software<br>⏳ 60+ days | Sep 2 |
 | Ciena | [WaveLogic Software Developer - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/WaveLogic-Software-Developer---New-Grad_R031608) | Atlanta | 🧭 software<br>⏳ 60+ days | Sep 1 |
 | Nextens | [Tech Accelerate Graduate Program - Software Engineer \(Boca Raton - June\)](https://relx.wd3.myworkdayjobs.com/RiskSolutions/job/Boca-Raton-FL/Tech-Accelerate-Graduate-Program---Software-Engineer--Boca-Raton---June-_R116023-2) | Boca Raton, FL | 🧭 software<br>⏳ 60+ days | Aug 31 |
 | Stripe | [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8128744) | San Francisco, Seattle, NY | 🧭 software<br>⏳ 60+ days | Aug 31 |
@@ -75,7 +72,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | SpaceX | [New Graduate Engineer, Software - '26/'27 \(Starlink\)](https://boards.greenhouse.io/spacex/jobs/8696097002?gh_jid=8696097002)<br><sub>“ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a \(i\) U.S. citizen or national, \(ii\) U.S. lawful, per…”</sub> | Bastrop, TX | 📜 ITAR<br>📅 grads 2027<br>🧭 software<br>⏳ 60+ days | Aug 14 |
 | SpaceX | [New Graduate Engineer, Software - '26/'27 \(Starlink\)](https://boards.greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002)<br><sub>“ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a \(i\) U.S. citizen or national, \(ii\) U.S. lawful, per…”</sub> | Redmond, WA | 📜 ITAR<br>📅 grads 2027<br>🧭 software<br>⏳ 60+ days | Aug 14 |
 | SpaceX | [New Graduate Engineer, Software - '26/'27 \(Starlink\)](https://boards.greenhouse.io/spacex/jobs/8696080002?gh_jid=8696080002)<br><sub>“ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a \(i\) U.S. citizen or national, \(ii\) U.S. lawful, per…”</sub> | Palo Alto, CA | 📜 ITAR<br>📅 grads 2027<br>🧭 software<br>⏳ 60+ days | Aug 14 |
-| Freeform | [Software Engineer \(New Grad December 2026\)](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826634003) | Los Angeles, CA \(On-site\) | 🧭 software<br>⏳ 60+ days | Aug 7 |
 | Muon Space | [Software Engineer, Entry-Level](https://job-boards.greenhouse.io/muonspace/jobs/5204498007)<br><sub>“To conform to U.S. Government export regulations applicable to that information, applicant must either be \(A\) a U.S. person, defined as a \(i…”</sub> | San Jose, CA | 🗽 citizens<br>🧭 software<br>⏳ 60+ days | Aug 5 |
 | Palantir Technologies | [Forward Deployed Software Engineer, New Grad - Commercial](https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40)<br><sub>“Must be graduating in December 2026 or Spring 2027.”</sub> | Chicago, IL | 📅 grads 2027<br>🧭 software<br>⏳ 60+ days | Jun 29 |
 | Palantir Technologies | [Software Engineer, New Grad - Privacy &amp; Civil Liberties Engineering](https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90)<br><sub>“Must be graduating in Fall 2026 or Spring 2027.”</sub> | New York, NY | 📅 grads 2027<br>🧭 software<br>⏳ 60+ days | Jun 25 |

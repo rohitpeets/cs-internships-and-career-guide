@@ -1,6 +1,6 @@
 # Hardware and chips
 
-[⬅ Back to the main page](./) · 112 open · updated 2026-12-31
+[⬅ Back to the main page](./) · 110 open · updated 2027-01-01
 
 Chip design, FPGA and ASIC work, and design verification. New to this track? Read the [Hardware and chips section of the Career tracks guide](guides/tracks.md#hardware-and-chips).
 
@@ -36,10 +36,11 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (108)
+## Internships (106)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Amazon | [Cloud Hardware Development Engineer intern, Summer 2027](https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027)<br><sub>“- Currently enrolled, a Bachelor's or Master's degree in Electrical Engineering, Computer Engineering, Mechanical Engineering, Materials Sci…”</sub> | Seattle, WA | 📅 grads 2027/2028/2029<br>🧭 hardware | Dec 31 |
 | Renesas Electronics | [Intern Verification Engineer](https://jobs.smartrecruiters.com/RenesasElectronics/744000169204869-intern-verification-engineer) | Lviv, UA | 🧭 hardware | Dec 29 |
 | Booz Allen | [Hardware Test Engineer Intern](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869)<br><sub>“Ability to obtain a Secret clearance”</sub> | Rome, NY | 🔒 secret<br>🧭 hardware<br>⚠ unverified | Dec 23 |
 | Micron Technology | [Intern - AI Hardware and Memory Systems](https://micron.wd1.myworkdayjobs.com/External/job/Folsom-CA/Intern---AI-Hardware-and-Memory-Systems_JR111017) | Folsom, CA | 🧭 hardware | Dec 23 |
@@ -80,7 +81,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Formlabs Internships | [Hardware Reliability Intern \(Summer 2027\)](https://job-boards.greenhouse.io/formlabsinternships/jobs/8381587) | Somerville, MA | 🧭 hardware | Nov 11 |
 | Formlabs Internships | [Hardware Systems Integration Intern \(Summer 2027\)](https://job-boards.greenhouse.io/formlabsinternships/jobs/8381595) | Somerville, MA | 🧭 hardware | Nov 11 |
 | Etched | [Chip Simulation Software Intern](https://jobs.ashbyhq.com/Etched/27e5bd6b-9357-45f0-9e79-cfa2bf4eeba8) | San Jose | 🧭 hardware | Nov 10 |
-| Skydio | [Hardware In Loop \(HIL\) Software Engineer Intern - Winter 2027](https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded)<br><sub>“An ideal intern candidate is a junior, senior, or MS-level college student with industry experience developing test infrastructure with fami…”</sub> | San Mateo, CA | 📅 grads 2027/2028<br>🧭 hardware | Nov 10 |
 | Booz Allen | [Design and Verification Engineer Intern](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Beavercreek-OH/Design-and-Verification-Engineer-Intern_R0252482)<br><sub>“Ability to obtain a Secret clearance”</sub> | Beavercreek, OH | 🔒 secret<br>🧭 hardware | Nov 5 |
 | Hewlett Packard Enterprise | [Hardware Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Westford-Massachusetts-United-States-of-America/Hardware-Engineering-Intern_1214170) | Westford, MA | 🧭 hardware | Nov 3 |
 | Draper | [Analog ASIC Design Intern \(Summer 2027\)](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Analog-ASIC-Design-Intern--Summer-2027-_JR003085)<br><sub>“Applicants selected for this position may be required to obtain and maintain a government security clearance”</sub> | Cambridge, MA | 🔒 clearance<br>🧭 hardware | Nov 2 |
@@ -121,8 +121,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Hermeus | [Flight Software Engineering Intern \(Simulation/Hardware-In-The-Loop\) - Spring &amp; Summer 2027](https://jobs.lever.co/hermeus/78008094-ca81-4a0c-9a18-93b30f932acd)<br><sub>“The person hired will have access to information and items subject to U.S. export controls, and therefore, must either be a “U.S. person” as…”</sub> | Los Angeles, CA | 🗽 citizens<br>🎓 3.0+ GPA<br>🌱 spring<br>🧭 hardware<br>⏳ 60+ days | Sep 29 |
 | Hewlett Packard Enterprise | [Electrical Hardware Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Hardware-Engineering-Intern_1213421) | Spring, TX | 🧭 hardware<br>⏳ 60+ days | Sep 29 |
 | Astranis | [FPGA Intern \(Summer 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4704805006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco | 🗽 citizens<br>🧭 hardware<br>⏳ 60+ days | Sep 23 |
-| Astranis | [FPGA Intern \(Winter 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4704803006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco | 🗽 citizens<br>🧭 hardware<br>⏳ 60+ days | Sep 23 |
-| Astranis | [Hardware Test Intern \(Winter 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4707012006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco | 🗽 citizens<br>🧭 hardware<br>⏳ 60+ days | Sep 22 |
 | Exol | [Co-op- Hardware Engineer](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976) | USA Wilmington, MA - ITC | 🔄 co-op<br>🧭 hardware<br>⏳ 60+ days | Sep 22 |
 | Base Power Company | [Hardware Sourcing Intern](https://jobs.ashbyhq.com/base-power/7ba325d9-4256-4567-83a4-8dd9c72a0d10) | Austin, TX | 🧭 hardware<br>⏳ 60+ days | Sep 18 |
 | Danaher Corporation | [Hardware Engineering Intern](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Vista-California-United-States/Hardware-Engineering-Intern_R1315720) | Vista, CA | 🧭 hardware<br>⏳ 60+ days | Sep 17 |

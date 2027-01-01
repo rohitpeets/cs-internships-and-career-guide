@@ -1,6 +1,6 @@
 # Data and ML
 
-[⬅ Back to the main page](./) · 515 open · page 2 of 5 · updated 2026-12-31
+[⬅ Back to the main page](./) · 514 open · page 2 of 5 · updated 2027-01-01
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="2" data-total="5">
 
@@ -42,7 +42,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (508)
+## Internships (507)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
@@ -146,7 +146,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Texas Instruments | [Analog IC Design \(AI/ML\) Engineering Intern](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020319) | Dallas, TX | 🎓 3.0+ GPA<br>🧭 data | Nov 17 |
 | Toyota Research Institute | [Robotics Intern, Agentic Robotics](https://jobs.lever.co/tri/7f676d3c-6a86-4b00-a9fd-c1009035fe49) | Cambridge, MA | 🧭 data | Nov 17 |
 | Acuity | [Finance AI Engineering Intern - Onsite](https://careers.acuityinc.com/job/Atlanta-Finance-AI-Engineering-Intern-Onsite-GA-30309/1434878900/) | Atlanta, GA | 🧭 data | — |
-| Aflac | [2027 Global Investments \(NY\) Business &amp; Analytics Intern](https://careers.aflac.com/job/New-York-City-2027-Global-Investments-%28NY%29-Business-&-Analytics-Intern-NY-10005/1443293800/) | New York, NY | 🧭 data | — |
+| Aflac | [2027 Global Investments \(NY\) Business &amp; Analytics Intern](https://careers.aflac.com/job/New-York-City-2027-Global-Investments-%28NY%29-Business-&-Analytics-Intern-NY-10005/1443293800/) | New York, NY | 🧭 data<br>⚠ unverified | — |
 | Airbus | [\#Discover I 2027 Aircrafts In-Service &amp; Components Data Management Internship](https://ag.wd3.myworkdayjobs.com/Airbus/job/Sevilla-Area/XMLNAME--Discover-I-2027-Aircrafts-In-Service---Components-Data-Management-Internship_JR10457878) | Sevilla Area | 🧭 data | Nov 16 |
 | Blizzard Entertainment | [Blizzard 2027 Summer Internships - Data Platform Engineering](https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Data-Platform-Engineering_R028358) | Irvine - Blizzard - Blizzard Way | 🧭 data<br>⚠ unverified | Nov 16 |
 | Carnegie Mellon University | [AI Engineer Intern - Mission Innovation Lab \(Summer 2027\)](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364)<br><sub>“· You will be subject to a background check and must be eligible to work in the United States without Visa sponsorship.”</sub> | Pittsburgh, PA | 🛂❌ no sponsor<br>🧭 data | Nov 16 |

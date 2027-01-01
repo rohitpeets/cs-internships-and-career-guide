@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1622 open · page 13 of 14 · updated 2026-12-31
+[⬅ Back to the main page](./) · 1615 open · page 13 of 14 · updated 2027-01-01
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="13" data-total="14">
 
@@ -40,12 +40,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Newrez | [2027 Summer Internship - Investor Reporting Data Systems](https://newrez.wd1.myworkdayjobs.com/NRZ/job/TX-Coppell/XMLNAME-2027-Summer-Internship---Investor-Reporting-Data-Systems_R10352)<br><sub>“Newrez does not consider visa sponsorship for early career prorgram opportunities.”</sub> | TX, Coppell | 🛂❌ no sponsor<br>🧭 data<br>⏳ 60+ days | Sep 1 |
-| Pella | [IT Infrastructure Intern - Summer 2027](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/253297) | Pella, IA | 🧭 IT<br>⏳ 60+ days | Sep 1 |
-| Pella Windows &amp; Doors | [IT Infrastructure Intern - Summer 2027](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Pella-Careers/job/253297) | Pella, IA | 🧭 IT<br>⏳ 60+ days | Sep 1 |
-| Tarrant Regional Water District | [Summer 2027 Infrastructure Engineering Intern \(T036\)](https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Infrastructure-Engineering-Intern--T036-_JR100218) | Fort Worth, TX | 🧭 IT<br>⏳ 60+ days | Sep 1 |
-| Vanguard | [College to Corporate IT Internship - Application Development \(TX\)](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/DallasFt-Worth-TX/College-to-Corporate-IT-Internship---Application-Development---TX-_181846)<br><sub>“Vanguard does not offer visa sponsorship for this role”</sub> | Dallas/Ft. Worth, TX | 🛂❌ no sponsor<br>🎓 3.2+ GPA<br>🧭 IT<br>⏳ 60+ days | Sep 1 |
-| Vermeer | [Embedded Software Engineer Internship Summer 2027](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---Corporate-Office/Embedded-Software-Engineer-Internship-Summer-2027_REQ-22165) | Pella, Iowa, USA - Corporate Office | 🧭 embedded<br>⏳ 60+ days | Sep 1 |
 | C3.ai | [Software Engineer - Intern \(Summer 2027\)](https://job-boards.greenhouse.io/c3ascend/jobs/8739036002) | Redwood City, CA | 🧭 software<br>⏳ 60+ days | Aug 31 |
 | Elanco | [Junior IT Engineer – Information Technology Intern \(Summer 2027\)](https://elanco.wd5.myworkdayjobs.com/External_Career/job/Indianapolis-IN/Junior-IT-Engineer---Information-Technology-Intern--Summer-2027-_R0026986-1) | Indianapolis, IN | 🧭 IT<br>⏳ 60+ days | Aug 31 |
 | HNTB | [Technology Intern - Summer 2027](https://hntb.wd5.myworkdayjobs.com/HNTB_University_Careers/job/Chicago-IL/Technology-Intern---Summer-2027_R-31400)<br><sub>“Visa sponsorship is not available for this position.”</sub> | Chicago, IL | 🛂❌ no sponsor<br>🧭 software<br>⏳ 60+ days | Aug 31 |
@@ -160,6 +154,12 @@
 | IMC | [Deep Learning Research Intern - Summer 2027 - New York](https://job-boards.eu.greenhouse.io/imc/jobs/4907430101)<br><sub>“Current university student pursuing a PhD, Master's or Bachelor's degree in Computer Science, Machine Learning, Artificial Intelligence, Mat…”</sub> | NY | 📅 grads 2027/2028<br>🧭 data<br>⏳ 60+ days | Jul 1 |
 | IMC | [Quantitative Research Intern \(BS/MS\) - Summer 2027](https://job-boards.eu.greenhouse.io/imc/jobs/4907399101)<br><sub>“Current university student graduating between September 2027 – July 2028 that is pursuing a Bachelor's or Master's degree in Mathematics, En…”</sub> | Chicago | 📅 grads 2027/2028<br>🧭 software<br>⏳ 60+ days | Jul 1 |
 | Mayo Clinic | [AI/ML Intern - Radiation Oncology](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/385703)<br><sub>“This vacancy is not eligible for sponsorship/we will not sponsor or transfer visas for this position.”</sub> | Rochester, MN | 🛂❌ no sponsor<br>🧭 data<br>⚠ unverified<br>⏳ 60+ days | Jun 25 |
+| Palantir Technologies | [Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial](https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3)<br><sub>“For USG: An active U.S. security clearance, or eligibility and willingness to obtain one, is required”</sub> | Chicago, IL | 🔒 clearance<br>🧭 software<br>⏳ 60+ days | Jun 24 |
+| Campbell's | [Agentic AI Engineer Co-Op](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---Remote/Agentic-AI-Engineer-Co-Op_Req-66015) | USA - Remote | 🔄 co-op<br>🧭 data<br>🌐 remote<br>⏳ 60+ days | Jun 16 |
+| Campbell's | [Business Analyst \(Co-op\), DA&amp;AI](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---Remote/Business-Analyst--Co-op---DA-AI_Req-65914) | USA - Remote | 🔄 co-op<br>🧭 data<br>🌐 remote<br>⏳ 60+ days | Jun 12 |
+| Campbell's | [Data Engineer - Operational Support \(Co-op\)](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---NJ---Camden/Data-Engineer---Operational-Support--Co-op-_Req-65842) | USA - NJ - Camden | 🔄 co-op<br>🧭 data<br>⏳ 60+ days | Jun 12 |
+| Campbell's | [Data Engineer – Agentic AI &amp; ML Ops \(Co-op\)](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---NJ---Camden/Data-Engineer---Agentic-AI---ML-Ops--Co-op-_Req-65843) | USA - NJ - Camden | 🔄 co-op<br>🧭 data<br>⏳ 60+ days | Jun 12 |
+| Campbell's | [Data Engineer, DA&amp;AI Co-Op](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---NJ---Camden/Data-Engineer--DA-AI-Co-Op_Req-65837) | USA - NJ - Camden | 🔄 co-op<br>🧭 data<br>⏳ 60+ days | Jun 12 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="13" data-total="14">
 

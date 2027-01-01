@@ -1,6 +1,6 @@
 # Government and defense
 
-[⬅ Back to the main page](./) · 200 open · page 2 of 2 · updated 2026-12-31
+[⬅ Back to the main page](./) · 195 open · page 2 of 2 · updated 2027-01-01
 
 <div class="pager-bar" markdown="1" data-stem="track-gov" data-page="2" data-total="2">
 
@@ -42,18 +42,13 @@ A posting is on this page if its title names government, a national lab or defen
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (172)
+## Internships (167)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Astranis | [Hardware Test Intern \(Winter 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4707012006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco | 🗽 citizens<br>🧭 hardware<br>⏳ 60+ days | Sep 22 |
-| Astranis | [Software Engineer Backend Intern \(Summer 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4705214006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco, CA | 🗽 citizens<br>🧭 software<br>⏳ 60+ days | Sep 22 |
-| Acron Aviation | [Software Engineer Intern - St. Pete Site](https://jobs.lever.co/acronaviation/19dbac7d-b4fb-4d21-9247-dc610bf55fed)<br><sub>“To comply with these requirements, applicants must qualify as a US Person.”</sub> | St Petersburg, FL | 🗽 citizens<br>🧭 software<br>⏳ 60+ days | Sep 18 |
-| Church &amp; Dwight | [AI Developer Co-op - Graduate Program \(9 Months\)](https://churchdwight.wd1.myworkdayjobs.com/chdcareers/job/USA-Ewing-NJ/AI-Developer-Co-op---Graduate-Program--9-Months-_R2026-15686)<br><sub>“· US work authorization required; candidates must be a U.S. citizen, permanent resident, or green card holder.”</sub> | USA, Ewing, NJ | 🗽 citizens<br>🔄 co-op<br>🧭 software<br>⚠ unverified<br>⏳ 60+ days | Sep 17 |
 | Honeywell | [Software Engineer Co-Op - Spring/Summer 2027](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158088)<br><sub>“Candidates must be authorized to legally work in the United States without current or future sponsorship requirements.”</sub> | Pittsford, NY | 🛂❌ no sponsor<br>🗽 citizens<br>🔄 co-op<br>🌱 spring<br>🧭 software<br>⏳ 60+ days | Sep 17 |
 | LLNL | [Data Science Institute Undergraduate Student Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990015289136-data-science-institute-undergraduate-student-intern-summer-2027)<br><sub>“Security Clearance”</sub> | Livermore, CA | 🔒 clearance<br>📅 grads 2027<br>🎓 3.0+ GPA<br>🧭 data<br>⏳ 60+ days | Sep 16 |
 | Oshkosh Corporation | [Supply Chain Intern - Data Analytics &amp; AI](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Hagerstown-Maryland-United-States/Supply-Chain-Intern---Data-Analytics---AI_R49953-1)<br><sub>“Applicants for these positions may need to be "U.S. Persons," as defined in these regulations.”</sub> | Hagerstown, MD | 🗽 citizens<br>🧭 data<br>⏳ 60+ days | Sep 16 |
-| Anduril Industries | [Winter 2027 Software Engineer Co-op](https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007)<br><sub>“Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required…”</sub> | Quincy, MA | 🗽 citizens<br>🔄 co-op<br>🧭 software<br>⏳ 60+ days | Sep 15 |
 | Penn State University | [Embedded Systems and Hardware Co-Op](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Warminster-PA/Embedded-Systems-and-Hardware-Co-Op_REQ_0000066566-2)<br><sub>“You will be subject to a government security investigation, and you must be a U.S. citizen to apply.”</sub> | Warminster, PA | 🗽 citizens<br>🔒 clearance<br>🔄 co-op<br>🧭 embedded<br>⏳ 60+ days | Sep 15 |
 | Xcimer Energy | [Summer 2027 Internship - Computational and Software Engineering](https://jobs.lever.co/xcimer/fee9965c-8040-4614-8fd1-10bddfe3b911)<br><sub>“Must be a U.S. citizen or national, U.S. permanent resident \(current Green Card holder\), or lawfully admitted into the U.S. as a refugee or…”</sub> | Denver, CO | 🗽 citizens<br>🧭 software<br>⏳ 60+ days | Sep 11 |
 | Saronic Technologies | [Enterprise Technology Intern - AI and Automation \(Summer 2027\)](https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1)<br><sub>“If this role is based in the United States, it requires access to export-controlled information or items that require “U.S. Person” status.”</sub> | Austin, TX | 🗽 citizens<br>🧭 data<br>⏳ 60+ days | Sep 9 |

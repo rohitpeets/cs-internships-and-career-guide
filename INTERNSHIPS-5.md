@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1622 open · page 5 of 14 · updated 2026-12-31
+[⬅ Back to the main page](./) · 1615 open · page 5 of 14 · updated 2027-01-01
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="5" data-total="14">
 
@@ -40,6 +40,7 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Jabil | [IT Programmer Analyst Intern](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/IT-Programmer-Analyst-Intern_J2472386) | Florence, KY | 🧭 IT | Nov 23 |
 | Legrand Slovenija | [IT/IS Intern](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1921) | Canonsburg, PA | 🧭 IT | Nov 23 |
 | Molina Healthcare | [Healthcare Quality Analytics Internship \(Michigan Health Plan\) – Summer 2027 \(Undergraduate\)](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2040141) | MI | 🎓 3.0+ GPA<br>🧭 data | Nov 23 |
 | Rockwell Automation | [Intern, Software Engineer](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-1)<br><sub>“We will not sponsor individuals for employment visas, now or in the future.”</sub> | Milwaukee, WI | 🛂❌ no sponsor<br>🧭 software | Nov 23 |
@@ -108,8 +109,8 @@
 | TruStage | [Information Technology - Quality Engineering Intern \(Hybrid\)](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Madison-WI/Information-Technology---Quality-Engineering-Intern--Hybrid-_R-012330) | Madison, WI | 🧭 IT | Nov 17 |
 | Acadian Asset Management | [Quantitative Investment Internship Program - Summer 2027](https://www.acadian-asset.com/careers/open-positions?gh_jid=4720681006) | Boston, MA | 🧭 software | — |
 | Acuity | [Finance AI Engineering Intern - Onsite](https://careers.acuityinc.com/job/Atlanta-Finance-AI-Engineering-Intern-Onsite-GA-30309/1434878900/) | Atlanta, GA | 🧭 data | — |
-| Aflac | [2027 Global Investments \(NY\) Business &amp; Analytics Intern](https://careers.aflac.com/job/New-York-City-2027-Global-Investments-%28NY%29-Business-&-Analytics-Intern-NY-10005/1443293800/) | New York, NY | 🧭 data | — |
-| Aflac | [2027 Global Investments \(NY\) Information Technology Intern](https://careers.aflac.com/job/New-York-City-2027-Global-Investments-%28NY%29-Information-Technology-Intern-NY-10005/1443293300/) | New York, NY | 🧭 IT | — |
+| Aflac | [2027 Global Investments \(NY\) Business &amp; Analytics Intern](https://careers.aflac.com/job/New-York-City-2027-Global-Investments-%28NY%29-Business-&-Analytics-Intern-NY-10005/1443293800/) | New York, NY | 🧭 data<br>⚠ unverified | — |
+| Aflac | [2027 Global Investments \(NY\) Information Technology Intern](https://careers.aflac.com/job/New-York-City-2027-Global-Investments-%28NY%29-Information-Technology-Intern-NY-10005/1443293300/) | New York, NY | 🧭 IT<br>⚠ unverified | — |
 | AGCO | [Embedded Software Engineering Intern - Summer 2027](https://careers.agcocorp.com/job/Hesston-Embedded-Software-Engineering-Intern-Summer-2027-KS-67062/1440993300/) | Hesston, KS | 🧭 embedded | — |
 | Airbus | [\#Discover I 2027 Aircrafts In-Service &amp; Components Data Management Internship](https://ag.wd3.myworkdayjobs.com/Airbus/job/Sevilla-Area/XMLNAME--Discover-I-2027-Aircrafts-In-Service---Components-Data-Management-Internship_JR10457878) | Sevilla Area | 🧭 data | Nov 16 |
 | Blizzard Entertainment | [Blizzard 2027 Summer Internships - Data Platform Engineering](https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Data-Platform-Engineering_R028358) | Irvine - Blizzard - Blizzard Way | 🧭 data<br>⚠ unverified | Nov 16 |
@@ -159,7 +160,6 @@
 | Toyota Research Institute | [Robotics Intern, Spatial Intelligence for Robotics](https://jobs.lever.co/tri/2d65fd58-00bb-49bc-b4db-e381df1ebd1e) | Cambridge, MA | 🧭 software | Nov 16 |
 | Toyota Research Institute | [Robotics Intern, World Models, Multimodal Sensing](https://jobs.lever.co/tri/c6569529-4b6b-4229-b2c9-f97467c26cd3) | Cambridge, MA | 🧭 software | Nov 16 |
 | Tucson Electric Power | [Student Intern, IT Energy Systems](https://tep.wd1.myworkdayjobs.com/TEP/job/Tucson-AZ---Irvington/Student-Intern--IT-Energy-Systems_JR450) | Tucson, AZ - Irvington | 🧭 IT | Nov 16 |
-| Zoetis | [IT/OT Security Intern](https://zoetis.wd5.myworkdayjobs.com/broadbean_external/job/Kalamazoo---Kilgore-Road/IT-OT-Security-Intern_JR00021980) | Kalamazoo - Kilgore Road | 🧭 security<br>⚠ unverified | Nov 16 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="5" data-total="14">
 

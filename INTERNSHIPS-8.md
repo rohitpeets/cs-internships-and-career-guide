@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1622 open · page 8 of 14 · updated 2026-12-31
+[⬅ Back to the main page](./) · 1615 open · page 8 of 14 · updated 2027-01-01
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="8" data-total="14">
 
@@ -40,7 +40,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Allegion | [Summer Intern - Software Systems Engineering](https://allegion.wd5.myworkdayjobs.com/careers/job/Golden-CO/Summer-Intern---Software-Systems-Engineering_JR37395-1)<br><sub>“The company does not intend to provide sponsorship for employment visa status \(e.g., H-1B, TN, etc.\) for this employment position.”</sub> | Golden, CO | 🛂❌ no sponsor<br>🧭 software<br>⚠ unverified<br>⏳ 60+ days | Oct 28 |
 | Allegion | [Summer Intern – Software Engineering – Quality Assurance](https://allegion.wd5.myworkdayjobs.com/careers/job/Golden-CO/Summer-Intern---Software-Engineering---Quality-Assurance_JR37472-1)<br><sub>“The company does not intend to provide sponsorship for employment visa status \(e.g., H-1B, TN, etc.\) for this employment position.”</sub> | Golden, CO | 🛂❌ no sponsor<br>🧭 software<br>⏳ 60+ days | Oct 28 |
 | Federal Home Loan Bank of Indianapolis | [MPP Data Analytics Intern](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/MPP-Data-Analytics-Intern_R641) | Indianapolis | 🧭 data<br>⏳ 60+ days | Oct 28 |
 | Federal Home Loan Bank of Indianapolis | [Network Engineer Intern](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Network-Engineer-Intern_R630) | Indianapolis | 🧭 IT<br>⏳ 60+ days | Oct 28 |
@@ -160,6 +159,7 @@
 | DriveWealth | [AI Consulting Associate Program \(AI CAP\) Engineering Intern, Summer 2027](https://boards.greenhouse.io/drivewealth/jobs/8039350003?gh_jid=8039350003)<br><sub>“Applicants must be authorized to work for any employer in the U.S. DriveWealth is unable to sponsor an employment Visa at this time.”</sub> | Office - Chicago; Office - NYC | 🛂❌ no sponsor<br>🧭 data<br>⚠ unverified<br>⏳ 60+ days | Oct 20 |
 | DriveWealth | [AI Consulting Associate Program \(AI CAP\) Product Owner Intern, Summer 2027](https://boards.greenhouse.io/drivewealth/jobs/8038087003?gh_jid=8038087003)<br><sub>“Applicants must be authorized to work for any employer in the U.S. DriveWealth is unable to sponsor an employment Visa at this time.”</sub> | Office - Chicago; Office - NYC | 🛂❌ no sponsor<br>🧭 data<br>⚠ unverified<br>⏳ 60+ days | Oct 20 |
 | Greystone | [Salesforce Developer Intern - Summer 2027](https://greyco.wd108.myworkdayjobs.com/GTI/job/New-York-NY/Summer-2027---Salesforce-Developer-Intern_JR0000144) | New York, NY | 🧭 software<br>⏳ 60+ days | Oct 20 |
+| Heidelberg Materials | [IT Intern](https://heidelbergmaterials.wd3.myworkdayjobs.com/Global_HM_Career_Site/job/Irving-TX/IT-Intern_JR10019234) | Irving, TX | 🧭 IT<br>⏳ 60+ days | Oct 20 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="8" data-total="14">
 

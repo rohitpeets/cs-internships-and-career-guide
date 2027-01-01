@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1622 open · page 7 of 14 · updated 2026-12-31
+[⬅ Back to the main page](./) · 1615 open · page 7 of 14 · updated 2027-01-01
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="7" data-total="14">
 
@@ -40,7 +40,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Legrand Slovenija | [Firmware Engineering Intern](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1809) | Reno, NV | 🧭 embedded | Nov 5 |
 | NBCUniversal | [NBC Sports Bay Area &amp; California - Programming Intern - Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000159947792-nbc-sports-bay-area-california-programming-intern-summer-2027)<br><sub>“Must be presently authorized to work for any employer in the United States and must not require work visa sponsorship from NBCUniversal now…”</sub> | San Francisco, CA | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🧭 software | Nov 5 |
 | Neogen Corporation | [MFG Internship - Clean-Trace Launch Performance Characterization and Technical Support](https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Lansing-MI/MFG-Internship---Clean-Trace-Launch-Performance-Characterization-and-Technical-Support_REQ-11227) | Lansing, MI | 🧭 IT<br>⚠ unverified | Nov 5 |
 | Novacore | [Business Analytics Intern](https://nsminc.wd1.myworkdayjobs.com/Novacore_Careers/job/Conshohocken-PA/Business-Analytics-Intern_JR-000105) | Conshohocken-PA | 🧭 data | Nov 5 |
@@ -103,8 +102,8 @@
 | KLA | [Software Engineer \(AI/ML\) Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125-1) | Austin, TX | 🧭 data | Nov 2 |
 | Novacore | [IT/Security Intern](https://nsminc.wd1.myworkdayjobs.com/Novacore_Careers/job/Conshohocken-PA/IT-Security-Intern_JR-000102) | Conshohocken-PA | 🧭 security | Nov 2 |
 | RTX | [Software Engineer Co-op \(Summer/Fall 2027\) - Onsite](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/Software-Engineer-Co-op--Summer-Fall-2027----Onsite_01871347)<br><sub>“U.S. Citizen, U.S. Person, or Immigration Status Requirements: This job requires a U.S. Person.”</sub> | US-IA-CEDAR RAPIDS-182 \~ 1100 Cimmie Ave Ne \~… | 🗽 citizens<br>🔄 co-op<br>🍂 fall<br>🧭 software | Nov 2 |
-| SAP IT Business Systeme | [SAP Concur iXp Intern - Data Strategy](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000159154348-sap-concur-ixp-intern-data-strategy) | Bellevue, WA | 🧭 data | Nov 2 |
-| SAP IT Business Systeme | [SAP iXp Intern - Data Analytics](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000159206645-sap-ixp-intern-data-analytics) | Newtown Square, PA | 🧭 data | Nov 2 |
+| SAP IT Business Systeme | [SAP Concur iXp Intern - Data Strategy](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000159154348-sap-concur-ixp-intern-data-strategy) | Bellevue, WA | 🧭 data<br>⚠ unverified | Nov 2 |
+| SAP IT Business Systeme | [SAP iXp Intern - Data Analytics](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000159206645-sap-ixp-intern-data-analytics) | Newtown Square, PA | 🧭 data<br>⚠ unverified | Nov 2 |
 | Trace3 | [Workplace AI Intern](https://job-boards.greenhouse.io/trace3/jobs/8274799?gh_jid=8274799)<br><sub>“Enrollment in the Junior or Senior year of an undergraduate program, at an accredited college or university or Masters program”</sub> | Detroit, MI | 📅 grads 2027/2028<br>🎓 3.0+ GPA<br>🧭 data | Nov 2 |
 | Valmont Industries, Inc | [Embedded Systems Engineering Intern](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Valley-NE/Embedded-Systems-Engineering-Intern_R29223) | Valley NE | 🧭 embedded | Nov 2 |
 | Veterinary Emergency Group \(VEG\) | [Intern IT Support Specialist I - White Plains, NY](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6233349004?gh_jid=6233349004) | VEG Headquarters, White Plains, NY | 🧭 IT | Nov 2 |
@@ -112,7 +111,7 @@
 | Zoox | [Hardware Engineer Intern, Vehicle Development \[Summer 2027\]](https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62)<br><sub>“Expected to graduate between Fall 2027 and Summer 2028, and enrolled at an accredited college or university throughout the internship”</sub> | Foster City, CA | 📅 grads 2027/2028<br>🧭 hardware | Nov 2 |
 | Zoox | [Hardware Engineer Intern, Vehicle Systems \[Summer 2027\]](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b)<br><sub>“Expected to graduate between Fall 2027 and Summer 2028, and enrolled at an accredited college or university throughout the internship”</sub> | Foster City, CA | 📅 grads 2027/2028<br>🧭 hardware | Nov 2 |
 | Zoox | [Information Technology &amp; Applications Intern \[Summer 2027\]](https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558)<br><sub>“Expected to graduate between Fall 2027 and Summer 2028, and enrolled at an accredited college or university throughout the internship”</sub> | Foster City, CA | 📅 grads 2027/2028<br>🧭 IT | Nov 2 |
-| Splish Splash Water Park | [Adventureland Park - IT Support Intern](https://hfecorp.wd503.myworkdayjobs.com/palace_jobs/job/Adventureland-3200-Adventureland-drive-Altoona--IA-50009-United-States-of-America/Adventureland-Park---IT-Support-Intern_JR107889) | Adventureland, 3200 Adventureland drive, Alto… | 🧭 IT | Nov 1 |
+| Splish Splash Water Park | [Adventureland Park - IT Support Intern](https://hfecorp.wd503.myworkdayjobs.com/palace_jobs/job/Adventureland-3200-Adventureland-drive-Altoona--IA-50009-United-States-of-America/Adventureland-Park---IT-Support-Intern_JR107889) | Adventureland, 3200 Adventureland drive, Alto… | 🧭 IT<br>⏳ 60+ days | Nov 1 |
 | Firework | [Data Engineer Intern](https://jobs.lever.co/fireworkhq/36722fbd-2705-4beb-83aa-1884068eaa09) | San Mateo, CA | 🧭 data<br>⏳ 60+ days | Oct 31 |
 | Tevora | [Cybersecurity Internship Summer 2027 - Enterprise Risk Management](https://jobs.lever.co/tevora/fb3b174b-07ac-410d-9c44-53c70793635c) | Irvine, CA | 🧭 security<br>⏳ 60+ days | Oct 31 |
 | Tevora | [Cybersecurity Internship Summer 2027 - Healthcare](https://jobs.lever.co/tevora/a18eeda5-4b39-4e8f-b3b3-e4d80e3601b0) | Irvine, CA | 🧭 security<br>⏳ 60+ days | Oct 31 |
@@ -160,6 +159,7 @@
 | Venerable | [IT Internship - Summer 2027](https://venerable.wd5.myworkdayjobs.com/venerablecareers/job/PA-West-Chester---Dunwoody-Dr/IT-Internship---Summer-2027_REQ778) | PA-West Chester - Dunwoody Dr | 🎓 3.5+ GPA<br>🧭 IT<br>⏳ 60+ days | Oct 29 |
 | Vestmark Internship Program | [Cloud Engineer Co-op](https://job-boards.greenhouse.io/internrecruiting/jobs/8310712) | Wakefield, MA \(Hybrid\) | 🔄 co-op<br>🧭 IT<br>⏳ 60+ days | Oct 29 |
 | Walmart | [R-2690844 \(USA\) Corporate Intern: Market Strategy Data Science Intern](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Always-AR-Bentonville-Home-Office/R-2690844--USA--Corporate-Intern---Market-Strategy-Data-Science-Intern_R-2690844) | \(USA\) Always AR Bentonville Home Office | 🧭 data<br>⏳ 60+ days | Oct 29 |
+| Allegion | [Summer Intern - Software Systems Engineering](https://allegion.wd5.myworkdayjobs.com/careers/job/Golden-CO/Summer-Intern---Software-Systems-Engineering_JR37395-1)<br><sub>“The company does not intend to provide sponsorship for employment visa status \(e.g., H-1B, TN, etc.\) for this employment position.”</sub> | Golden, CO | 🛂❌ no sponsor<br>🧭 software<br>⚠ unverified<br>⏳ 60+ days | Oct 28 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="7" data-total="14">
 

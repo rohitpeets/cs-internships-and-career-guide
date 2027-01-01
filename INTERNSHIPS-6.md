@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1622 open · page 6 of 14 · updated 2026-12-31
+[⬅ Back to the main page](./) · 1615 open · page 6 of 14 · updated 2027-01-01
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="6" data-total="14">
 
@@ -40,6 +40,7 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Zoetis | [IT/OT Security Intern](https://zoetis.wd5.myworkdayjobs.com/broadbean_external/job/Kalamazoo---Kilgore-Road/IT-OT-Security-Intern_JR00021980) | Kalamazoo - Kilgore Road | 🧭 security<br>⚠ unverified | Nov 16 |
 | Amazon | [Data Center Infrastructure Engineer Intern, Summer 2027 - East](https://www.amazon.jobs/en/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east) | Herndon, VA | 🧭 IT | Nov 14 |
 | Amazon | [Data Center Infrastructure Engineer Intern, Summer 2027 - West Coast](https://www.amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast) | Umatilla, OR | 🧭 IT | Nov 14 |
 | PTC | [Onshape Software Engineer Intern \(Summer 2027\)](https://ptc.wd1.myworkdayjobs.com/PTC/job/Boston-MA-USA/Software-Engineer-Intern--Summer-2027-_JR112943)<br><sub>“Applicants must be authorized to work in the United States without requiring current or future sponsorship from PTC .”</sub> | Boston, MA | 🛂❌ no sponsor<br>🧭 software | Nov 14 |
@@ -113,10 +114,9 @@
 | National Information Solutions Cooperative \(NISC\) | [Intern - Test Automation](https://job-boards.greenhouse.io/nisc/jobs/8372340)<br><sub>“Junior or Senior pursuing bachelor's degree in a computer science related field”</sub> | Lake Saint Louis, MO | 📅 grads 2027/2028<br>🧭 software | Nov 10 |
 | Palantir Technologies | [Software Engineer, Internship - Connectivity Platform and Product](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e)<br><sub>“Must be planning on graduating in 2028.”</sub> | Denver, CO | 📅 grads 2028<br>🧭 software | Nov 10 |
 | REGENT | [Embedded Software Engineering Intern \(Summer\)](https://jobs.ashbyhq.com/REGENT/9f25824f-486e-4d3a-b444-116b474619d7) | North Kingstown, RI | 🧭 embedded | Nov 10 |
-| REGENT | [Mission Software Engineering Intern \(Summer\)](https://jobs.ashbyhq.com/REGENT/1da518a0-9030-48d1-a58c-15d1f88f0eaa) | North Kingstown, RI | 🧭 software | Nov 10 |
+| REGENT | [Mission Software Engineering Intern \(Summer\)](https://jobs.ashbyhq.com/REGENT/1da518a0-9030-48d1-a58c-15d1f88f0eaa) | North Kingstown, RI | 🧭 software<br>⚠ unverified | Nov 10 |
 | Salesforce | [Summer 2027 Intern - AI Research Incubator](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Foundry-Incubation_JR366655) | California - Palo Alto | 🧭 data | Nov 10 |
 | SAP IT Business Systeme | [SAP iXp Intern - Full-Stack Software Engineer](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000160967354-sap-ixp-intern-full-stack-software-engineer) | Palo Alto, CA | 🧭 software | Nov 10 |
-| Skydio | [Hardware In Loop \(HIL\) Software Engineer Intern - Winter 2027](https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded)<br><sub>“An ideal intern candidate is a junior, senior, or MS-level college student with industry experience developing test infrastructure with fami…”</sub> | San Mateo, CA | 📅 grads 2027/2028<br>🧭 hardware | Nov 10 |
 | Skydio | [Middleware Software Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/c85af510-9fe4-4167-a914-c3ab344bef03)<br><sub>“- A junior, senior, or MS-level student, preferably having taken Computer Systems classes.”</sub> | San Mateo, CA | 📅 grads 2027/2028<br>🧭 software | Nov 10 |
 | The Hartford | [Data Science Intern - Summer 2027](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Data-Science-Intern---Summer-2027_R2627114)<br><sub>“Must be authorized to work in the United States without sponsorship now, or in the future”</sub> | Hartford, CT | 🛂❌ no sponsor<br>🧭 data<br>⚠ unverified | Nov 10 |
 | Toyota Research Institute | [Human-Centered AI Research Intern, Causal Reasoning Models \(Summer 2027\)](https://jobs.lever.co/tri/be41a03c-460e-4ff7-b817-f012aa1c4b37) | Los Altos, CA | 🧭 data | Nov 10 |
@@ -139,7 +139,6 @@
 | Toyota Research Institute | [Robotics Intern, Teleoperation and Spatial Computing](https://jobs.lever.co/tri/4ea8d663-1060-4c55-aede-91fd8f945871) | Cambridge, MA | 🧭 software | Nov 9 |
 | USAFacts | [Data Storytelling Intern](https://job-boards.greenhouse.io/usafacts/jobs/4486674009)<br><sub>“Currently in your Junior year of undergraduate study \(graduating winter 2027 or spring 2028\)”</sub> | Bellevue, WA | 📅 grads 2027/2028<br>🧭 data | Nov 9 |
 | Veterans United Home Loans | [Intern - Software Engineer - Summer 2027](https://veteransunited.wd1.myworkdayjobs.com/VUHL/job/Remote-MO/Intern---Software-Engineer---Summer-2027_R6249) | Remote MO | 🧭 software<br>🌐 remote<br>⚠ unverified | Nov 9 |
-| Astranis | [Embedded Software Developer, Network/Payload Intern \(Winter 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4704571006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco | 🗽 citizens<br>🧭 embedded | Nov 6 |
 | Booz Allen | [Systems Administrator - Summer Intern](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Annapolis-Junction-MD/Systems-Administrator---Summer-Intern_R0252406)<br><sub>“Ability to obtain a TS/SCI clearance with a polygraph”</sub> | Annapolis Junction, MD | 🔒 ts/sci + poly<br>🧭 IT | Nov 6 |
 | CACI International | [AI/ML Engineering Co-op - Spring 2027](https://caci.wd1.myworkdayjobs.com/External/job/King-of-Prussia-PA-US/AI-ML-Engineering-Co-op---Spring-2027_334662-1)<br><sub>“Must be legally authorized to work in the United States without the need for employer sponsorship, now or at any time in the future”</sub> | King of Prussia, PA | 🛂❌ no sponsor<br>🔄 co-op<br>🌱 spring<br>🧭 data | Nov 6 |
 | CACI International | [Software Engineering Co-op - Spring 2027](https://caci.wd1.myworkdayjobs.com/External/job/King-of-Prussia-PA-US/Software-Engineering-Co-op---Spring-2027_334665)<br><sub>“Must be legally authorized to work in the United States without the need for employer sponsorship, now or at any time in the future”</sub> | King of Prussia, PA | 🛂❌ no sponsor<br>🔄 co-op<br>🌱 spring<br>🧭 software | Nov 6 |
@@ -160,6 +159,7 @@
 | Cadence Design Systems | [IT Internship \(Techstop Support\)](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/IT-Internship--Techstop-Support-_R57021-3) | SAN JOSE | 🧭 IT | Nov 5 |
 | Carlisle | [IT Vendor Management Intern - CCM](https://jobs.smartrecruiters.com/Carlisle/3743990016653106-it-vendor-management-intern-ccm) | Scottsdale, AZ | 🧭 IT<br>⚠ unverified | Nov 5 |
 | Hearst | [Software Engineering Intern](https://job-boards.greenhouse.io/hearst/jobs/4466334009) | Carmel, IN | 🎓 3.4+ GPA<br>🧭 software | Nov 5 |
+| Legrand Slovenija | [Firmware Engineering Intern](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1809) | Reno, NV | 🧭 embedded | Nov 5 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="6" data-total="14">
 

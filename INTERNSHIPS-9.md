@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1622 open · page 9 of 14 · updated 2026-12-31
+[⬅ Back to the main page](./) · 1615 open · page 9 of 14 · updated 2027-01-01
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="9" data-total="14">
 
@@ -40,7 +40,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Heidelberg Materials | [IT Intern](https://heidelbergmaterials.wd3.myworkdayjobs.com/Global_HM_Career_Site/job/Irving-TX/IT-Intern_JR10019234) | Irving, TX | 🧭 IT<br>⏳ 60+ days | Oct 20 |
 | Hewlett Packard Enterprise | [Embedded Software Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Roseville-California-United-States-of-America/Embedded-Software-Engineering-Intern_1214088) | Roseville, CA | 🧭 embedded<br>⏳ 60+ days | Oct 20 |
 | Humble Robotics | [Embedded Software Engineer, 2027 Internship](https://jobs.lever.co/humble-robotics/8d1fb5d7-9b07-4fac-8c39-e395dca7f2b3) | San Francisco | 🧭 embedded<br>⏳ 60+ days | Oct 20 |
 | Micron Technology | [Intern - Semiconductor Global Category Supplier Management](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Semiconductor-Global-Category-Supplier-Management_JR114763) | San Jose, CA | 🧭 hardware<br>⏳ 60+ days | Oct 20 |
@@ -160,6 +159,7 @@
 | Nissan Motor Corporation | [EA &amp; Cloud Intern - Summer 2027 - Franklin, TN](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/EA---Cloud-Intern---Summer-2027---Franklin--TN_R00214214) | Franklin, Tennessee - | 🎓 3.0+ GPA<br>🧭 IT<br>⏳ 60+ days | Oct 9 |
 | Wintrust Financial Corporation | [Wintrust 2027 Summer Internship: Information Technology](https://wintrust.wd1.myworkdayjobs.com/Search/job/Rosemont-IL/Wintrust-2027-Summer-Internship--Information-Technology_261943)<br><sub>“Due to the high volume of applicants we receive, we do not offer immigration sponsorship \(including OPT and CPT\) for this program.”</sub> | Rosemont, IL | 🛂❌ no sponsor<br>🚫 no CPT/OPT<br>🎓 3.0+ GPA<br>🧭 IT<br>⚠ unverified<br>⏳ 60+ days | Oct 9 |
 | Baird | [Internship – Quality Assurance Automation Engineer \(Year-Round\)](https://wd1.myworkdaysite.com/recruiting/baird/Careers/job/WI-Milwaukee/Internship---Quality-Assurance-Automation-Engineer--Year-Round-_R20261143-1) | WI-Milwaukee | 🧭 software<br>⏳ 60+ days | Oct 8 |
+| Blue Cross Blue Shield of Michigan | [2027 Summer Intern - Service Analytics &amp; Insights](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14781) | Detroit, MI | 🎓 3.0+ GPA<br>🧭 data<br>⏳ 60+ days | Oct 8 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="9" data-total="14">
 

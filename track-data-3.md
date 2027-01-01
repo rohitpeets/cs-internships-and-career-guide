@@ -1,6 +1,6 @@
 # Data and ML
 
-[⬅ Back to the main page](./) · 515 open · page 3 of 5 · updated 2026-12-31
+[⬅ Back to the main page](./) · 514 open · page 3 of 5 · updated 2027-01-01
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="3" data-total="5">
 
@@ -42,7 +42,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (508)
+## Internships (507)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
@@ -106,8 +106,8 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Vizient | [2027 Summer Internship - Strategy Analytics Project](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Strategy-Analytics-Project_36009R) | Chicago, IL 60607 | 🧭 data<br>⚠ unverified | Nov 3 |
 | David Yurman | [Strategic Analytics Intern](https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers/job/New-York-NY/Strategic-Analytics-Intern_R-101176) | New York, NY | 🧭 data<br>⚠ unverified | Nov 2 |
 | KLA | [Software Engineer \(AI/ML\) Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125-1) | Austin, TX | 🧭 data | Nov 2 |
-| SAP IT Business Systeme | [SAP Concur iXp Intern - Data Strategy](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000159154348-sap-concur-ixp-intern-data-strategy) | Bellevue, WA | 🧭 data | Nov 2 |
-| SAP IT Business Systeme | [SAP iXp Intern - Data Analytics](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000159206645-sap-ixp-intern-data-analytics) | Newtown Square, PA | 🧭 data | Nov 2 |
+| SAP IT Business Systeme | [SAP Concur iXp Intern - Data Strategy](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000159154348-sap-concur-ixp-intern-data-strategy) | Bellevue, WA | 🧭 data<br>⚠ unverified | Nov 2 |
+| SAP IT Business Systeme | [SAP iXp Intern - Data Analytics](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000159206645-sap-ixp-intern-data-analytics) | Newtown Square, PA | 🧭 data<br>⚠ unverified | Nov 2 |
 | Trace3 | [Workplace AI Intern](https://job-boards.greenhouse.io/trace3/jobs/8274799?gh_jid=8274799)<br><sub>“Enrollment in the Junior or Senior year of an undergraduate program, at an accredited college or university or Masters program”</sub> | Detroit, MI | 📅 grads 2027/2028<br>🎓 3.0+ GPA<br>🧭 data | Nov 2 |
 | Firework | [Data Engineer Intern](https://jobs.lever.co/fireworkhq/36722fbd-2705-4beb-83aa-1884068eaa09) | San Mateo, CA | 🧭 data<br>⏳ 60+ days | Oct 31 |
 | Amazon | [Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027](https://www.amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027)<br><sub>“- Expected degree conferral date between October 2027 – September 2029”</sub> | Seattle, WA | 📅 grads 2027/2028/2029<br>🧭 data<br>⏳ 60+ days | Oct 30 |

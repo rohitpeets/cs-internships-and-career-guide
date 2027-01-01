@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1622 open · page 11 of 14 · updated 2026-12-31
+[⬅ Back to the main page](./) · 1615 open · page 11 of 14 · updated 2027-01-01
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="11" data-total="14">
 
@@ -40,7 +40,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Oceaneering | [CyberSecurity SOC Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11594) | Houston, TX | 🎓 3.0+ GPA<br>🧭 security<br>⏳ 60+ days | Sep 29 |
 | RF-SMART | [Service Delivery Intern \(IT Helpdesk\) - Summer 2027](https://job-boards.greenhouse.io/rfsmart/jobs/5425409008)<br><sub>“Employer does not sponsor applicants for employment visa status \(e.g. H-1B visa status\).”</sub> | Jacksonville, FL | 🛂❌ no sponsor<br>🧭 IT<br>⏳ 60+ days | Sep 29 |
 | RosaicLabs | [Software Engineering - Intern](https://jobs.lever.co/rosaiclabs/740b53d3-dd36-41fb-b49c-ab7f97505aa8) | Santa Clara, CA | 🧭 software<br>⏳ 60+ days | Sep 29 |
 | SouthState Bank | [Summer 2027 IT Business Office Intern \(Columbia-Hybrid\)](https://southstatebank.wd5.myworkdayjobs.com/External/job/Columbia-Gervais/Summer-2027-IT-Business-Office-Intern--Columbia-Hybrid-_R-06296) | Columbia Gervais | 🧭 IT<br>⏳ 60+ days | Sep 29 |
@@ -87,7 +86,6 @@
 | Synchrony | [UConn Stamford Digital Technology Center Intern - Summer 2027](https://synchronyfinancial.wd5.myworkdayjobs.com/University/job/Stamford-Hub/UConn-Stamford-Digital-Technology-Center-Intern---Summer-2027_2602661)<br><sub>“We will not sponsor individuals for employment visas, now or in the future, for this job opening.”</sub> | Stamford Hub | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🧭 software<br>⏳ 60+ days | Sep 24 |
 | Voloridge Investment Management | [Quantitative Trading Intern 2027](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4405530009) | Jupiter, FL | 🧭 software<br>⏳ 60+ days | Sep 24 |
 | Astranis | [FPGA Intern \(Summer 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4704805006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco | 🗽 citizens<br>🧭 hardware<br>⏳ 60+ days | Sep 23 |
-| Astranis | [FPGA Intern \(Winter 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4704803006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco | 🗽 citizens<br>🧭 hardware<br>⏳ 60+ days | Sep 23 |
 | Bracket Bot Inc | [Robotics Engineering Intern](https://jobs.ashbyhq.com/bracket-bot/aecb5cb3-a96b-4ba8-863d-a1ad45414086) | San Francisco | 🧭 software<br>⏳ 60+ days | Sep 23 |
 | Clearwater Analytics | [Data Management &amp; Reporting Intern](https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Data-Management---Reporting-Intern_R12095) | Office - NY | 🧭 data<br>⏳ 60+ days | Sep 23 |
 | General Motors | [2027 Summer Intern - Digital Product: Software Engineering](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Product--Software-Engineering_JR-202620546) | Warren, MI | 🧭 software<br>⏳ 60+ days | Sep 23 |
@@ -99,8 +97,6 @@
 | ZipRecruiter | [Software Engineer - Intern](https://job-boards.greenhouse.io/ziprecruiter/jobs/8180455)<br><sub>“Currently enrolled in a full-time, Computer Science degree-seeking program or related technical field with an expected graduation date betwe…”</sub> | Santa Monica, CA | 📅 grads 2027/2028<br>🧭 software<br>⏳ 60+ days | Sep 23 |
 | Amazon | [Security Engineer Internship – 2027 \(US\)](https://www.amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us) | Seattle, WA | 🧭 security<br>⏳ 60+ days | Sep 22 |
 | Astranis | [Flight Software Intern \(Summer 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4704598006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco | 🗽 citizens<br>🧭 software<br>⏳ 60+ days | Sep 22 |
-| Astranis | [Flight Software Intern \(Winter 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4704595006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco | 🗽 citizens<br>🧭 software<br>⏳ 60+ days | Sep 22 |
-| Astranis | [Hardware Test Intern \(Winter 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4707012006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco | 🗽 citizens<br>🧭 hardware<br>⏳ 60+ days | Sep 22 |
 | Astranis | [Software Engineer Backend Intern \(Summer 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4705214006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco, CA | 🗽 citizens<br>🧭 software<br>⏳ 60+ days | Sep 22 |
 | Bracco Medical Technologies | [Product Security Engineering Intern](https://bracco.wd103.myworkdayjobs.com/BraccoCareers/job/USA-Eden-Prairie-Minnesota-55344/Product-Security-Engineering-Intern_JR100318) | USA, Eden Prairie, Minnesota, 55344 | 🧭 security<br>⏳ 60+ days | Sep 22 |
 | Exol | [Co-op- Hardware Engineer](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976) | USA Wilmington, MA - ITC | 🔄 co-op<br>🧭 hardware<br>⏳ 60+ days | Sep 22 |
@@ -151,15 +147,19 @@
 | NCR Atleos | [Data Science Intern](https://ncratleos.wd1.myworkdayjobs.com/ext_contractors/job/ATLANTA-GA-USA/Data-Science-Intern_R1154686-1) | ATLANTA, GA | 🧭 data<br>⏳ 60+ days | Sep 16 |
 | NCR Atleos | [Technology Intern](https://ncratleos.wd1.myworkdayjobs.com/ext_contractors/job/ATLANTA-GA-USA/Technology-Intern_R1154684-1) | ATLANTA, GA | 🧭 software<br>⏳ 60+ days | Sep 16 |
 | Oshkosh Corporation | [Supply Chain Intern - Data Analytics &amp; AI](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Hagerstown-Maryland-United-States/Supply-Chain-Intern---Data-Analytics---AI_R49953-1)<br><sub>“Applicants for these positions may need to be "U.S. Persons," as defined in these regulations.”</sub> | Hagerstown, MD | 🗽 citizens<br>🧭 data<br>⏳ 60+ days | Sep 16 |
-| Toyota Research Institute | [Human-Centered AI Research Intern, Causal Reasoning Models \(Winter 2027\)](https://jobs.lever.co/tri/6433edb6-76be-409f-9a73-9b9d9c207f9f) | Los Altos, CA | 🧭 data<br>⏳ 60+ days | Sep 16 |
 | Analog Devices | [Embedded Software Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Embedded-Software-Engineer-Intern_R266132) | US, MA, Wilmington | 🧭 embedded<br>⚠ unverified<br>⏳ 60+ days | Sep 15 |
-| Anduril Industries | [Winter 2027 Software Engineer Co-op](https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007)<br><sub>“Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required…”</sub> | Quincy, MA | 🗽 citizens<br>🔄 co-op<br>🧭 software<br>⏳ 60+ days | Sep 15 |
 | Aspen Technology | [Data Science Intern - Summer 2027 - Bedford, MA](https://aspentech.wd5.myworkdayjobs.com/AspenTech/job/Bedford-Massachusetts/Data-Science-Intern---Summer-2027---Bedford--MA_R9459)<br><sub>“Individuals with temporary visas such as E, F-1\(including those with OPT or CPT\) , H-1, H-2, L-1, B, J or TN, or who need sponsorship for wo…”</sub> | Bedford, MA | 🛂❌ no sponsor<br>🧭 data<br>⏳ 60+ days | Sep 15 |
 | Bracco Medical Technologies | [Firmware Engineering Co-op](https://bracco.wd103.myworkdayjobs.com/BraccoCareers/job/USA-Eden-Prairie-Minnesota-55344/Firmware-Engineering-Co-op_JR100324) | USA, Eden Prairie, Minnesota, 55344 | 🔄 co-op<br>🧭 embedded<br>⏳ 60+ days | Sep 15 |
 | Clearwater Analytics | [Quant Developer Intern](https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Quant-Developer-Intern_R12182) | Office - NY | 🧭 software<br>⏳ 60+ days | Sep 15 |
 | Dallas Fort Worth International Airport | [2027 Undergraduate Internship - Geospatial Data](https://dfwairport.wd5.myworkdayjobs.com/External/job/DFW-Intl-Airport-Board/XMLNAME-2027-Undergraduate-Internship---Geospatial-Data_JR102119-1)<br><sub>“However, we are not able to sponsor visas for this position at this time.”</sub> | DFW Intl. Airport Board | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🧭 data<br>⏳ 60+ days | Sep 15 |
 | Dallas Fort Worth International Airport | [2027 Undergraduate Internship - Infrastructure Engineering](https://dfwairport.wd5.myworkdayjobs.com/External/job/Airport-Headquarters/XMLNAME-2027-Undergraduate-Internship---Infrastructure-Engineering_JR102112)<br><sub>“However, we are not able to sponsor visas for this position at this time.”</sub> | Airport Headquarters | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🧭 IT<br>⏳ 60+ days | Sep 15 |
 | Hilcorp | [I-26135 - Information Technology Intern - Summer 2027](https://hec.wd5.myworkdayjobs.com/CollegeRecruiting/job/Houston-TX/I-26135---Information-Technology-Intern---Summer-2027_R006420-2) | Houston, TX | 🧭 IT<br>⏳ 60+ days | Sep 15 |
+| Inmar Intelligence | [Software Engineering Internships, Summer 2027](https://inmar.wd1.myworkdayjobs.com/inmarcareers/job/Headquarters-Winston-Salem-NC/Software-Engineering-Internships--Summer-2027_JY2627638)<br><sub>“Candidates must have authorization to work in the U.S. without the need for employer sponsorship now or in the future.”</sub> | Headquarters, Winston Salem, NC | 🛂❌ no sponsor<br>🧭 software<br>⏳ 60+ days | Sep 15 |
+| Navy Federal | [Summer Associate Internship \(Product Security Engineer\)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32619) | Vienna, VA | 🧭 security<br>⚠ unverified<br>⏳ 60+ days | Sep 15 |
+| Navy Federal Credit Union | [Summer Associate Internship \(Product Security Engineer\)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32619) | Vienna, VA | 🧭 security<br>⚠ unverified<br>⏳ 60+ days | Sep 15 |
+| NJM Insurance Group | [IT QA Automation Intern](https://njm.wd1.myworkdayjobs.com/njm/job/NJM---Trenton/IT-QA-Automation-Intern_R2008283) | NJM - Trenton | 🎓 3.0+ GPA<br>🧭 IT<br>⚠ unverified<br>⏳ 60+ days | Sep 15 |
+| NJM Insurance Group | [IT Workstation Support Intern](https://njm.wd1.myworkdayjobs.com/njm/job/NJM---Trenton/IT-Workstation-Support--Intern_R2008273) | NJM - Trenton | 🎓 3.0+ GPA<br>🧭 IT<br>⚠ unverified<br>⏳ 60+ days | Sep 15 |
+| NOV | [Software Engineering Intern](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/44449) | Houston, TX | 🧭 software<br>⏳ 60+ days | Sep 15 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="11" data-total="14">
 

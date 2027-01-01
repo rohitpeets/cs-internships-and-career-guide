@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1622 open · page 2 of 14 · updated 2026-12-31
+[⬅ Back to the main page](./) · 1615 open · page 2 of 14 · updated 2027-01-01
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="2" data-total="14">
 
@@ -40,6 +40,7 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
+| Idaho National Laboratory | [Cybersecurity Awareness Program Intern - Summer 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2502) | Idaho Falls, ID | 🎓 3.0+ GPA<br>🧭 security | Dec 18 |
 | Leidos | [Network Orchestration and Analytics Engineering Intern](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Network-Orchestration-and-Analytics-Engineering-Intern_R-00198788)<br><sub>“U.S. citizenship required.”</sub> | 6314 Remote/Teleworker | 🗽 citizens<br>🔒 secret<br>🧭 data<br>🌐 remote | Dec 18 |
 | Micron Technology | [Intern - SSD Firmware](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR120703) | San Jose, CA | 🧭 embedded | Dec 18 |
 | Moog Inc | [Intern, Design Engineering - Embedded Systems](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086) | Blacksburg, VA | 🎓 3.0+ GPA<br>🧭 embedded | Dec 18 |
@@ -159,7 +160,6 @@
 | Ralliant | [Firmware Engineering Co-Op \(Fall 2027\)](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10505) | Solon, OH | 🔄 co-op<br>🍂 fall<br>🧭 embedded | Dec 14 |
 | Ryan | [Summer 2027 Intern, Software Engineering](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Summer-2027-Intern--Software-Engineering_R0020806-1) |  | 🧭 software | Dec 14 |
 | Schweitzer Engineering Laboratories \(SEL\) | [IT Technician Intern](https://selinc.wd1.myworkdayjobs.com/SEL/job/Indiana---West-Lafayette/IT-Technician-Intern_2026-25247) | Indiana - West Lafayette | 🧭 IT | Dec 14 |
-| Skydio | [Wireless Software Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639) | San Mateo, CA | 🧭 software | Dec 14 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="2" data-total="14">
 

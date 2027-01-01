@@ -1,6 +1,6 @@
 # Data and ML
 
-[⬅ Back to the main page](./) · 515 open · page 5 of 5 · updated 2026-12-31
+[⬅ Back to the main page](./) · 514 open · page 5 of 5 · updated 2027-01-01
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="5" data-total="5">
 
@@ -42,11 +42,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (508)
+## Internships (507)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| BNY Mellon | [2027 BNY Summer Internship Program - Engineering \(Data Science\) - New York, NY](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/81240)<br><sub>“Does not require sponsorship for employment visa status \(now or in the future\) in the country where applying.”</sub> | New York, NY | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🧭 data<br>⚠ unverified<br>⏳ 60+ days | Aug 24 |
 | BNY Mellon | [2027 BNY Summer Internship Program - Engineering \(Data Science\) - Pittsburgh, PA](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/81241)<br><sub>“Does not require sponsorship for employment visa status \(now or in the future\) in the country where applying.”</sub> | Pittsburgh, PA | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🧭 data<br>⚠ unverified<br>⏳ 60+ days | Aug 24 |
 | C3.ai | [Data Science - Intern \(Summer 2027\)](https://job-boards.greenhouse.io/c3ascend/jobs/8738917002) | Redwood City, CA | 🧭 data<br>⏳ 60+ days | Aug 21 |
 | Mosaic | [Artificial Intelligence Co-Op/Intern - Spring 2027](https://mosaic.wd5.myworkdayjobs.com/mosaic/job/US---Tampa-FL-Lithia-area/Artificial-Intelligence-Co-Op-Intern---Spring-2027_64729) | US - Tampa, FL \(Lithia area\) | 🎓 2.8+ GPA<br>🔄 co-op<br>🌱 spring<br>🧭 data<br>⚠ unverified<br>⏳ 60+ days | Aug 20 |

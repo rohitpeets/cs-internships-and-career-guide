@@ -1,6 +1,6 @@
 # Software
 
-[⬅ Back to the main page](./) · 652 open · page 4 of 6 · updated 2026-12-31
+[⬅ Back to the main page](./) · 648 open · page 4 of 6 · updated 2027-01-01
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="4" data-total="6">
 
@@ -42,7 +42,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (581)
+## Internships (579)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
@@ -109,7 +109,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Oceaneering | [C++ Software Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11514) | Austin, TX | 🎓 2.5+ GPA<br>🧭 software<br>⏳ 60+ days | Sep 23 |
 | ZipRecruiter | [Software Engineer - Intern](https://job-boards.greenhouse.io/ziprecruiter/jobs/8180455)<br><sub>“Currently enrolled in a full-time, Computer Science degree-seeking program or related technical field with an expected graduation date betwe…”</sub> | Santa Monica, CA | 📅 grads 2027/2028<br>🧭 software<br>⏳ 60+ days | Sep 23 |
 | Astranis | [Flight Software Intern \(Summer 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4704598006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco | 🗽 citizens<br>🧭 software<br>⏳ 60+ days | Sep 22 |
-| Astranis | [Flight Software Intern \(Winter 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4704595006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco | 🗽 citizens<br>🧭 software<br>⏳ 60+ days | Sep 22 |
 | Astranis | [Software Engineer Backend Intern \(Summer 2027\)](https://job-boards.greenhouse.io/astranis/jobs/4705214006)<br><sub>“U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required”</sub> | San Francisco, CA | 🗽 citizens<br>🧭 software<br>⏳ 60+ days | Sep 22 |
 | Geneva Trading | [Python Developer Intern](https://job-boards.greenhouse.io/genevatrading/jobs/5242196007) | Chicago Office | 🧭 software<br>⏳ 60+ days | Sep 22 |
 | KLA | [Software Engineering Intern \(C++, Unix\)](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325-1) | Milpitas, CA | 🧭 software<br>⏳ 60+ days | Sep 22 |
@@ -127,7 +126,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Bedrock Robotics Inc | [2027 Internship Software Engineer, Fleet Platform](https://jobs.ashbyhq.com/bedrock-robotics/8927dd7e-a48d-49a2-92eb-09ec059432f4) | New York, NY | 🧭 software<br>⏳ 60+ days | Sep 16 |
 | Cloudflare | [Software Engineer Intern \(2027\) - Austin, TX](https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958) | In-Office | 🧭 software<br>⏳ 60+ days | Sep 16 |
 | NCR Atleos | [Technology Intern](https://ncratleos.wd1.myworkdayjobs.com/ext_contractors/job/ATLANTA-GA-USA/Technology-Intern_R1154684-1) | ATLANTA, GA | 🧭 software<br>⏳ 60+ days | Sep 16 |
-| Anduril Industries | [Winter 2027 Software Engineer Co-op](https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007)<br><sub>“Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required…”</sub> | Quincy, MA | 🗽 citizens<br>🔄 co-op<br>🧭 software<br>⏳ 60+ days | Sep 15 |
 | Clearwater Analytics | [Quant Developer Intern](https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Quant-Developer-Intern_R12182) | Office - NY | 🧭 software<br>⏳ 60+ days | Sep 15 |
 | Inmar Intelligence | [Software Engineering Internships, Summer 2027](https://inmar.wd1.myworkdayjobs.com/inmarcareers/job/Headquarters-Winston-Salem-NC/Software-Engineering-Internships--Summer-2027_JY2627638)<br><sub>“Candidates must have authorization to work in the U.S. without the need for employer sponsorship now or in the future.”</sub> | Headquarters, Winston Salem, NC | 🛂❌ no sponsor<br>🧭 software<br>⏳ 60+ days | Sep 15 |
 | NOV | [Software Engineering Intern](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/44449) | Houston, TX | 🧭 software<br>⏳ 60+ days | Sep 15 |
@@ -166,6 +164,8 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Clearwater Analytics | [Software Development Intern](https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---Boise/Software-Development-Intern_R12192) | Office - Boise | 🧭 software<br>⏳ 60+ days | Sep 1 |
 | Clearwater Analytics | [Software Development Intern](https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---Chicago/Software-Development-Intern_R12187) | Office - Chicago | 🧭 software<br>⏳ 60+ days | Sep 1 |
 | Eulerity | [Backend Developer Intern](https://job-boards.greenhouse.io/eulerity/jobs/4709040006) | New York, NY | 🧭 software<br>⏳ 60+ days | Sep 1 |
+| Genuine Parts Company | [Cloud Developer Intern](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Cloud-Developer-Intern_R26_0000029133) | Birmingham, AL | 🧭 software<br>⏳ 60+ days | Sep 1 |
+| Genuine Parts Company | [Customer Software Development Intern](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Customer-Software-Development-Intern_R26_0000029135) | Birmingham, AL | 🧭 software<br>⏳ 60+ days | Sep 1 |
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="4" data-total="6">
 
