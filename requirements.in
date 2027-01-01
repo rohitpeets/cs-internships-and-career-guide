@@ -1,7 +1,7 @@
 # Direct dependencies. requirements.txt is the hashed lock file generated from this.
-requests==2.33.0
-PyYAML==6.0.3
-jsonschema==4.25.1
-pytest==9.0.3
+requests==2.34.2
+PyYAML==6.0.5
+jsonschema==4.26.0
+pytest==9.2.0
 # Windows has no system time-zone database; zoneinfo needs this for America/Chicago (the laptop job)
 tzdata==2026.6
