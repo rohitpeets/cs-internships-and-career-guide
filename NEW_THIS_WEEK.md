@@ -1,6 +1,6 @@
 # 🆕 New this week
 
-[⬅ Back to the main page](./) · 21 posted in the last 7 days · updated 2027-01-01
+[⬅ Back to the main page](./) · 21 posted in the last 7 days · updated 2027-01-02
 
 **Click a job title to open the company's application page.**
 

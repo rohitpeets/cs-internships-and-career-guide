@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1615 open · page 13 of 14 · updated 2027-01-01
+[⬅ Back to the main page](./) · 1611 open · page 13 of 14 · updated 2027-01-02
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="13" data-total="14">
 
@@ -40,10 +40,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| C3.ai | [Software Engineer - Intern \(Summer 2027\)](https://job-boards.greenhouse.io/c3ascend/jobs/8739036002) | Redwood City, CA | 🧭 software<br>⏳ 60+ days | Aug 31 |
-| Elanco | [Junior IT Engineer – Information Technology Intern \(Summer 2027\)](https://elanco.wd5.myworkdayjobs.com/External_Career/job/Indianapolis-IN/Junior-IT-Engineer---Information-Technology-Intern--Summer-2027-_R0026986-1) | Indianapolis, IN | 🧭 IT<br>⏳ 60+ days | Aug 31 |
-| HNTB | [Technology Intern - Summer 2027](https://hntb.wd5.myworkdayjobs.com/HNTB_University_Careers/job/Chicago-IL/Technology-Intern---Summer-2027_R-31400)<br><sub>“Visa sponsorship is not available for this position.”</sub> | Chicago, IL | 🛂❌ no sponsor<br>🧭 software<br>⏳ 60+ days | Aug 31 |
-| HP IQ | [Software Engineering Intern, AML Platform \(Summer 2027\)](https://job-boards.greenhouse.io/hpiq/jobs/6114781004) | San Francisco, CA | 🧭 software<br>⏳ 60+ days | Aug 31 |
 | Oshkosh Corporation | [Digital Technology Intern - Application Development \(Year Round\)](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Roy-Utah-United-States/Digital-Technology-Intern---Application-Development--Year-Round-_R49872)<br><sub>“Applicants for these positions may need to be "U.S. Persons," as defined in these regulations.”</sub> | Roy, UT | 🗽 citizens<br>🧭 software<br>⏳ 60+ days | Aug 31 |
 | Salesforce | [Summer 2027 Intern - Software Engineer](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771-1) | California - San Francisco | 🧭 software<br>⏳ 60+ days | Aug 31 |
 | SK hynix memory solutions America Inc | [SSD Firmware Development Engineer Intern](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4387708009) | San Jose | 🧭 embedded<br>⏳ 60+ days | Aug 31 |
@@ -150,7 +146,7 @@
 | Five Rings Capital | [Summer Intern 2027 - Software Developer](https://job-boards.greenhouse.io/fiveringsllc/jobs/5349707008) | NY | 🧭 software<br>⏳ 60+ days | Jul 14 |
 | DRW | [Quantitative Research Intern](https://job-boards.greenhouse.io/drweng/jobs/7818540)<br><sub>“Are pursuing a Bachelor's, Master's or PhD in a technical discipline with a focus on Statistics, Optimization, Machine Learning, Artificial…”</sub> | Chicago, New York City | 📅 grads 2027/2028<br>🧭 software<br>⏳ 60+ days | Jul 13 |
 | Copart | [QA Engineering Intern](https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/QA-Engineering-Intern_JR109671) | Dallas, TX - Headquarters | 🧭 software<br>⏳ 60+ days | Jul 10 |
-| Marshall Wace | [Technology Intern - New York - 2027](https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8606238002) | NY | 🧭 software<br>⏳ 60+ days | Jul 6 |
+| Marshall Wace | [Technology Intern - New York - 2027](https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8606238002) | NY | 🧭 software<br>⚠ unverified<br>⏳ 60+ days | Jul 6 |
 | IMC | [Deep Learning Research Intern - Summer 2027 - New York](https://job-boards.eu.greenhouse.io/imc/jobs/4907430101)<br><sub>“Current university student pursuing a PhD, Master's or Bachelor's degree in Computer Science, Machine Learning, Artificial Intelligence, Mat…”</sub> | NY | 📅 grads 2027/2028<br>🧭 data<br>⏳ 60+ days | Jul 1 |
 | IMC | [Quantitative Research Intern \(BS/MS\) - Summer 2027](https://job-boards.eu.greenhouse.io/imc/jobs/4907399101)<br><sub>“Current university student graduating between September 2027 – July 2028 that is pursuing a Bachelor's or Master's degree in Mathematics, En…”</sub> | Chicago | 📅 grads 2027/2028<br>🧭 software<br>⏳ 60+ days | Jul 1 |
 | Mayo Clinic | [AI/ML Intern - Radiation Oncology](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/385703)<br><sub>“This vacancy is not eligible for sponsorship/we will not sponsor or transfer visas for this position.”</sub> | Rochester, MN | 🛂❌ no sponsor<br>🧭 data<br>⚠ unverified<br>⏳ 60+ days | Jun 25 |
@@ -160,6 +156,10 @@
 | Campbell's | [Data Engineer - Operational Support \(Co-op\)](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---NJ---Camden/Data-Engineer---Operational-Support--Co-op-_Req-65842) | USA - NJ - Camden | 🔄 co-op<br>🧭 data<br>⏳ 60+ days | Jun 12 |
 | Campbell's | [Data Engineer – Agentic AI &amp; ML Ops \(Co-op\)](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---NJ---Camden/Data-Engineer---Agentic-AI---ML-Ops--Co-op-_Req-65843) | USA - NJ - Camden | 🔄 co-op<br>🧭 data<br>⏳ 60+ days | Jun 12 |
 | Campbell's | [Data Engineer, DA&amp;AI Co-Op](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---NJ---Camden/Data-Engineer--DA-AI-Co-Op_Req-65837) | USA - NJ - Camden | 🔄 co-op<br>🧭 data<br>⏳ 60+ days | Jun 12 |
+| Campbell's | [Data Science Intern](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---NJ---Camden/Data-Science-Intern_Req-65845) | USA - NJ - Camden | 🧭 data<br>⏳ 60+ days | Jun 12 |
+| Voloridge Investment Management | [Quantitative Research Intern 2027](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4226247009) | Jupiter, FL | 🧭 software<br>⏳ 60+ days | Jun 11 |
+| Anduril Industries | [2027 Software Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007)<br><sub>“Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required…”</sub> | Atlanta, Georgia, United States; Boston, Mass… | 🗽 citizens<br>🧭 software<br>⏳ 60+ days | Jun 10 |
+| TransMarket Group | [DevOps/SRE Intern](https://job-boards.greenhouse.io/transmarketgroup/jobs/5151577007?gh_jid=5151577007) | Chicago, IL | 🧭 IT<br>⏳ 60+ days | Jun 2 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="13" data-total="14">
 

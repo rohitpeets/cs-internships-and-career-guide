@@ -1,6 +1,6 @@
 # New Grad
 
-[⬅ Back to the main page](./) · 92 open · updated 2027-01-01
+[⬅ Back to the main page](./) · 92 open · updated 2027-01-02
 
 **Click a job title to open the company's application page.**
 
@@ -52,7 +52,7 @@
 | Cox Enterprises | [Entry Level Software Engineer - Atlanta, GA](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Entry-Level-Software-Engineer---Atlanta--GA_R202680858-1)<br><sub>“No OPT, CPT, STEM/OPT or visa sponsorship now or in future.”</sub> | Atlanta GA | 🛂❌ no sponsor<br>🚫 no CPT/OPT<br>🧭 software<br>⚠ unverified | Nov 16 |
 | SpaceX | [New Graduate Engineer, Aerospace Software \(Starfall\)](https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002)<br><sub>“ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a \(i\) U.S. citizen or national, \(ii\) U.S. lawful, per…”</sub> | Hawthorne, CA | 📜 ITAR<br>📅 grads 2027<br>🧭 software | Nov 12 |
 | Nextens | [Tech Accelerate Graduate Program - Software Engineer I](https://relx.wd3.myworkdayjobs.com/RiskSolutions/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836) | Alpharetta, GA | 🧭 software | Nov 3 |
-| Verkada | [Backend Software Engineer - University Graduate 2027](https://job-boards.greenhouse.io/verkada/jobs/5280545007)<br><sub>“We do sponsor and take over sponsorship of employment visas for this role.”</sub> | San Mateo, CA | 🛂✅ sponsors<br>🧭 software | Nov 2 |
+| Verkada | [Backend Software Engineer - University Graduate 2027](https://job-boards.greenhouse.io/verkada/jobs/5280545007)<br><sub>“We do sponsor and take over sponsorship of employment visas for this role.”</sub> | San Mateo, CA | 🛂✅ sponsors<br>🧭 software<br>⏳ 60+ days | Nov 2 |
 | Palantir Technologies | [Forward Deployed Software Engineer, New Grad - Warp Speed](https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7)<br><sub>“What We Require: U.S. Person Required”</sub> | New York, NY | 🗽 citizens<br>📅 grads 2027<br>🧭 software<br>⏳ 60+ days | Oct 22 |
 | Rendezvous Robotics | [Flight Software Engineer \(Early Career\)](https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4464270009)<br><sub>“ITAR Requirements”</sub> | Golden, CO | 📜 ITAR<br>📅 grads 2027<br>🧭 software<br>⏳ 60+ days | Oct 22 |
 | Affirm | [Analyst, Early Career \(Full Stack\)](https://job-boards.greenhouse.io/affirm/jobs/8039471003)<br><sub>“Please note that visa sponsorship is not available for this position.”</sub> | New York, New York, United States; San Franci… | 🛂❌ no sponsor<br>🧭 software<br>⏳ 60+ days | Oct 21 |

@@ -1,6 +1,6 @@
 # Security
 
-[⬅ Back to the main page](./) · 139 open · page 1 of 2 · updated 2027-01-01
+[⬅ Back to the main page](./) · 139 open · page 1 of 2 · updated 2027-01-02
 
 <div class="pager-bar" markdown="1" data-stem="track-security" data-page="1" data-total="2">
 
@@ -110,9 +110,9 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | FHLBank Chicago | [Summer Internship - Cybersecurity](https://fhlbc.wd1.myworkdayjobs.com/Search/job/Chicago/Summer-Internship---Cybersecurity_R2600513) | Chicago | 🎓 3.0+ GPA<br>🧭 security<br>⚠ unverified | Nov 3 |
 | Insmed Incorporated | [Summer Intern – Cybersecurity Operations &amp; AI Automation](https://insmed.wd504.myworkdayjobs.com/EXTERNAL/job/NJ-Corporate-Headquarters/Summer-Intern---Cybersecurity-Operations---AI-Automation_R3894) | NJ Corporate Headquarters | 🧭 security | Nov 3 |
 | Tradeweb | [Summer 2027 Cyber Security Internship](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301991) | New York, NY | 🧭 security<br>⚠ unverified | Nov 3 |
-| ID.me University Recruiting | [Summer Intern 2027 - Product Security Engineering Intern](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/8076649003) | Mountain View, CA | 🧭 security | Nov 2 |
-| Insmed Incorporated | [Summer Intern – Cloud/Application Security](https://insmed.wd504.myworkdayjobs.com/EXTERNAL/job/NJ-Corporate-Headquarters/Summer-Intern---Cloud-Application-Security_R3879) | NJ Corporate Headquarters | 🧭 security | Nov 2 |
-| Novacore | [IT/Security Intern](https://nsminc.wd1.myworkdayjobs.com/Novacore_Careers/job/Conshohocken-PA/IT-Security-Intern_JR-000102) | Conshohocken-PA | 🧭 security | Nov 2 |
+| ID.me University Recruiting | [Summer Intern 2027 - Product Security Engineering Intern](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/8076649003) | Mountain View, CA | 🧭 security<br>⏳ 60+ days | Nov 2 |
+| Insmed Incorporated | [Summer Intern – Cloud/Application Security](https://insmed.wd504.myworkdayjobs.com/EXTERNAL/job/NJ-Corporate-Headquarters/Summer-Intern---Cloud-Application-Security_R3879) | NJ Corporate Headquarters | 🧭 security<br>⏳ 60+ days | Nov 2 |
+| Novacore | [IT/Security Intern](https://nsminc.wd1.myworkdayjobs.com/Novacore_Careers/job/Conshohocken-PA/IT-Security-Intern_JR-000102) | Conshohocken-PA | 🧭 security<br>⏳ 60+ days | Nov 2 |
 | Tevora | [Cybersecurity Internship Summer 2027 - Enterprise Risk Management](https://jobs.lever.co/tevora/fb3b174b-07ac-410d-9c44-53c70793635c) | Irvine, CA | 🧭 security<br>⏳ 60+ days | Oct 31 |
 | Tevora | [Cybersecurity Internship Summer 2027 - Healthcare](https://jobs.lever.co/tevora/a18eeda5-4b39-4e8f-b3b3-e4d80e3601b0) | Irvine, CA | 🧭 security<br>⏳ 60+ days | Oct 31 |
 | Tevora | [Cybersecurity Internship Summer 2027 - International Organization for Standardization \(ISO\)](https://jobs.lever.co/tevora/648630ae-0dce-4b80-af2b-911c2c8f159c) | Irvine, CA | 🧭 security<br>⏳ 60+ days | Oct 31 |

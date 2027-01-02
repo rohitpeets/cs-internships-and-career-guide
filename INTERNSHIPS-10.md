@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1615 open · page 10 of 14 · updated 2027-01-01
+[⬅ Back to the main page](./) · 1611 open · page 10 of 14 · updated 2027-01-02
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="10" data-total="14">
 
@@ -40,10 +40,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| DoorDash USA | [Software Engineer, Intern - Labs \(Summer 2027\)](https://job-boards.greenhouse.io/doordashusa/jobs/8263774)<br><sub>“You are pursuing a B.S. or M.S. Degree in Computer Science or equivalent, have no more than 2 years of full-time work experience, and are gr…”</sub> | San Francisco, CA | 📅 grads 2027/2028<br>🧭 software<br>⏳ 60+ days | Oct 8 |
-| GlobalFoundries | [APL Quantum Intern \(Summer 2027\)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/APL-Quantum-Intern--Summer-2027-_JR-2604434) | USA - New York - Malta | 🎓 3.0+ GPA<br>🧭 software<br>⏳ 60+ days | Oct 8 |
-| Hewlett Packard Enterprise | [ASIC Verification/Design Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Roseville-California-United-States-of-America/ASIC-Verification-Design-Engineering-Intern_1214211) | Roseville, CA | 🧭 hardware<br>⏳ 60+ days | Oct 8 |
-| IMC | [Machine Learning Engineer Intern - Summer 2027](https://job-boards.eu.greenhouse.io/imc/jobs/4962456101)<br><sub>“Current university student graduating between September 2027 - July 2028 that is pursuing a Computer Science, Engineering, or a related tech…”</sub> | NY | 📅 grads 2027/2028<br>🧭 data<br>⏳ 60+ days | Oct 8 |
 | Oceaneering | [Azure AKS DevOps Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11636)<br><sub>“Ability to obtain and maintain a security clearance if required.”</sub> | Houston, TX | 🔒 clearance<br>🎓 3.0+ GPA<br>🧭 IT<br>⏳ 60+ days | Oct 8 |
 | Rugged Robotics | [Robotic Software Intern/Co-op \(Spring or Summer 2027\)](https://job-boards.greenhouse.io/ruggedrobotics/jobs/4730908005) | Houston, TX | 🔄 co-op<br>🌱 spring<br>🧭 software<br>⏳ 60+ days | Oct 8 |
 | Amazon | [Software Development Engineer \(Embedded Systems\) Intern, Amazon Leo - Summer 2027 \(USA\)](https://www.amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa)<br><sub>“Export Control Requirement: Due to applicable export control laws and regulations, candidates must be a U.S. citizen or national, U.S. perma…”</sub> | Redmond, WA | 🗽 citizens<br>📅 grads 2027/2028/2029<br>🧭 embedded<br>⏳ 60+ days | Oct 7 |
@@ -160,6 +156,10 @@
 | Honeywell | [Spring 2027 Artificial Intelligence/Machine Learning Co-Op](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158958)<br><sub>“Candidates must be authorized to legally work in the United States without current or future sponsorship requirements.”</sub> |  | 🛂❌ no sponsor<br>🔄 co-op<br>🌱 spring<br>🧭 data<br>⏳ 60+ days | Sep 29 |
 | Honeywell | [Spring 2027 Software Engineering Co-op](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158957)<br><sub>“Candidates must be authorized to legally work in the United States without current or future sponsorship requirements.”</sub> |  | 🛂❌ no sponsor<br>🔄 co-op<br>🌱 spring<br>🧭 software<br>⏳ 60+ days | Sep 29 |
 | Oceaneering | [CyberSecurity SOC Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11594) | Houston, TX | 🎓 3.0+ GPA<br>🧭 security<br>⏳ 60+ days | Sep 29 |
+| RF-SMART | [Service Delivery Intern \(IT Helpdesk\) - Summer 2027](https://job-boards.greenhouse.io/rfsmart/jobs/5425409008)<br><sub>“Employer does not sponsor applicants for employment visa status \(e.g. H-1B visa status\).”</sub> | Jacksonville, FL | 🛂❌ no sponsor<br>🧭 IT<br>⏳ 60+ days | Sep 29 |
+| RosaicLabs | [Software Engineering - Intern](https://jobs.lever.co/rosaiclabs/740b53d3-dd36-41fb-b49c-ab7f97505aa8) | Santa Clara, CA | 🧭 software<br>⏳ 60+ days | Sep 29 |
+| SouthState Bank | [Summer 2027 IT Business Office Intern \(Columbia-Hybrid\)](https://southstatebank.wd5.myworkdayjobs.com/External/job/Columbia-Gervais/Summer-2027-IT-Business-Office-Intern--Columbia-Hybrid-_R-06296) | Columbia Gervais | 🧭 IT<br>⏳ 60+ days | Sep 29 |
+| Thrivent | [IT Application Engineer Intern, Investments - Summer 2027](https://thrivent.wd5.myworkdayjobs.com/External/job/Mpls-Investments-Office/IT-Application-Engineer-Intern--Investments---Summer-2027_REQ-48511-2)<br><sub>“Ability to work in the United States for an indefinite period without sponsorship”</sub> | Mpls-Investments Office | 🛂❌ no sponsor<br>🧭 IT<br>⚠ unverified<br>⏳ 60+ days | Sep 29 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="10" data-total="14">
 

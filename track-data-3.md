@@ -1,6 +1,6 @@
 # Data and ML
 
-[⬅ Back to the main page](./) · 514 open · page 3 of 5 · updated 2027-01-01
+[⬅ Back to the main page](./) · 512 open · page 3 of 5 · updated 2027-01-02
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="3" data-total="5">
 
@@ -42,7 +42,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (507)
+## Internships (505)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
@@ -104,11 +104,9 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Spring Venture Group | [Data Integrity Specialist Intern](https://jobs.smartrecruiters.com/SpringVentureGroup1/744000159509589-data-integrity-specialist-intern) | Kansas City, MO | 🧭 data<br>⚠ unverified | Nov 3 |
 | USAFacts | [AI Product Intern](https://job-boards.greenhouse.io/usafacts/jobs/4478239009) | Bellevue, WA | 🧭 data | Nov 3 |
 | Vizient | [2027 Summer Internship - Strategy Analytics Project](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Strategy-Analytics-Project_36009R) | Chicago, IL 60607 | 🧭 data<br>⚠ unverified | Nov 3 |
-| David Yurman | [Strategic Analytics Intern](https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers/job/New-York-NY/Strategic-Analytics-Intern_R-101176) | New York, NY | 🧭 data<br>⚠ unverified | Nov 2 |
-| KLA | [Software Engineer \(AI/ML\) Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125-1) | Austin, TX | 🧭 data | Nov 2 |
-| SAP IT Business Systeme | [SAP Concur iXp Intern - Data Strategy](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000159154348-sap-concur-ixp-intern-data-strategy) | Bellevue, WA | 🧭 data<br>⚠ unverified | Nov 2 |
-| SAP IT Business Systeme | [SAP iXp Intern - Data Analytics](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000159206645-sap-ixp-intern-data-analytics) | Newtown Square, PA | 🧭 data<br>⚠ unverified | Nov 2 |
-| Trace3 | [Workplace AI Intern](https://job-boards.greenhouse.io/trace3/jobs/8274799?gh_jid=8274799)<br><sub>“Enrollment in the Junior or Senior year of an undergraduate program, at an accredited college or university or Masters program”</sub> | Detroit, MI | 📅 grads 2027/2028<br>🎓 3.0+ GPA<br>🧭 data | Nov 2 |
+| David Yurman | [Strategic Analytics Intern](https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers/job/New-York-NY/Strategic-Analytics-Intern_R-101176) | New York, NY | 🧭 data<br>⚠ unverified<br>⏳ 60+ days | Nov 2 |
+| KLA | [Software Engineer \(AI/ML\) Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125-1) | Austin, TX | 🧭 data<br>⏳ 60+ days | Nov 2 |
+| Trace3 | [Workplace AI Intern](https://job-boards.greenhouse.io/trace3/jobs/8274799?gh_jid=8274799)<br><sub>“Enrollment in the Junior or Senior year of an undergraduate program, at an accredited college or university or Masters program”</sub> | Detroit, MI | 📅 grads 2027/2028<br>🎓 3.0+ GPA<br>🧭 data<br>⏳ 60+ days | Nov 2 |
 | Firework | [Data Engineer Intern](https://jobs.lever.co/fireworkhq/36722fbd-2705-4beb-83aa-1884068eaa09) | San Mateo, CA | 🧭 data<br>⏳ 60+ days | Oct 31 |
 | Amazon | [Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027](https://www.amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027)<br><sub>“- Expected degree conferral date between October 2027 – September 2029”</sub> | Seattle, WA | 📅 grads 2027/2028/2029<br>🧭 data<br>⏳ 60+ days | Oct 30 |
 | Jain Global | [Data Engineer Intern](https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Data-Engineer-Intern_JR100605-1) | New York, NY | 🧭 data<br>⏳ 60+ days | Oct 30 |
@@ -166,6 +164,8 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Cambridge Investment Research, Inc | [Data Engineering Intern](https://cir.wd108.myworkdayjobs.com/CIR_External_Career_Site/job/Phoenix-AZ/Data-Engineering-Intern_R-2025-221) | Phoenix, AZ | 🧭 data<br>⏳ 60+ days | Oct 19 |
 | Legend Biotech US | [Data Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4745118005) | Bridgewater, NJ | 🧭 data<br>⏳ 60+ days | Oct 19 |
 | Maricopa Association of Governments \(MAG\) | [Socioeconomic Data Intern](https://azmag.wd108.myworkdayjobs.com/magcareers/job/Phoenix-AZ/Socioeconomic-Data-Intern_JR24) | Phoenix, AZ | 🧭 data<br>⚠ unverified<br>⏳ 60+ days | Oct 19 |
+| Nissan Motor Corporation | [Applied AI &amp; Business Innovation Intern - Summer 2027 - Franklin, TN](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Applied-AI---Business-Innovation-Intern---Summer-2027---Franklin--TN_R00214225) | Franklin, Tennessee - | 🎓 3.0+ GPA<br>🧭 data<br>⏳ 60+ days | Oct 19 |
+| Ricoh | [Applied Machine Learning and AI Engineering Intern](https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8491) | Boulder, CO | 🎓 3.0+ GPA<br>🧭 data<br>⏳ 60+ days | Oct 19 |
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="3" data-total="5">
 

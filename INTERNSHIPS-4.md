@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1615 open · page 4 of 14 · updated 2027-01-01
+[⬅ Back to the main page](./) · 1611 open · page 4 of 14 · updated 2027-01-02
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="4" data-total="14">
 
@@ -74,7 +74,6 @@
 | Crane Company | [Intern Data Analytics - IT programs](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977)<br><sub>“Where the position requires such access only US Persons will be considered.”</sub> | Lynnwood, WA | 🗽 citizens<br>🎓 3.1+ GPA<br>🧭 data | Dec 1 |
 | Federal Home Loan Bank of Indianapolis | [Analytics Engineer Intern](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Analytics-Engineer-Intern_R645) | Indianapolis | 🧭 data | Dec 1 |
 | Oceaneering | [2027 Software Engineering Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11988) | Hanover, MD | 🎓 3.0+ GPA<br>🧭 software | Dec 1 |
-| Robinhood | [Software Engineering Intern, iOS \(Summer 2027\)](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735)<br><sub>“Currently enrolled in a full-time, degree-seeking program with an expected graduation date of Winter 2027 or Spring 2028”</sub> | Menlo Park, CA | 📅 grads 2027/2028<br>🧭 software<br>⚠ unverified | Dec 1 |
 | Samsung Research America | [2027 Summer Intern, AI Algorithm Design for 6G Wireless Communication](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8962812002) | 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 | 🧭 data | Dec 1 |
 | Samsung Semiconductor | [Intern, AI Storage Systems Engineering](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003) | San Jose, CA | 🧭 data | Dec 1 |
 | SharkNinja | [Summer 2027: AI Sharks Applied AI &amp; Analytics Intern \(May to August\)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006) | Needham, MA | 🧭 data | Dec 1 |
@@ -160,6 +159,7 @@
 | GrayMatter Robotics | [Robotics Engineering Intern: Systems &amp; Applications - Winter '27 - January Start](https://jobs.ashbyhq.com/graymatter-robotics/347cbb66-c542-4c41-bdfc-3f9fa242b20b) | Los Angeles - HQ | 🧭 software | Nov 23 |
 | Great American Insurance Group | [Predictive Analytics Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Predictive-Analytics-Intern---Summer-2027_R9904)<br><sub>“Applicants must be authorized to work in the United States without the need for current or future sponsorship.”</sub> | Cincinnati, OH \(USA\) | 🛂❌ no sponsor<br>🧭 data | Nov 23 |
 | ITW | [Software or Computer Engineer Intern - Summer 2027](https://itw.wd5.myworkdayjobs.com/External/job/Fairmont---56031/Software-or-Computer-Engineer-Intern---Summer-2027_JR11356) | Fairmont - 56031 | 🧭 software | Nov 23 |
+| Jabil | [IT Programmer Analyst Intern](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/IT-Programmer-Analyst-Intern_J2472386) | Florence, KY | 🧭 IT | Nov 23 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="4" data-total="14">
 

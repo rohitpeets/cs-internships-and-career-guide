@@ -1,6 +1,6 @@
 # Embedded and firmware
 
-[⬅ Back to the main page](./) · 64 open · updated 2027-01-01
+[⬅ Back to the main page](./) · 64 open · updated 2027-01-02
 
 Firmware, microcontroller and real-time software that runs on devices. New to this track? Read the [Embedded and firmware section of the Career tracks guide](guides/tracks.md#embedded-and-firmware).
 
@@ -71,7 +71,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Danaher Corporation | [Firmware Engineer Co-op](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Indianapolis-Indiana-United-States/Firmware-Engineer-Co-op_R1321509) | Indianapolis, IN | 🔄 co-op<br>🧭 embedded | Nov 6 |
 | Legrand Slovenija | [Firmware Engineering Intern](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1809) | Reno, NV | 🧭 embedded | Nov 5 |
 | Badger Meter | [Firmware Test Engineer Intern](https://badgermeter.wd5.myworkdayjobs.com/US_CareerSite/job/US---WI---Milwaukee-HQ/Firmware-Test-Engineer-Intern_4675) | US - WI - Milwaukee HQ | 🧭 embedded | Nov 4 |
-| Valmont Industries, Inc | [Embedded Systems Engineering Intern](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Valley-NE/Embedded-Systems-Engineering-Intern_R29223) | Valley NE | 🧭 embedded | Nov 2 |
+| Valmont Industries, Inc | [Embedded Systems Engineering Intern](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Valley-NE/Embedded-Systems-Engineering-Intern_R29223) | Valley NE | 🧭 embedded<br>⏳ 60+ days | Nov 2 |
 | Parallel Systems | [Software Engineering Intern \(Embedded, Backend, Fullstack\)](https://boards.greenhouse.io/parallel/jobs/5275690007?gh_jid=5275690007) | Los Angeles, CA | 🧭 embedded<br>⏳ 60+ days | Oct 26 |
 | Aptiv | [Embedded Software - Engineering Intern](https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/USA-Walnut-Creek-CA---WR/Embedded-Software---Engineering-Intern_J000704386)<br><sub>“Visa sponsorship is not available for this position.”</sub> | USA Walnut Creek, CA - WR | 🛂❌ no sponsor<br>🗽 citizens<br>🧭 embedded<br>⏳ 60+ days | Oct 23 |
 | Rivian and Volkswagen Group Technologies | [Software Engineering Intern - Embedded Platforms \(Summer 2027\)](https://jobs.ashbyhq.com/rivianvw.tech/30c3af69-2dfc-4224-9abc-b2d9c0c41048) | Palo Alto, CA | 🧭 embedded<br>⏳ 60+ days | Oct 22 |

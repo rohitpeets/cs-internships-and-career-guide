@@ -1,6 +1,6 @@
 # Data and ML
 
-[⬅ Back to the main page](./) · 514 open · page 4 of 5 · updated 2027-01-01
+[⬅ Back to the main page](./) · 512 open · page 4 of 5 · updated 2027-01-02
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="4" data-total="5">
 
@@ -42,12 +42,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (507)
+## Internships (505)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Nissan Motor Corporation | [Applied AI &amp; Business Innovation Intern - Summer 2027 - Franklin, TN](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Applied-AI---Business-Innovation-Intern---Summer-2027---Franklin--TN_R00214225) | Franklin, Tennessee - | 🎓 3.0+ GPA<br>🧭 data<br>⏳ 60+ days | Oct 19 |
-| Ricoh | [Applied Machine Learning and AI Engineering Intern](https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8491) | Boulder, CO | 🎓 3.0+ GPA<br>🧭 data<br>⏳ 60+ days | Oct 19 |
 | Scale AI | [Machine Learning Research Intern \(Summer 2027\)](https://job-boards.greenhouse.io/scaleai/jobs/4735665005)<br><sub>“Currently enrolled in a BS, MS or PhD program with a focus on Machine Learning, Deep Learning, or Natural Language Processing, with a gradua…”</sub> | New York, NY; San Francisco, CA | 📅 grads 2027/2028<br>🧭 data<br>⏳ 60+ days | Oct 19 |
 | The Allen Institute for Artificial Intelligence | [Research Internship, AI for Science](https://job-boards.greenhouse.io/thealleninstitute/jobs/8293615) | Seattle, WA | 🧭 data<br>⏳ 60+ days | Oct 19 |
 | Eulerity | [AI Intern - Office of CEO &amp; Head of Product](https://job-boards.greenhouse.io/eulerity/jobs/4722871006) | New York, NY | 🧭 data<br>⏳ 60+ days | Oct 17 |
@@ -166,6 +164,8 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | BNY Mellon | [2027 BNY Summer Internship Program - Engineering \(Data Science\) - Jersey City, NJ](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/81238)<br><sub>“Does not require sponsorship for employment visa status \(now or in the future\) in the country where applying.”</sub> | Jersey City, NJ | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🧭 data<br>⚠ unverified<br>⏳ 60+ days | Aug 24 |
 | BNY Mellon | [2027 BNY Summer Internship Program - Engineering \(Data Science\) - Lake Mary, FL](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/81239)<br><sub>“Does not require sponsorship for employment visa status \(now or in the future\) in the country where applying.”</sub> | Lake Mary, FL | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🧭 data<br>⚠ unverified<br>⏳ 60+ days | Aug 24 |
 | BNY Mellon | [2027 BNY Summer Internship Program - Engineering \(Data Science\) - New York, NY](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/81240)<br><sub>“Does not require sponsorship for employment visa status \(now or in the future\) in the country where applying.”</sub> | New York, NY | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🧭 data<br>⚠ unverified<br>⏳ 60+ days | Aug 24 |
+| BNY Mellon | [2027 BNY Summer Internship Program - Engineering \(Data Science\) - Pittsburgh, PA](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/81241)<br><sub>“Does not require sponsorship for employment visa status \(now or in the future\) in the country where applying.”</sub> | Pittsburgh, PA | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🧭 data<br>⚠ unverified<br>⏳ 60+ days | Aug 24 |
+| C3.ai | [Data Science - Intern \(Summer 2027\)](https://job-boards.greenhouse.io/c3ascend/jobs/8738917002) | Redwood City, CA | 🧭 data<br>⏳ 60+ days | Aug 21 |
 
 <div class="pager-bar" markdown="1" data-stem="track-data" data-page="4" data-total="5">
 

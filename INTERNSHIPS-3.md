@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1615 open · page 3 of 14 · updated 2027-01-01
+[⬅ Back to the main page](./) · 1611 open · page 3 of 14 · updated 2027-01-02
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="3" data-total="14">
 

@@ -1,6 +1,6 @@
 # IT and networking
 
-[⬅ Back to the main page](./) · 235 open · page 1 of 2 · updated 2027-01-01
+[⬅ Back to the main page](./) · 235 open · page 1 of 2 · updated 2027-01-02
 
 <div class="pager-bar" markdown="1" data-stem="track-it" data-page="1" data-total="2">
 
@@ -133,10 +133,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Stratolaunch | [IT Intern- Summer 2027](https://job-boards.greenhouse.io/stratolaunch/jobs/5471933008)<br><sub>“For purposes of transparency, U.S. Citizenship may be required for some positions with a government clearance and certain other restricted p…”</sub> | Mojave, CA | 🗽 citizens<br>🔒 clearance<br>🧭 IT | Nov 3 |
 | TruStage | [IT - Innovation &amp; AI Technology Internship \(Hybrid\)](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Madison-WI/IT---Innovation---AI-Technology-Internship--Hybrid-_R-012293) | Madison, WI | 🧭 IT | Nov 3 |
 | Yanfeng | [IT Operations Intern - Summer 2027](https://fa-epuh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20263654) | Harrison Township, MI | 🎓 3.0+ GPA<br>🧭 IT | Nov 3 |
-| Cadence Design Systems | [CST Intern - Data Center GTM Intern](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/CST-Intern---Data-Center-GTM-Intern_R57099-1) | SAN JOSE | 🧭 IT | Nov 2 |
-| Dover Corporation | [Intern, IT Leadership Development Program](https://dover.wd103.myworkdayjobs.com/Dover/job/Downers-Grove-Illinois-USA/Intern--IT-Leadership-Development-Program_JR102548) | Downers Grove, IL | 🧭 IT | Nov 2 |
-| Veterinary Emergency Group \(VEG\) | [Intern IT Support Specialist I - White Plains, NY](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6233349004?gh_jid=6233349004) | VEG Headquarters, White Plains, NY | 🧭 IT | Nov 2 |
-| Zoox | [Information Technology &amp; Applications Intern \[Summer 2027\]](https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558)<br><sub>“Expected to graduate between Fall 2027 and Summer 2028, and enrolled at an accredited college or university throughout the internship”</sub> | Foster City, CA | 📅 grads 2027/2028<br>🧭 IT | Nov 2 |
+| Cadence Design Systems | [CST Intern - Data Center GTM Intern](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/CST-Intern---Data-Center-GTM-Intern_R57099-1) | SAN JOSE | 🧭 IT<br>⏳ 60+ days | Nov 2 |
+| Dover Corporation | [Intern, IT Leadership Development Program](https://dover.wd103.myworkdayjobs.com/Dover/job/Downers-Grove-Illinois-USA/Intern--IT-Leadership-Development-Program_JR102548) | Downers Grove, IL | 🧭 IT<br>⏳ 60+ days | Nov 2 |
+| Veterinary Emergency Group \(VEG\) | [Intern IT Support Specialist I - White Plains, NY](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6233349004?gh_jid=6233349004) | VEG Headquarters, White Plains, NY | 🧭 IT<br>⏳ 60+ days | Nov 2 |
+| Zoox | [Information Technology &amp; Applications Intern \[Summer 2027\]](https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558)<br><sub>“Expected to graduate between Fall 2027 and Summer 2028, and enrolled at an accredited college or university throughout the internship”</sub> | Foster City, CA | 📅 grads 2027/2028<br>🧭 IT<br>⏳ 60+ days | Nov 2 |
 | Splish Splash Water Park | [Adventureland Park - IT Support Intern](https://hfecorp.wd503.myworkdayjobs.com/palace_jobs/job/Adventureland-3200-Adventureland-drive-Altoona--IA-50009-United-States-of-America/Adventureland-Park---IT-Support-Intern_JR107889) | Adventureland, 3200 Adventureland drive, Alto… | 🧭 IT<br>⏳ 60+ days | Nov 1 |
 | Garda Capital Partners | [Infrastructure Engineer Intern](https://job-boards.greenhouse.io/gardacp/jobs/6239821004) | Wayzata, MN | 🧭 IT<br>⏳ 60+ days | Oct 30 |
 | Great American Insurance Group | [IT Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/IT-Intern---Summer-2027_R9816-1) | Cincinnati, OH \(USA\) | 🎓 3.2+ GPA<br>🧭 IT<br>⏳ 60+ days | Oct 30 |

@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1615 open · page 11 of 14 · updated 2027-01-01
+[⬅ Back to the main page](./) · 1611 open · page 11 of 14 · updated 2027-01-02
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="11" data-total="14">
 
@@ -40,10 +40,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| RF-SMART | [Service Delivery Intern \(IT Helpdesk\) - Summer 2027](https://job-boards.greenhouse.io/rfsmart/jobs/5425409008)<br><sub>“Employer does not sponsor applicants for employment visa status \(e.g. H-1B visa status\).”</sub> | Jacksonville, FL | 🛂❌ no sponsor<br>🧭 IT<br>⏳ 60+ days | Sep 29 |
-| RosaicLabs | [Software Engineering - Intern](https://jobs.lever.co/rosaiclabs/740b53d3-dd36-41fb-b49c-ab7f97505aa8) | Santa Clara, CA | 🧭 software<br>⏳ 60+ days | Sep 29 |
-| SouthState Bank | [Summer 2027 IT Business Office Intern \(Columbia-Hybrid\)](https://southstatebank.wd5.myworkdayjobs.com/External/job/Columbia-Gervais/Summer-2027-IT-Business-Office-Intern--Columbia-Hybrid-_R-06296) | Columbia Gervais | 🧭 IT<br>⏳ 60+ days | Sep 29 |
-| Thrivent | [IT Application Engineer Intern, Investments - Summer 2027](https://thrivent.wd5.myworkdayjobs.com/External/job/Mpls-Investments-Office/IT-Application-Engineer-Intern--Investments---Summer-2027_REQ-48511-2)<br><sub>“Ability to work in the United States for an indefinite period without sponsorship”</sub> | Mpls-Investments Office | 🛂❌ no sponsor<br>🧭 IT<br>⚠ unverified<br>⏳ 60+ days | Sep 29 |
 | Walmart | [Summer 2027 Intern:: Data Science III](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Data-Science-III_R-2630030)<br><sub>“\*\*\*\*IMMIGRATION SPONSORSHIP IS NOT AVAILABLE FOR THIS ROLE\*\*\*\*”</sub> | \(USA\) ISD Office - DGTC AR BENTONVILLE Home O… | 🛂❌ no sponsor<br>🧭 data<br>⏳ 60+ days | Sep 29 |
 | Watts Water Technologies | [E-Commerce Analytics &amp; Web Intern, Summer 2027](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/North-Andover-MA/B2C-E-Commerce-Analytics---Website-Intern--Summer-2027_10017536) | North Andover, MA | 🧭 data<br>⏳ 60+ days | Sep 29 |
 | Formlabs Internships | [Print Pipeline Software Intern \(Summer 2027\)](https://job-boards.greenhouse.io/formlabsinternships/jobs/8223362) | Somerville, MA | 🧭 software<br>⏳ 60+ days | Sep 28 |
@@ -160,6 +156,10 @@
 | NJM Insurance Group | [IT QA Automation Intern](https://njm.wd1.myworkdayjobs.com/njm/job/NJM---Trenton/IT-QA-Automation-Intern_R2008283) | NJM - Trenton | 🎓 3.0+ GPA<br>🧭 IT<br>⚠ unverified<br>⏳ 60+ days | Sep 15 |
 | NJM Insurance Group | [IT Workstation Support Intern](https://njm.wd1.myworkdayjobs.com/njm/job/NJM---Trenton/IT-Workstation-Support--Intern_R2008273) | NJM - Trenton | 🎓 3.0+ GPA<br>🧭 IT<br>⚠ unverified<br>⏳ 60+ days | Sep 15 |
 | NOV | [Software Engineering Intern](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/44449) | Houston, TX | 🧭 software<br>⏳ 60+ days | Sep 15 |
+| NYISO Internship Program | [Intern - IT Service Delivery](https://job-boards.greenhouse.io/nyisointernships/jobs/5236071007) | Rensselaer, NY | 🧭 IT<br>⏳ 60+ days | Sep 15 |
+| Penn State University | [Embedded Systems and Hardware Co-Op](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Warminster-PA/Embedded-Systems-and-Hardware-Co-Op_REQ_0000066566-2)<br><sub>“You will be subject to a government security investigation, and you must be a U.S. citizen to apply.”</sub> | Warminster, PA | 🗽 citizens<br>🔒 clearance<br>🔄 co-op<br>🧭 embedded<br>⏳ 60+ days | Sep 15 |
+| Ramp | [Applied Scientist Intern](https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956)<br><sub>“- B.S., M.S. or Ph.D. Student: currently pursuing a degree in Data Science, Computer Science, Math, Physics, Economics, Statistics, or other…”</sub> | New York, NY \(HQ\) | 📅 grads 2027/2028/2029<br>🧭 data<br>⏳ 60+ days | Sep 15 |
+| SingleStore | [Software Engineer Intern- Helios- 2027](https://job-boards.greenhouse.io/singlestore/jobs/8205514)<br><sub>“Sponsorship is available for this position and other select roles.”</sub> |  | 🛂✅ sponsors<br>🧭 software<br>⏳ 60+ days | Sep 15 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="11" data-total="14">
 

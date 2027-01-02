@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1615 open · page 6 of 14 · updated 2027-01-01
+[⬅ Back to the main page](./) · 1611 open · page 6 of 14 · updated 2027-01-02
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="6" data-total="14">
 
@@ -40,7 +40,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Zoetis | [IT/OT Security Intern](https://zoetis.wd5.myworkdayjobs.com/broadbean_external/job/Kalamazoo---Kilgore-Road/IT-OT-Security-Intern_JR00021980) | Kalamazoo - Kilgore Road | 🧭 security<br>⚠ unverified | Nov 16 |
 | Amazon | [Data Center Infrastructure Engineer Intern, Summer 2027 - East](https://www.amazon.jobs/en/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east) | Herndon, VA | 🧭 IT | Nov 14 |
 | Amazon | [Data Center Infrastructure Engineer Intern, Summer 2027 - West Coast](https://www.amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast) | Umatilla, OR | 🧭 IT | Nov 14 |
 | PTC | [Onshape Software Engineer Intern \(Summer 2027\)](https://ptc.wd1.myworkdayjobs.com/PTC/job/Boston-MA-USA/Software-Engineer-Intern--Summer-2027-_JR112943)<br><sub>“Applicants must be authorized to work in the United States without requiring current or future sponsorship from PTC .”</sub> | Boston, MA | 🛂❌ no sponsor<br>🧭 software | Nov 14 |
@@ -114,7 +113,6 @@
 | National Information Solutions Cooperative \(NISC\) | [Intern - Test Automation](https://job-boards.greenhouse.io/nisc/jobs/8372340)<br><sub>“Junior or Senior pursuing bachelor's degree in a computer science related field”</sub> | Lake Saint Louis, MO | 📅 grads 2027/2028<br>🧭 software | Nov 10 |
 | Palantir Technologies | [Software Engineer, Internship - Connectivity Platform and Product](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e)<br><sub>“Must be planning on graduating in 2028.”</sub> | Denver, CO | 📅 grads 2028<br>🧭 software | Nov 10 |
 | REGENT | [Embedded Software Engineering Intern \(Summer\)](https://jobs.ashbyhq.com/REGENT/9f25824f-486e-4d3a-b444-116b474619d7) | North Kingstown, RI | 🧭 embedded | Nov 10 |
-| REGENT | [Mission Software Engineering Intern \(Summer\)](https://jobs.ashbyhq.com/REGENT/1da518a0-9030-48d1-a58c-15d1f88f0eaa) | North Kingstown, RI | 🧭 software<br>⚠ unverified | Nov 10 |
 | Salesforce | [Summer 2027 Intern - AI Research Incubator](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Foundry-Incubation_JR366655) | California - Palo Alto | 🧭 data | Nov 10 |
 | SAP IT Business Systeme | [SAP iXp Intern - Full-Stack Software Engineer](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000160967354-sap-ixp-intern-full-stack-software-engineer) | Palo Alto, CA | 🧭 software | Nov 10 |
 | Skydio | [Middleware Software Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/c85af510-9fe4-4167-a914-c3ab344bef03)<br><sub>“- A junior, senior, or MS-level student, preferably having taken Computer Systems classes.”</sub> | San Mateo, CA | 📅 grads 2027/2028<br>🧭 software | Nov 10 |
@@ -160,6 +158,8 @@
 | Carlisle | [IT Vendor Management Intern - CCM](https://jobs.smartrecruiters.com/Carlisle/3743990016653106-it-vendor-management-intern-ccm) | Scottsdale, AZ | 🧭 IT<br>⚠ unverified | Nov 5 |
 | Hearst | [Software Engineering Intern](https://job-boards.greenhouse.io/hearst/jobs/4466334009) | Carmel, IN | 🎓 3.4+ GPA<br>🧭 software | Nov 5 |
 | Legrand Slovenija | [Firmware Engineering Intern](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1809) | Reno, NV | 🧭 embedded | Nov 5 |
+| NBCUniversal | [NBC Sports Bay Area &amp; California - Programming Intern - Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000159947792-nbc-sports-bay-area-california-programming-intern-summer-2027)<br><sub>“Must be presently authorized to work for any employer in the United States and must not require work visa sponsorship from NBCUniversal now…”</sub> | San Francisco, CA | 🛂❌ no sponsor<br>🎓 3.0+ GPA<br>🧭 software | Nov 5 |
+| Neogen Corporation | [MFG Internship - Clean-Trace Launch Performance Characterization and Technical Support](https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Lansing-MI/MFG-Internship---Clean-Trace-Launch-Performance-Characterization-and-Technical-Support_REQ-11227) | Lansing, MI | 🧭 IT<br>⚠ unverified | Nov 5 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="6" data-total="14">
 

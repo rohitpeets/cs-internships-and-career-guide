@@ -1,19 +1,19 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "laptop_updated": "2026-12-31",
-  "internships": 1615,
+  "internships": 1611,
   "new_grad": 92,
   "early": 3,
   "new_week": 21,
-  "total": 1710,
+  "total": 1706,
   "boards": 1083,
   "tracks": {
-    "software": 648,
+    "software": 646,
     "embedded": 64,
     "hardware": 110,
     "security": 139,
     "it": 235,
-    "data": 514,
+    "data": 512,
     "gov": 195
   },
   "terms": {
@@ -22,5 +22,5 @@
     "spring": 50,
     "part_time": 3
   },
-  "unverified": 205
+  "unverified": 206
 }

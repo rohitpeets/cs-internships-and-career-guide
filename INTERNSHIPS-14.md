@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1615 open · page 14 of 14 · updated 2027-01-01
+[⬅ Back to the main page](./) · 1611 open · page 14 of 14 · updated 2027-01-02
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="14" data-total="14">
 
@@ -40,10 +40,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Campbell's | [Data Science Intern](https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite/job/USA---NJ---Camden/Data-Science-Intern_Req-65845) | USA - NJ - Camden | 🧭 data<br>⏳ 60+ days | Jun 12 |
-| Voloridge Investment Management | [Quantitative Research Intern 2027](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4226247009) | Jupiter, FL | 🧭 software<br>⏳ 60+ days | Jun 11 |
-| Anduril Industries | [2027 Software Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007)<br><sub>“Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required…”</sub> | Atlanta, Georgia, United States; Boston, Mass… | 🗽 citizens<br>🧭 software<br>⏳ 60+ days | Jun 10 |
-| TransMarket Group | [DevOps/SRE Intern](https://job-boards.greenhouse.io/transmarketgroup/jobs/5151577007?gh_jid=5151577007) | Chicago, IL | 🧭 IT<br>⏳ 60+ days | Jun 2 |
 | TransMarket Group | [Quantitative Trader Intern](https://job-boards.greenhouse.io/transmarketgroup/jobs/5151569007?gh_jid=5151569007)<br><sub>“Pursuing a Bachelor's, Master's, or Doctorate degree in a technical or industry related field such as but not limited to mathematics, statis…”</sub> | Chicago, IL | 📅 grads 2027/2028<br>🎓 3.5+ GPA<br>🧭 software<br>⏳ 60+ days | Jun 2 |
 | Walleye Capital | [Equity Volatility Quant Researcher Intern \(Summer 2027\)](https://job-boards.greenhouse.io/walleyecapital-external-students/jobs/4676334006) | Miami, FL | 🧭 software<br>⚠ unverified<br>⏳ 60+ days | Jun 1 |
 | Base Power Company | [Hardware Engineering Intern](https://jobs.ashbyhq.com/base-power/f22cee0e-55d9-42cd-806e-1c1fc7217770)<br><sub>“- Current junior or senior in an undergraduate program, or a graduate student, in Engineering, Physics, Math, or a related technical field.”</sub> | Austin, TX | 📅 grads 2027/2028<br>🧭 hardware<br>⏳ 60+ days | May 21 |

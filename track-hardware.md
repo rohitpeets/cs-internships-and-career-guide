@@ -1,6 +1,6 @@
 # Hardware and chips
 
-[⬅ Back to the main page](./) · 110 open · updated 2027-01-01
+[⬅ Back to the main page](./) · 110 open · updated 2027-01-02
 
 Chip design, FPGA and ASIC work, and design verification. New to this track? Read the [Hardware and chips section of the Career tracks guide](guides/tracks.md#hardware-and-chips).
 
@@ -83,10 +83,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Etched | [Chip Simulation Software Intern](https://jobs.ashbyhq.com/Etched/27e5bd6b-9357-45f0-9e79-cfa2bf4eeba8) | San Jose | 🧭 hardware | Nov 10 |
 | Booz Allen | [Design and Verification Engineer Intern](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Beavercreek-OH/Design-and-Verification-Engineer-Intern_R0252482)<br><sub>“Ability to obtain a Secret clearance”</sub> | Beavercreek, OH | 🔒 secret<br>🧭 hardware | Nov 5 |
 | Hewlett Packard Enterprise | [Hardware Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Westford-Massachusetts-United-States-of-America/Hardware-Engineering-Intern_1214170) | Westford, MA | 🧭 hardware | Nov 3 |
-| Draper | [Analog ASIC Design Intern \(Summer 2027\)](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Analog-ASIC-Design-Intern--Summer-2027-_JR003085)<br><sub>“Applicants selected for this position may be required to obtain and maintain a government security clearance”</sub> | Cambridge, MA | 🔒 clearance<br>🧭 hardware | Nov 2 |
-| GlobalFoundries | [Design Verification Engineer Intern \(Summer 2027\)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Design-Verification-Engineer-Intern--Summer-2027-_JR-2604024) | USA - Texas - Richardson | 🎓 3.0+ GPA<br>🧭 hardware | Nov 2 |
-| Zoox | [Hardware Engineer Intern, Vehicle Development \[Summer 2027\]](https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62)<br><sub>“Expected to graduate between Fall 2027 and Summer 2028, and enrolled at an accredited college or university throughout the internship”</sub> | Foster City, CA | 📅 grads 2027/2028<br>🧭 hardware | Nov 2 |
-| Zoox | [Hardware Engineer Intern, Vehicle Systems \[Summer 2027\]](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b)<br><sub>“Expected to graduate between Fall 2027 and Summer 2028, and enrolled at an accredited college or university throughout the internship”</sub> | Foster City, CA | 📅 grads 2027/2028<br>🧭 hardware | Nov 2 |
+| Draper | [Analog ASIC Design Intern \(Summer 2027\)](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Analog-ASIC-Design-Intern--Summer-2027-_JR003085)<br><sub>“Applicants selected for this position may be required to obtain and maintain a government security clearance”</sub> | Cambridge, MA | 🔒 clearance<br>🧭 hardware<br>⏳ 60+ days | Nov 2 |
+| GlobalFoundries | [Design Verification Engineer Intern \(Summer 2027\)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Design-Verification-Engineer-Intern--Summer-2027-_JR-2604024) | USA - Texas - Richardson | 🎓 3.0+ GPA<br>🧭 hardware<br>⏳ 60+ days | Nov 2 |
+| Zoox | [Hardware Engineer Intern, Vehicle Development \[Summer 2027\]](https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62)<br><sub>“Expected to graduate between Fall 2027 and Summer 2028, and enrolled at an accredited college or university throughout the internship”</sub> | Foster City, CA | 📅 grads 2027/2028<br>🧭 hardware<br>⏳ 60+ days | Nov 2 |
+| Zoox | [Hardware Engineer Intern, Vehicle Systems \[Summer 2027\]](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b)<br><sub>“Expected to graduate between Fall 2027 and Summer 2028, and enrolled at an accredited college or university throughout the internship”</sub> | Foster City, CA | 📅 grads 2027/2028<br>🧭 hardware<br>⏳ 60+ days | Nov 2 |
 | Exol | [Intern - Hardware Engineer](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R8101) | USA Wilmington, MA - ITC | 🧭 hardware<br>⏳ 60+ days | Oct 23 |
 | Hewlett Packard Enterprise | [Electrical Hardware Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Electrical-Hardware-Engineering-Intern_1213409) | Chippewa Falls, WI | 🧭 hardware<br>⏳ 60+ days | Oct 22 |
 | Micron Technology | [Intern - Semiconductor Global Category Supplier Management](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Semiconductor-Global-Category-Supplier-Management_JR114763) | San Jose, CA | 🧭 hardware<br>⏳ 60+ days | Oct 20 |

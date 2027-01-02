@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1615 open · page 8 of 14 · updated 2027-01-01
+[⬅ Back to the main page](./) · 1611 open · page 8 of 14 · updated 2027-01-02
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="8" data-total="14">
 
@@ -40,10 +40,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Allegion | [Summer Intern – Software Engineering – Quality Assurance](https://allegion.wd5.myworkdayjobs.com/careers/job/Golden-CO/Summer-Intern---Software-Engineering---Quality-Assurance_JR37472-1)<br><sub>“The company does not intend to provide sponsorship for employment visa status \(e.g., H-1B, TN, etc.\) for this employment position.”</sub> | Golden, CO | 🛂❌ no sponsor<br>🧭 software<br>⏳ 60+ days | Oct 28 |
-| Federal Home Loan Bank of Indianapolis | [MPP Data Analytics Intern](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/MPP-Data-Analytics-Intern_R641) | Indianapolis | 🧭 data<br>⏳ 60+ days | Oct 28 |
-| Federal Home Loan Bank of Indianapolis | [Network Engineer Intern](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Network-Engineer-Intern_R630) | Indianapolis | 🧭 IT<br>⏳ 60+ days | Oct 28 |
-| Garda Capital Partners | [Software Engineer Intern \(C\#\)](https://job-boards.greenhouse.io/gardacp/jobs/6238021004) | Wayzata, MN | 🧭 software<br>⏳ 60+ days | Oct 28 |
 | Harmonic Inc | [Software Engineer – Intern](https://egmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260188) | San Jose, CA | 🧭 software<br>⚠ unverified<br>⏳ 60+ days | Oct 28 |
 | HP | [Software Engineering Intern, Connectivity - HP IQ](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--Connectivity---HP-IQ_UNI4812-1) | San Francisco, CA | 🧭 software<br>⏳ 60+ days | Oct 28 |
 | HP | [Software Product Security Intern - HP IQ](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Software-Product-Security-Intern---HP-IQ_UNI4810-2) | San Francisco, CA | 🧭 security<br>⏳ 60+ days | Oct 28 |
@@ -160,6 +156,10 @@
 | DriveWealth | [AI Consulting Associate Program \(AI CAP\) Product Owner Intern, Summer 2027](https://boards.greenhouse.io/drivewealth/jobs/8038087003?gh_jid=8038087003)<br><sub>“Applicants must be authorized to work for any employer in the U.S. DriveWealth is unable to sponsor an employment Visa at this time.”</sub> | Office - Chicago; Office - NYC | 🛂❌ no sponsor<br>🧭 data<br>⚠ unverified<br>⏳ 60+ days | Oct 20 |
 | Greystone | [Salesforce Developer Intern - Summer 2027](https://greyco.wd108.myworkdayjobs.com/GTI/job/New-York-NY/Summer-2027---Salesforce-Developer-Intern_JR0000144) | New York, NY | 🧭 software<br>⏳ 60+ days | Oct 20 |
 | Heidelberg Materials | [IT Intern](https://heidelbergmaterials.wd3.myworkdayjobs.com/Global_HM_Career_Site/job/Irving-TX/IT-Intern_JR10019234) | Irving, TX | 🧭 IT<br>⏳ 60+ days | Oct 20 |
+| Hewlett Packard Enterprise | [Embedded Software Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Roseville-California-United-States-of-America/Embedded-Software-Engineering-Intern_1214088) | Roseville, CA | 🧭 embedded<br>⏳ 60+ days | Oct 20 |
+| Humble Robotics | [Embedded Software Engineer, 2027 Internship](https://jobs.lever.co/humble-robotics/8d1fb5d7-9b07-4fac-8c39-e395dca7f2b3) | San Francisco | 🧭 embedded<br>⏳ 60+ days | Oct 20 |
+| Micron Technology | [Intern - Semiconductor Global Category Supplier Management](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Semiconductor-Global-Category-Supplier-Management_JR114763) | San Jose, CA | 🧭 hardware<br>⏳ 60+ days | Oct 20 |
+| Rockwell Automation | [Intern, Hardware Development Engineer \(May - Aug 2027\)](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mayfield-Heights-Ohio-United-States/Intern--Hardware-Development-Engineer--May---Aug-2027-_R26-6892-2)<br><sub>“We will not sponsor individuals for employment visas for this internship.”</sub> | Mayfield Heights, OH | 🛂❌ no sponsor<br>🧭 hardware<br>⏳ 60+ days | Oct 20 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="8" data-total="14">
 

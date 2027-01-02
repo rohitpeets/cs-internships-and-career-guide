@@ -1,6 +1,6 @@
 # Software
 
-[⬅ Back to the main page](./) · 648 open · page 3 of 6 · updated 2027-01-01
+[⬅ Back to the main page](./) · 646 open · page 3 of 6 · updated 2027-01-02
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="3" data-total="6">
 
@@ -42,12 +42,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (579)
+## Internships (577)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Samsung Research America | [2027 Spring Intern, Robotics Lab](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927812002) | 665 Clyde Avenue, Mountain View, CA | 🌱 spring<br>🧭 software | Nov 4 |
-| Toyota Research Institute | [Robotics Intern, Manipulation](https://jobs.lever.co/tri/17acdd1f-f234-4a30-a313-34be94a1adcd) | Los Altos, CA | 🧭 software | Nov 4 |
 | Arrowstreet Capital | [Software Engineer Intern, Summer 2027](https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Software-Engineer-Intern--Summer-2027_R1561) | Boston | 🧭 software | Nov 3 |
 | Bose Corporation | [Software/DSP Research Engineer Co-op](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369) | US, MA - Framingham | 🔄 co-op<br>🧭 software | Nov 3 |
 | GE Vernova | [Software Engineering Intern](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Software-Engineering-Intern_R5057006-2)<br><sub>“We will be unable to sponsor individuals for employment visas, now or in the future, for these roles.”</sub> |  | 🛂❌ no sponsor<br>🧭 software | Nov 3 |
@@ -57,9 +55,9 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | LSEG | [Intern - Software Engineer](https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/New-York-City-United-States/Intern---Software-Engineer_R0124266-1) | New York City | 🧪 OA<br>🧭 software<br>⚠ unverified | Nov 3 |
 | Sun Life | [Business Operations Software Engineer - 2027 Co-op](https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs/job/Milwaukee-Wisconsin/Business-Operations-Software-Engineer---2027-Co-op_JR00128846) | Milwaukee, WI | 🔄 co-op<br>🧭 software<br>⚠ unverified | Nov 3 |
 | Sun Life | [Business Operations Software Engineer 2027 Co-op](https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs/job/Sun-Life-Wellesley/Business-Operations-Software-Engineer-2027-Co-op_JR00128863-3) | Sun Life Wellesley | 🔄 co-op<br>🧭 software<br>⚠ unverified | Nov 3 |
-| CACI International | [Software Development Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/External/job/Ashburn-VA-US/Software-Development-Intern---Summer-2027_333051)<br><sub>“Must be legally authorized to work in the United States without the need for employer sponsorship, now or at any time in the future”</sub> | Ashburn, VA | 🛂❌ no sponsor<br>🔒 public trust<br>🧭 software | Nov 2 |
-| RTX | [Software Engineer Co-op \(Summer/Fall 2027\) - Onsite](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/Software-Engineer-Co-op--Summer-Fall-2027----Onsite_01871347)<br><sub>“U.S. Citizen, U.S. Person, or Immigration Status Requirements: This job requires a U.S. Person.”</sub> | US-IA-CEDAR RAPIDS-182 \~ 1100 Cimmie Ave Ne \~… | 🗽 citizens<br>🔄 co-op<br>🍂 fall<br>🧭 software | Nov 2 |
-| Wellmark, Inc | [Software Engineer Internship – AI Platform Team](https://jobs.smartrecruiters.com/WellmarkInc/744000159260670-software-engineer-internship-ai-platform-team)<br><sub>“Current junior, senior, or master's student pursuing a degree in Computer Science, Computer Engineering, Management Information Systems, Dat…”</sub> | Des Moines, IA | 📅 grads 2027/2028<br>🧭 software | Nov 2 |
+| CACI International | [Software Development Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/External/job/Ashburn-VA-US/Software-Development-Intern---Summer-2027_333051)<br><sub>“Must be legally authorized to work in the United States without the need for employer sponsorship, now or at any time in the future”</sub> | Ashburn, VA | 🛂❌ no sponsor<br>🔒 public trust<br>🧭 software<br>⏳ 60+ days | Nov 2 |
+| RTX | [Software Engineer Co-op \(Summer/Fall 2027\) - Onsite](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/Software-Engineer-Co-op--Summer-Fall-2027----Onsite_01871347)<br><sub>“U.S. Citizen, U.S. Person, or Immigration Status Requirements: This job requires a U.S. Person.”</sub> | US-IA-CEDAR RAPIDS-182 \~ 1100 Cimmie Ave Ne \~… | 🗽 citizens<br>🔄 co-op<br>🍂 fall<br>🧭 software<br>⏳ 60+ days | Nov 2 |
+| Wellmark, Inc | [Software Engineer Internship – AI Platform Team](https://jobs.smartrecruiters.com/WellmarkInc/744000159260670-software-engineer-internship-ai-platform-team)<br><sub>“Current junior, senior, or master's student pursuing a degree in Computer Science, Computer Engineering, Management Information Systems, Dat…”</sub> | Des Moines, IA | 📅 grads 2027/2028<br>🧭 software<br>⏳ 60+ days | Nov 2 |
 | Astera Institute | [Robotics Systems Intern](https://jobs.ashbyhq.com/astera/59578b73-571f-462d-a3d2-5f19b1ee6ed8) | Emeryville HQ | 🧭 software<br>⏳ 60+ days | Oct 30 |
 | Carnegie Mellon University | [Full-Stack Software Development Intern](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Full-Stack-Software-Development-Intern_2025287-1)<br><sub>“You will be subject to a background check and must be eligible to work in the United States without Visa sponsorship.”</sub> | Pittsburgh, PA | 🛂❌ no sponsor<br>🧭 software<br>⏳ 60+ days | Oct 30 |
 | Fox Corporation | [Summer and Fall 2027 FOX Technology Internship Program - Live Sports Virtual Enhancement Operator](https://fox.wd1.myworkdayjobs.com/Domestic/job/USA---AZ---Tempe---2010-E-Centennial-Cir/Summer-and-Fall-2027-FOX-Technology-Internship-Program---Live-Sports-Virtual-Enhancement-Operator_R50033973) | USA - AZ - Tempe - 2010 E Centennial Cir | 🍂 fall<br>🧭 software<br>⏳ 60+ days | Oct 30 |
@@ -166,6 +164,8 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Tencent | [ゲームAIリサーチインターン｜Game AI Research Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/AI-Game-AI-Research-Intern_R106377-1) |  | 🧭 software<br>⏳ 60+ days | Oct 7 |
 | Tenstorrent University Jobs | [AI Software Intern \(USA\)](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5258901007) | Austin, Texas, United States; Santa Clara, CA | 🧭 software<br>⏳ 60+ days | Oct 7 |
 | Tenstorrent University Jobs | [AI Software Intern - Cloud, Infrastructure &amp; Data Centre Deployment \(USA\)](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256686007) | Austin, Texas, United States; Santa Clara, CA | 🧭 software<br>⏳ 60+ days | Oct 7 |
+| Courier Health | [Software Engineering Intern \(Summer 2027\)](https://job-boards.greenhouse.io/courierhealth/jobs/5258913007)<br><sub>“\*\*\*Please note - Currently we are only considering individuals who will be graduating in December of 2027 or May/June of 2028\*\*”</sub> | New York, NY | 📅 grads 2027/2028<br>🧭 software<br>⏳ 60+ days | Oct 6 |
+| F5 | [Software Development Engineer Intern \(San Jose, CA\)](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/San-Jose/Software-Development-Engineer-Intern--San-Jose--CA-_RP1039076) | San Jose | 🧭 software<br>⚠ unverified<br>⏳ 60+ days | Oct 6 |
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="3" data-total="6">
 

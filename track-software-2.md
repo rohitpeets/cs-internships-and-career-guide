@@ -1,6 +1,6 @@
 # Software
 
-[⬅ Back to the main page](./) · 648 open · page 2 of 6 · updated 2027-01-01
+[⬅ Back to the main page](./) · 646 open · page 2 of 6 · updated 2027-01-02
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="2" data-total="6">
 
@@ -42,7 +42,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (579)
+## Internships (577)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
@@ -59,7 +59,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Applied Materials | [2027 Summer - Quantum Technology Engineer Intern](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2027-Summer---Quantum-Technology-Engineer-Intern_R2635036) | Santa Clara,CA | 🎓 3.0+ GPA<br>🧭 software | Dec 1 |
 | ASML | [Internship - Software Engineer](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214) | San Diego, CA | 🧭 software | Dec 1 |
 | Oceaneering | [2027 Software Engineering Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11988) | Hanover, MD | 🎓 3.0+ GPA<br>🧭 software | Dec 1 |
-| Robinhood | [Software Engineering Intern, iOS \(Summer 2027\)](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735)<br><sub>“Currently enrolled in a full-time, degree-seeking program with an expected graduation date of Winter 2027 or Spring 2028”</sub> | Menlo Park, CA | 📅 grads 2027/2028<br>🧭 software<br>⚠ unverified | Dec 1 |
 | State Street | [Software Engineer Internship - Full-time \(Jan - June 2027\)](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer-Internship---Full-time--Jan---June-2027-_R-801732) | Quincy, MA | 🧭 software<br>⚠ unverified | Dec 1 |
 | The Toro Company | [Automation Engineering Intern - The Toro Company](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Automation-Engineering-Intern---The-Toro-Company_JR18010)<br><sub>“We are unable to sponsor or take over sponsorship of a school/employment or any other visa, regardless of expiration date, now or in the fut…”</sub> | Bloomington, MN | 🛂❌ no sponsor<br>🧭 software | Dec 1 |
 | Uline | [Software Development Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Software-Development-Internship---Summer-2027_R268537) | Pleasant Prairie, WI | 🧭 software | Dec 1 |
@@ -145,7 +144,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Motorola Solutions | [Software System Technologist Intern \(Summer 2027 Internship\)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Software-System-Technologist-Intern--Summer-2027-Internship-_R70511)<br><sub>“Employer work permit sponsorship is not available for this position.”</sub> | Allen, TX \(TX139\) | 🛂❌ no sponsor<br>🔒 clearance<br>🧭 software | Nov 10 |
 | National Information Solutions Cooperative \(NISC\) | [Intern - Test Automation](https://job-boards.greenhouse.io/nisc/jobs/8372340)<br><sub>“Junior or Senior pursuing bachelor's degree in a computer science related field”</sub> | Lake Saint Louis, MO | 📅 grads 2027/2028<br>🧭 software | Nov 10 |
 | Palantir Technologies | [Software Engineer, Internship - Connectivity Platform and Product](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e)<br><sub>“Must be planning on graduating in 2028.”</sub> | Denver, CO | 📅 grads 2028<br>🧭 software | Nov 10 |
-| REGENT | [Mission Software Engineering Intern \(Summer\)](https://jobs.ashbyhq.com/REGENT/1da518a0-9030-48d1-a58c-15d1f88f0eaa) | North Kingstown, RI | 🧭 software<br>⚠ unverified | Nov 10 |
 | SAP IT Business Systeme | [SAP iXp Intern - Full-Stack Software Engineer](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000160967354-sap-ixp-intern-full-stack-software-engineer) | Palo Alto, CA | 🧭 software | Nov 10 |
 | Skydio | [Middleware Software Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/c85af510-9fe4-4167-a914-c3ab344bef03)<br><sub>“- A junior, senior, or MS-level student, preferably having taken Computer Systems classes.”</sub> | San Mateo, CA | 📅 grads 2027/2028<br>🧭 software | Nov 10 |
 | onsemi | [Summer 2027 - Validation Engineering Intern](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506606) | Nampa, ID | 🧭 software | Nov 9 |
@@ -166,6 +164,8 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | NASA Jet Propulsion Laboratory | [Electrical &amp; Computer Engineering Academic Part Time Intern](https://citjpl.wd5.myworkdayjobs.com/Jobs/job/JPL-Campus/Academic-Part-Time-Intern_R6220) | JPL Camp | 🎓 3.0+ GPA<br>⏱ part-time<br>🧭 software<br>⚠ unverified | Nov 4 |
 | Palantir Technologies | [Software Engineer, Internship - Connectivity Platform and Product](https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743)<br><sub>“Must be planning on graduating in 2028.”</sub> | New York, NY | 📅 grads 2028<br>🧭 software | Nov 4 |
 | Palantir Technologies | [Software Engineer, Internship - Data Connectors](https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a)<br><sub>“Must be planning on graduating in 2028.”</sub> | New York, NY | 📅 grads 2028<br>🧭 software | Nov 4 |
+| Samsung Research America | [2027 Spring Intern, Robotics Lab](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927812002) | 665 Clyde Avenue, Mountain View, CA | 🌱 spring<br>🧭 software | Nov 4 |
+| Toyota Research Institute | [Robotics Intern, Manipulation](https://jobs.lever.co/tri/17acdd1f-f234-4a30-a313-34be94a1adcd) | Los Altos, CA | 🧭 software | Nov 4 |
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="2" data-total="6">
 

@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1615 open · page 12 of 14 · updated 2027-01-01
+[⬅ Back to the main page](./) · 1611 open · page 12 of 14 · updated 2027-01-02
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="12" data-total="14">
 
@@ -40,10 +40,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| NYISO Internship Program | [Intern - IT Service Delivery](https://job-boards.greenhouse.io/nyisointernships/jobs/5236071007) | Rensselaer, NY | 🧭 IT<br>⏳ 60+ days | Sep 15 |
-| Penn State University | [Embedded Systems and Hardware Co-Op](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Warminster-PA/Embedded-Systems-and-Hardware-Co-Op_REQ_0000066566-2)<br><sub>“You will be subject to a government security investigation, and you must be a U.S. citizen to apply.”</sub> | Warminster, PA | 🗽 citizens<br>🔒 clearance<br>🔄 co-op<br>🧭 embedded<br>⏳ 60+ days | Sep 15 |
-| Ramp | [Applied Scientist Intern](https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956)<br><sub>“- B.S., M.S. or Ph.D. Student: currently pursuing a degree in Data Science, Computer Science, Math, Physics, Economics, Statistics, or other…”</sub> | New York, NY \(HQ\) | 📅 grads 2027/2028/2029<br>🧭 data<br>⏳ 60+ days | Sep 15 |
-| SingleStore | [Software Engineer Intern- Helios- 2027](https://job-boards.greenhouse.io/singlestore/jobs/8205514)<br><sub>“Sponsorship is available for this position and other select roles.”</sub> |  | 🛂✅ sponsors<br>🧭 software<br>⏳ 60+ days | Sep 15 |
 | AtkinsRéalis | [Water Infrastructure Engineering Intern - Summer 2027](https://slihrms.wd3.myworkdayjobs.com/Careers/job/USNVHenderson/Water-Infrastructure-Engineering-Intern---Summer-2027_R-160500-2) | US.NV.Henderson | 🧭 IT<br>⚠ unverified<br>⏳ 60+ days | Sep 14 |
 | Baird | [Internship – IT AI &amp; Automation \(Year-Round\)](https://wd1.myworkdaysite.com/recruiting/baird/Careers/job/WI-Milwaukee/Internship---IT-Operations-Automation---AI--Year-Round-_R2026986-1) | WI-Milwaukee | 🧭 IT<br>⏳ 60+ days | Sep 14 |
 | Baird | [Internship – IT Business Analyst \(Year-Round\)](https://wd1.myworkdaysite.com/recruiting/baird/Careers/job/WI-Milwaukee/Internship---IT-Business-Analyst--Year-Round-_R20261022-2) | WI-Milwaukee | 🧭 IT<br>⏳ 60+ days | Sep 14 |
@@ -160,6 +156,10 @@
 | Tarrant Regional Water District | [Summer 2027 Infrastructure Engineering Intern \(T036\)](https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Infrastructure-Engineering-Intern--T036-_JR100218) | Fort Worth, TX | 🧭 IT<br>⏳ 60+ days | Sep 1 |
 | Vanguard | [College to Corporate IT Internship - Application Development \(TX\)](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/DallasFt-Worth-TX/College-to-Corporate-IT-Internship---Application-Development---TX-_181846)<br><sub>“Vanguard does not offer visa sponsorship for this role”</sub> | Dallas/Ft. Worth, TX | 🛂❌ no sponsor<br>🎓 3.2+ GPA<br>🧭 IT<br>⏳ 60+ days | Sep 1 |
 | Vermeer | [Embedded Software Engineer Internship Summer 2027](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---Corporate-Office/Embedded-Software-Engineer-Internship-Summer-2027_REQ-22165) | Pella, Iowa, USA - Corporate Office | 🧭 embedded<br>⏳ 60+ days | Sep 1 |
+| C3.ai | [Software Engineer - Intern \(Summer 2027\)](https://job-boards.greenhouse.io/c3ascend/jobs/8739036002) | Redwood City, CA | 🧭 software<br>⏳ 60+ days | Aug 31 |
+| Elanco | [Junior IT Engineer – Information Technology Intern \(Summer 2027\)](https://elanco.wd5.myworkdayjobs.com/External_Career/job/Indianapolis-IN/Junior-IT-Engineer---Information-Technology-Intern--Summer-2027-_R0026986-1) | Indianapolis, IN | 🧭 IT<br>⏳ 60+ days | Aug 31 |
+| HNTB | [Technology Intern - Summer 2027](https://hntb.wd5.myworkdayjobs.com/HNTB_University_Careers/job/Chicago-IL/Technology-Intern---Summer-2027_R-31400)<br><sub>“Visa sponsorship is not available for this position.”</sub> | Chicago, IL | 🛂❌ no sponsor<br>🧭 software<br>⏳ 60+ days | Aug 31 |
+| HP IQ | [Software Engineering Intern, AML Platform \(Summer 2027\)](https://job-boards.greenhouse.io/hpiq/jobs/6114781004) | San Francisco, CA | 🧭 software<br>⏳ 60+ days | Aug 31 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="12" data-total="14">
 

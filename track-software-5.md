@@ -1,6 +1,6 @@
 # Software
 
-[⬅ Back to the main page](./) · 648 open · page 5 of 6 · updated 2027-01-01
+[⬅ Back to the main page](./) · 646 open · page 5 of 6 · updated 2027-01-02
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="5" data-total="6">
 
@@ -42,12 +42,10 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 <div class="job-filter" id="job-filter"></div>
 
-## Internships (579)
+## Internships (577)
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Genuine Parts Company | [Platform Engineering Intern](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Platform-Engineering-Intern_R26_0000029141) | Birmingham, AL | 🧭 software<br>⏳ 60+ days | Sep 1 |
-| Genuine Parts Company | [Software Developer Intern](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Software-Developer-Intern_R26_0000029140) | Birmingham, AL | 🧭 software<br>⏳ 60+ days | Sep 1 |
 | Hermeus | [Software Engineering Intern \(HIL\) - Spring/Summer 2027](https://jobs.lever.co/hermeus/d87ed913-affc-475e-b721-c5b5f11c3c7b)<br><sub>“The person hired will have access to information and items subject to U.S. export controls, and therefore, must either be a “U.S. person” as…”</sub> | Atlanta, GA | 🗽 citizens<br>🎓 3.0+ GPA<br>🌱 spring<br>🧭 software<br>⏳ 60+ days | Sep 1 |
 | Hermeus | [Software Engineering Intern \(Modeling &amp; Simulation\) - Spring/Summer 2027](https://jobs.lever.co/hermeus/445db430-6f81-41cf-847a-56a947afb936)<br><sub>“The person hired will have access to information and items subject to U.S. export controls, and therefore, must either be a “U.S. person” as…”</sub> | Los Angeles, CA | 🗽 citizens<br>🎓 3.0+ GPA<br>🌱 spring<br>🧭 software<br>⏳ 60+ days | Sep 1 |
 | HNTB | [Strategic Technology Intern - Summer 2027](https://hntb.wd5.myworkdayjobs.com/HNTB_University_Careers/job/Tampa-FL/Strategic-Technology-Intern---Summer-2027_R-31411)<br><sub>“Visa sponsorship is not available for this position.”</sub> | Tampa, FL | 🛂❌ no sponsor<br>🧭 software<br>⏳ 60+ days | Sep 1 |
@@ -104,7 +102,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Five Rings Capital | [Summer Intern 2027 - Software Developer](https://job-boards.greenhouse.io/fiveringsllc/jobs/5349707008) | NY | 🧭 software<br>⏳ 60+ days | Jul 14 |
 | DRW | [Quantitative Research Intern](https://job-boards.greenhouse.io/drweng/jobs/7818540)<br><sub>“Are pursuing a Bachelor's, Master's or PhD in a technical discipline with a focus on Statistics, Optimization, Machine Learning, Artificial…”</sub> | Chicago, New York City | 📅 grads 2027/2028<br>🧭 software<br>⏳ 60+ days | Jul 13 |
 | Copart | [QA Engineering Intern](https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/QA-Engineering-Intern_JR109671) | Dallas, TX - Headquarters | 🧭 software<br>⏳ 60+ days | Jul 10 |
-| Marshall Wace | [Technology Intern - New York - 2027](https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8606238002) | NY | 🧭 software<br>⏳ 60+ days | Jul 6 |
+| Marshall Wace | [Technology Intern - New York - 2027](https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8606238002) | NY | 🧭 software<br>⚠ unverified<br>⏳ 60+ days | Jul 6 |
 | IMC | [Quantitative Research Intern \(BS/MS\) - Summer 2027](https://job-boards.eu.greenhouse.io/imc/jobs/4907399101)<br><sub>“Current university student graduating between September 2027 – July 2028 that is pursuing a Bachelor's or Master's degree in Mathematics, En…”</sub> | Chicago | 📅 grads 2027/2028<br>🧭 software<br>⏳ 60+ days | Jul 1 |
 | Palantir Technologies | [Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial](https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3)<br><sub>“For USG: An active U.S. security clearance, or eligibility and willingness to obtain one, is required”</sub> | Chicago, IL | 🔒 clearance<br>🧭 software<br>⏳ 60+ days | Jun 24 |
 | Voloridge Investment Management | [Quantitative Research Intern 2027](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4226247009) | Jupiter, FL | 🧭 software<br>⏳ 60+ days | Jun 11 |
@@ -163,7 +161,7 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | Cox Enterprises | [Entry Level Software Engineer - Atlanta, GA](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Entry-Level-Software-Engineer---Atlanta--GA_R202680858-1)<br><sub>“No OPT, CPT, STEM/OPT or visa sponsorship now or in future.”</sub> | Atlanta GA | 🛂❌ no sponsor<br>🚫 no CPT/OPT<br>🧭 software<br>⚠ unverified | Nov 16 |
 | SpaceX | [New Graduate Engineer, Aerospace Software \(Starfall\)](https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002)<br><sub>“ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a \(i\) U.S. citizen or national, \(ii\) U.S. lawful, per…”</sub> | Hawthorne, CA | 📜 ITAR<br>📅 grads 2027<br>🧭 software | Nov 12 |
 | Nextens | [Tech Accelerate Graduate Program - Software Engineer I](https://relx.wd3.myworkdayjobs.com/RiskSolutions/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836) | Alpharetta, GA | 🧭 software | Nov 3 |
-| Verkada | [Backend Software Engineer - University Graduate 2027](https://job-boards.greenhouse.io/verkada/jobs/5280545007)<br><sub>“We do sponsor and take over sponsorship of employment visas for this role.”</sub> | San Mateo, CA | 🛂✅ sponsors<br>🧭 software | Nov 2 |
+| Verkada | [Backend Software Engineer - University Graduate 2027](https://job-boards.greenhouse.io/verkada/jobs/5280545007)<br><sub>“We do sponsor and take over sponsorship of employment visas for this role.”</sub> | San Mateo, CA | 🛂✅ sponsors<br>🧭 software<br>⏳ 60+ days | Nov 2 |
 | Palantir Technologies | [Forward Deployed Software Engineer, New Grad - Warp Speed](https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7)<br><sub>“What We Require: U.S. Person Required”</sub> | New York, NY | 🗽 citizens<br>📅 grads 2027<br>🧭 software<br>⏳ 60+ days | Oct 22 |
 | Rendezvous Robotics | [Flight Software Engineer \(Early Career\)](https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4464270009)<br><sub>“ITAR Requirements”</sub> | Golden, CO | 📜 ITAR<br>📅 grads 2027<br>🧭 software<br>⏳ 60+ days | Oct 22 |
 | Affirm | [Analyst, Early Career \(Full Stack\)](https://job-boards.greenhouse.io/affirm/jobs/8039471003)<br><sub>“Please note that visa sponsorship is not available for this position.”</sub> | New York, New York, United States; San Franci… | 🛂❌ no sponsor<br>🧭 software<br>⏳ 60+ days | Oct 21 |
@@ -171,6 +169,8 @@ The track comes from the words in the job title, so a few jobs may land in the w
 | CACI International | [Web Application Developer – Early Career](https://caci.wd1.myworkdayjobs.com/External/job/Chantilly-VA-US/Web-Application-Developer---Early-Career_333158) | Chantilly, VA | 🧭 software<br>⏳ 60+ days | Oct 7 |
 | Affirm | [Software Engineer, Early Career \(NYC\)](https://job-boards.greenhouse.io/affirm/jobs/8008649003) | New York, NY | 🧭 software<br>⏳ 60+ days | Oct 6 |
 | Affirm | [Software Engineer, Early Career \(SF\)](https://job-boards.greenhouse.io/affirm/jobs/8010617003) | San Francisco, CA | 🧭 software<br>⏳ 60+ days | Oct 6 |
+| Belvedere Trading | [Quantitative Researcher - Entry Level 2027](https://jobs.lever.co/belvederetrading/337314ee-4de5-4b96-a419-1b9287a7df68) | Chicago, IL | 🧭 software<br>⏳ 60+ days | Oct 5 |
+| Relling | [Robotics Software Engineer, New Grad](https://jobs.ashbyhq.com/Relling/a31f91ae-30f9-4e36-b9d2-2cb74c398d2e) | San Francisco | 🧭 software<br>⏳ 60+ days | Oct 2 |
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="5" data-total="6">
 

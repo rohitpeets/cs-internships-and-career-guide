@@ -1,6 +1,6 @@
 # Software
 
-[⬅ Back to the main page](./) · 648 open · page 6 of 6 · updated 2027-01-01
+[⬅ Back to the main page](./) · 646 open · page 6 of 6 · updated 2027-01-02
 
 <div class="pager-bar" markdown="1" data-stem="track-software" data-page="6" data-total="6">
 
@@ -46,8 +46,6 @@ The track comes from the words in the job title, so a few jobs may land in the w
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Belvedere Trading | [Quantitative Researcher - Entry Level 2027](https://jobs.lever.co/belvederetrading/337314ee-4de5-4b96-a419-1b9287a7df68) | Chicago, IL | 🧭 software<br>⏳ 60+ days | Oct 5 |
-| Relling | [Robotics Software Engineer, New Grad](https://jobs.ashbyhq.com/Relling/a31f91ae-30f9-4e36-b9d2-2cb74c398d2e) | San Francisco | 🧭 software<br>⏳ 60+ days | Oct 2 |
 | IMC | [Software Engineer, Early Career](https://job-boards.eu.greenhouse.io/imc/jobs/4796143101)<br><sub>“Students and recent grads should apply to our 2027 Graduate Software Engineer role.”</sub> | Chicago | 📅 grads 2027<br>🧭 software<br>⏳ 60+ days | Sep 30 |
 | SpaceX | [New Graduate Engineer, Software \(Starfall\)](https://boards.greenhouse.io/spacex/jobs/8854394002?gh_jid=8854394002)<br><sub>“ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a \(i\) U.S. citizen or national, \(ii\) U.S. lawful, per…”</sub> | Hawthorne, CA | 📜 ITAR<br>📅 grads 2027<br>🧭 software<br>⏳ 60+ days | Sep 28 |
 | Adobe | [2027 University Graduate - Software Engineer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Software-Engineer_R172083) | San Jose | 🧭 software<br>⚠ unverified<br>⏳ 60+ days | Sep 24 |

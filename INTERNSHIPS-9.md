@@ -1,6 +1,6 @@
 # Internships
 
-[⬅ Back to the main page](./) · 1615 open · page 9 of 14 · updated 2027-01-01
+[⬅ Back to the main page](./) · 1611 open · page 9 of 14 · updated 2027-01-02
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="9" data-total="14">
 
@@ -40,10 +40,6 @@
 
 | Company | Role | Location | Tags | Posted |
 |---|---|---|---|---|
-| Hewlett Packard Enterprise | [Embedded Software Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Roseville-California-United-States-of-America/Embedded-Software-Engineering-Intern_1214088) | Roseville, CA | 🧭 embedded<br>⏳ 60+ days | Oct 20 |
-| Humble Robotics | [Embedded Software Engineer, 2027 Internship](https://jobs.lever.co/humble-robotics/8d1fb5d7-9b07-4fac-8c39-e395dca7f2b3) | San Francisco | 🧭 embedded<br>⏳ 60+ days | Oct 20 |
-| Micron Technology | [Intern - Semiconductor Global Category Supplier Management](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Semiconductor-Global-Category-Supplier-Management_JR114763) | San Jose, CA | 🧭 hardware<br>⏳ 60+ days | Oct 20 |
-| Rockwell Automation | [Intern, Hardware Development Engineer \(May - Aug 2027\)](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mayfield-Heights-Ohio-United-States/Intern--Hardware-Development-Engineer--May---Aug-2027-_R26-6892-2)<br><sub>“We will not sponsor individuals for employment visas for this internship.”</sub> | Mayfield Heights, OH | 🛂❌ no sponsor<br>🧭 hardware<br>⏳ 60+ days | Oct 20 |
 | Salesforce | [Summer 2027 Intern - AI Research](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1) | California - Palo Alto | 🧭 data<br>⏳ 60+ days | Oct 20 |
 | Skydio | [Mobile Software Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/8a237302-3fe8-4403-b32b-7690f333ba52) | San Mateo, CA | 🧭 software<br>⏳ 60+ days | Oct 20 |
 | The Hartford | [2027 Summer Intern - Rotational \(IT, Operations, Risk, and Fund Treasury\)](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Wayne-PA/XMLNAME-2027-Summer-Intern---Rotational--IT--Operations--Risk--and-Fund-Treasury-_R2627500) | Wayne, PA | 🧭 IT<br>⚠ unverified<br>⏳ 60+ days | Oct 20 |
@@ -160,6 +156,10 @@
 | Wintrust Financial Corporation | [Wintrust 2027 Summer Internship: Information Technology](https://wintrust.wd1.myworkdayjobs.com/Search/job/Rosemont-IL/Wintrust-2027-Summer-Internship--Information-Technology_261943)<br><sub>“Due to the high volume of applicants we receive, we do not offer immigration sponsorship \(including OPT and CPT\) for this program.”</sub> | Rosemont, IL | 🛂❌ no sponsor<br>🚫 no CPT/OPT<br>🎓 3.0+ GPA<br>🧭 IT<br>⚠ unverified<br>⏳ 60+ days | Oct 9 |
 | Baird | [Internship – Quality Assurance Automation Engineer \(Year-Round\)](https://wd1.myworkdaysite.com/recruiting/baird/Careers/job/WI-Milwaukee/Internship---Quality-Assurance-Automation-Engineer--Year-Round-_R20261143-1) | WI-Milwaukee | 🧭 software<br>⏳ 60+ days | Oct 8 |
 | Blue Cross Blue Shield of Michigan | [2027 Summer Intern - Service Analytics &amp; Insights](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14781) | Detroit, MI | 🎓 3.0+ GPA<br>🧭 data<br>⏳ 60+ days | Oct 8 |
+| DoorDash USA | [Software Engineer, Intern - Labs \(Summer 2027\)](https://job-boards.greenhouse.io/doordashusa/jobs/8263774)<br><sub>“You are pursuing a B.S. or M.S. Degree in Computer Science or equivalent, have no more than 2 years of full-time work experience, and are gr…”</sub> | San Francisco, CA | 📅 grads 2027/2028<br>🧭 software<br>⏳ 60+ days | Oct 8 |
+| GlobalFoundries | [APL Quantum Intern \(Summer 2027\)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/APL-Quantum-Intern--Summer-2027-_JR-2604434) | USA - New York - Malta | 🎓 3.0+ GPA<br>🧭 software<br>⏳ 60+ days | Oct 8 |
+| Hewlett Packard Enterprise | [ASIC Verification/Design Engineering Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Roseville-California-United-States-of-America/ASIC-Verification-Design-Engineering-Intern_1214211) | Roseville, CA | 🧭 hardware<br>⏳ 60+ days | Oct 8 |
+| IMC | [Machine Learning Engineer Intern - Summer 2027](https://job-boards.eu.greenhouse.io/imc/jobs/4962456101)<br><sub>“Current university student graduating between September 2027 - July 2028 that is pursuing a Computer Science, Engineering, or a related tech…”</sub> | NY | 📅 grads 2027/2028<br>🧭 data<br>⏳ 60+ days | Oct 8 |
 
 <div class="pager-bar" markdown="1" data-stem="INTERNSHIPS" data-page="9" data-total="14">
 
